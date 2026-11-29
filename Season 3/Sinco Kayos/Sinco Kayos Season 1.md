@@ -60,7 +60,9 @@
 
 - Sinco gets to see all the contestants
 	- Sunoma
-	- Loje 
+	- Loje Waso
+	- Lete Kon
+	- Ona (they're hooded)
 
 ## Part 15
 
