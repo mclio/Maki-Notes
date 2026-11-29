@@ -89,7 +89,7 @@
 - Sinco spins upward
 - Osin follows
 - Sinco slams downward with Osin
-- Osin is eliminated with a massive shockwave emit
+- Osin is eliminated with a massive shockwave emitting from it
 - The shockwave knocks out Loje Waso
 - Lete teleports toward Sinco
 
