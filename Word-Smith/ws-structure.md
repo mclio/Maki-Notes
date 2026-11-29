@@ -67,10 +67,10 @@ notes outside them.
 - [ ] Season 2/KesVerse/Worldbuilding/Kesumel.md
 - [ ] Season 2/KesVerse/Worldbuilding/Ige/Ige Development.md
 - [ ] Season 2/KesVerse/Worldbuilding/Ige/Ige Word Definitions.md
-- [ ] Season 1/Word-Smith/ws-history.md
-- [ ] Season 1/Word-Smith/ws-settings.md
-- [ ] Season 1/Word-Smith/ws-structure.md
-- [ ] Season 1/Word-Smith/WS.md
+- [ ] Word-Smith/ws-history.md
+- [ ] Word-Smith/ws-settings.md
+- [ ] Word-Smith/ws-structure.md
+- [ ] Word-Smith/WS.md
 
 ### goals: notes
 

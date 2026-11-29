@@ -9,7 +9,7 @@ like outside them.
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-11-29 | 879 | 16 | 863 |
+| 2026-11-29 | 882 | 19 | 863 |
 | 2026-11-16 | 65 | 5 | 60 |
 | 2026-11-08 | 856 | 334 | 522 |
 | 2026-11-07 | 3227 | 1100 | 2127 |
@@ -19,7 +19,7 @@ like outside them.
 
 | Date | Note | Added | Deleted | Net |
 | --- | --- | ---: | ---: | ---: |
-| 2026-11-29 | README.md | 5 | 0 | 5 |
+| 2026-11-29 | README.md | 8 | 3 | 5 |
 | 2026-11-29 | Season 1/Granule/Granule.md | 3 | 0 | 3 |
 | 2026-11-29 | Season 1/Matty Season 1.md | 5 | 0 | 5 |
 | 2026-11-29 | Season 1/Objectification/Objectification.md | 2 | 0 | 2 |
