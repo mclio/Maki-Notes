@@ -231,6 +231,10 @@
 
 ## Part 22
 
+- Anger-Fuel blows up the rubble around Prime
+
+- Prime clears the smoke
+- Prime jumps towards Sinco, Osin, and A-
 
 ## Part 23
 
