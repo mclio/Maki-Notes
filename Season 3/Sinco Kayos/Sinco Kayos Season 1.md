@@ -247,7 +247,11 @@
 - Prime appears in front of Osin
 - Prime kicks Osin to the ground
 - Prime jumps after Sinco
+
 - Sinco fires his energy at Prime
+- Prime swats it away
+- Sinco spins downward
+- 
 
 ## Part 23
 
