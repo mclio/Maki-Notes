@@ -72,10 +72,13 @@
 	- Soweli
 
 - Lete Kon jumps towards Suno, teleporting to maneuver
+
 - Ona speeds over by Suno, punching both Suno and Lete Kon
 
 ## Part 15
 
+- Sinco recovers and charges for Ona
+- Ona retaliate
 
 ## Part 16
 
