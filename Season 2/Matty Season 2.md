@@ -1,4 +1,4 @@
 #season2
 
-[[KesVerse/KesVerse]]
-[[Dragon Ball/Dragon Ball Fanfics]]
+[Dragon Ball Fanfics](Dragon%20Ball/Dragon%20Ball%20Fanfics.md)
+[KesVerse](KesVerse/KesVerse.md)
