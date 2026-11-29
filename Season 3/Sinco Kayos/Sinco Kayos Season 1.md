@@ -100,7 +100,11 @@
 
 ## Part 16
 
-- Sinco electrocutes both Sinco and Soweli
+- Suno electrocutes both Sinco and Soweli
+- Sinco's about to get knocked out
+- Sinco's desperate
+
+- Sinco speeds inf
 
 ## Part 17
 
