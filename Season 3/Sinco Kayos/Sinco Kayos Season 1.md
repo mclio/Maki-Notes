@@ -13,7 +13,8 @@
 ## Part 11
 ## Part 12
 ## Part 13
-- Sinc
+- Sinco enters East Prime Devi
+- Sinco run
 ## Part 14
 ## Part 15
 ## Part 16
