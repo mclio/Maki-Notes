@@ -193,7 +193,11 @@
 - Prime Card: "We were called because you and Volatile went rogue"
 - Prime Card: "We're in charge of the emerald mission now!"
 
-- Sinco: "I didn't go rogue! Vola did! They had all our te"
+- Sinco: "I didn't go rogue! Vola did! They had all our tech! And-"
+
+- A spear materializes and is thrown where Sinco was standing
+
+- 
 
 ## Part 20
 
