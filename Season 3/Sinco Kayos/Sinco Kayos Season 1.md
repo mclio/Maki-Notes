@@ -204,7 +204,10 @@
 - Sinco takes the emerald
 
 - Sinco gets chased by Prime Card
-- Sinco runs into a beatu
+- Sinco runs into a beat up Anger-Fuel and Osin
+
+- A-F, Osin, and Sinco partner up begrudgingly
+- 
 
 ## Part 21
 
