@@ -170,7 +170,10 @@
 - Sinco reaches a small island
 
 - Sinco climbs onto the island
-- Sinco checks the 
+- Sinco checks the radar again
+- The 3 emeralds have split
+- 1 Enerald is going to Sincos target emerald
+- 
 
 ## Part 19
 

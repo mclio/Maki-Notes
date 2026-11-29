@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 5 days, +4,088 net
+### 2026 — 5 days, +4,119 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-11-29 | 461 | 12 | 449 |
+| 2026-11-29 | 492 | 12 | 480 |
 | 2026-11-16 | 65 | 5 | 60 |
 | 2026-11-08 | 856 | 334 | 522 |
 | 2026-11-07 | 3227 | 1100 | 2127 |
@@ -20,7 +20,7 @@ like outside them.
 | Date | Note | Added | Deleted | Net |
 | --- | --- | ---: | ---: | ---: |
 | 2026-11-29 | Season 3/Clio Season 3.md | 2 | 0 | 2 |
-| 2026-11-29 | Season 3/Sinco Kayos/Sinco Kayos Season 1.md | 451 | 12 | 439 |
+| 2026-11-29 | Season 3/Sinco Kayos/Sinco Kayos Season 1.md | 482 | 12 | 470 |
 | 2026-11-29 | Season 3/Sinco Kayos/Sinco Kayos.md | 8 | 0 | 8 |
 | 2026-11-16 | README.md | 3 | 0 | 3 |
 | 2026-11-16 | Season 3/Clio Season 3.md | 2 | 0 | 2 |
