@@ -220,11 +220,12 @@
 
 ## Part 21
 
-- Sinco, Osin, and Anger-fueld
+- Sinco, Osin, and Anger-Fuel
 
 < img >
 
-- The rubble of th 
+- The rubble of the mountain explodes
+- Prime emerges
 
 < img >
 
