@@ -6,5 +6,5 @@
   "showLineNumber": true,
   "showInlineTitle": true,
   "newLinkFormat": "absolute",
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": false
 }

@@ -11,10 +11,12 @@
             "id": "34cd57cbe9ab6977",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "image",
+              "state": {
+                "file": "Season 3/Sinco Kayos/imgs/season 1/20261128_110820.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "20261128_110820"
             }
           }
         ]
