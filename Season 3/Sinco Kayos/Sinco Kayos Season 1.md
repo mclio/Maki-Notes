@@ -155,10 +155,12 @@
 - Osin pays tricks
 - Osin trips up Sinco
 - Osin grabs Sinco
-- Osin slams
+- Osin slams Sinco into the water
 
 ## Part 18
 
+- Sinco emerges from the ocean
+- Sinco checks the emerald 
 
 ## Part 19
 
