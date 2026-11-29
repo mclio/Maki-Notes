@@ -165,6 +165,9 @@
 - 1 nearby
 - The last one very far
 
+- Sinco swims slowly to the closer emerald
+- Sinco has to avoid giant animals
+
 ## Part 19
 
 
