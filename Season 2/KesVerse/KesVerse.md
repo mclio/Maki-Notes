@@ -2,7 +2,7 @@
 
 More focus on film structure in story
 
-[[[KesVerse Seasons](Organizers/KesVerse%20Seasons.md)Organizers/KesVerse Seasons]]
-[[Stories/KesVerse Timeline]]
-[[Organizers/KesVerse Worldbuilding]]
+[KesVerse Seasons](Organizers/KesVerse%20Seasons.md)
+[KesVerse Timeline](Stories/KesVerse%20Timeline.md)
+[KesVerse Worldbuilding](Organizers/KesVerse%20Worldbuilding.md)
 [[Stories/KesVerse Doc]]
