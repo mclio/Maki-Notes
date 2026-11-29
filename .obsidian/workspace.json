@@ -78,9 +78,33 @@
               "icon": "lucide-file",
               "title": "Sinco Kayos"
             }
+          },
+          {
+            "id": "6750b299d0c6f8f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sinco Kayos Season 1"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -114,7 +138,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#organizernote",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -264,23 +288,24 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "38ff71c0b42f161d",
+  "active": "6750b299d0c6f8f3",
   "lastOpenFiles": [
-    "Season 3/Sinco Kayos/season 1/20261129_113216.jpg",
-    "Season 3/Sinco Kayos/season 1/20261129_111230.jpg",
-    "Season 3/Sinco Kayos/season 1/20261129_110201.jpg",
-    "Season 3/Sinco Kayos/season 1/20261129_105107.jpg",
-    "Season 3/Sinco Kayos/season 1/20261129_102914.jpg",
-    "Season 3/Sinco Kayos/season 1/20261129_100627.jpg",
-    "Season 3/Sinco Kayos/season 1/20261129_095433.jpg",
-    "Season 3/Sinco Kayos/season 1/20261128_235102.jpg",
-    "Season 3/Sinco Kayos/season 1/20261128_224326.jpg",
-    "Season 3/Sinco Kayos/season 1/20261128_220800.jpg",
-    "Season 3/Sinco Kayos/season 1/20261128_214454.jpg",
-    "Season 3/Sinco Kayos/season 1",
-    "Season 3/Sinco Kayos/imgs",
-    "Season 3/Clio Season 3.md",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
+    "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
+    "Season 3/Clio Season 3.md",
+    "README.md",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_113216.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_111230.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_110201.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_105107.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_102914.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_100627.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261129_095433.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_235102.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_224326.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_220800.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1",
+    "Season 3/Sinco Kayos/imgs",
     "Season 3/Sinco Kayos",
     "Season 3/The Galaxy/The Galaxy.md",
     "Season 3/The Galaxy",
@@ -292,7 +317,6 @@
     "Season 2/KesVerse/Stories/Season 1/Gego.md",
     "Season 2/KesVerse/Stories/Season 1/The Strong One.md",
     "Season 3/Nitchi",
-    "README.md",
     "Season 2/Dragon Ball/Deity/Dragon Ball Deity.md",
     "Season 3",
     "Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md",
