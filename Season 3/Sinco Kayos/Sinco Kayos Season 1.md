@@ -201,6 +201,10 @@
 
 ## Part 20
 
+- Sinco takes the emerald
+
+- Sinco gets chased by Prime Card
+- Sinco runs into a beatu
 
 ## Part 21
 
