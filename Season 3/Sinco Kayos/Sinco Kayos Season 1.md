@@ -212,7 +212,7 @@
 
 - Sinco and Osin phase out of the mountain
 - A-F closes the mountain
-- 
+- A-F blows up the mountain
 
 ## Part 21
 
