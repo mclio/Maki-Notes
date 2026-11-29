@@ -95,10 +95,12 @@
 - Lete teleports toward Sinco
 - Lete and Sinco battle
 - Soweli sneaks on Lete and gets them out with Telekinesis
-- Sinco vs Soweli vs Su
+
+- Sinco vs Soweli vs Suno
 
 ## Part 16
 
+- Sinco electrocutes both Sinco and Soweli
 
 ## Part 17
 
