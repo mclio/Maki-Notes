@@ -13,6 +13,7 @@
 ## Part 11
 ## Part 12
 ## Part 13
+
 - Sinco enters East Prime Devi
 - Sinco runs straight towards the emeralds location
 
@@ -28,9 +29,13 @@
 	- Loje Waso - Red bird
 	- Lete Kon - Cold air
 	- Soweli - Beast
-- Sinco g
+- Sinco gets to rest
 ## Part 14
+
+
 ## Part 15
+
+
 ## Part 16
 ## Part 17
 ## Part 18
@@ -53,3 +58,4 @@
 ## Part 35
 ## Part 36
 ## Part 37
+
