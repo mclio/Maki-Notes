@@ -104,7 +104,9 @@
 - Sinco's about to get knocked out
 - Sinco's desperate
 
-- Sinco speeds inf
+- Sinco speeds in front of Suno
+- Sinco attempts to taze them
+- It doesn't work
 
 ## Part 17
 
