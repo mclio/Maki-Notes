@@ -16,7 +16,10 @@
 - Sinco enters East Prime Devi
 - Sinco runs straight towards the emeralds location
 
-- Sinco arrives inside a vi
+- Sinco arrives inside a village
+- There is a contest being setup where the emerald is the prize
+
+- Sinco join 
 ## Part 14
 ## Part 15
 ## Part 16
