@@ -58,7 +58,9 @@
 
 - The battle royale begins soon
 
-- 
+- Sinco gets to see all the contestants
+	- Sunoma
+	- Loje 
 
 ## Part 15
 
