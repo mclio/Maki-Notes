@@ -131,7 +131,12 @@
 - Sinco receives the Kayos Emerald
 
 - Osin tackles Sinco
-- Sinco has his emeral
+- Sinco has his emerald taken
+- Osin activates a fuse
+
+- SInco runs through the villiage
+- Sinco saves as many people as he can
+- The villahe explodes
 
 ## Part 18
 
