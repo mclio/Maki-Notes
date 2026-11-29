@@ -71,7 +71,8 @@
 	- Sinco
 	- Soweli
 
-- Lete Kon jumps towards Suno, t
+- Lete Kon jumps towards Suno, teleporting to maneuver
+- Ona speeds over by Suno, punching both Suno and Lete Kon
 
 ## Part 15
 
