@@ -189,7 +189,7 @@
 - In teleports The Trump Card Duo from KSF
 
 - Sinco: "What the hell are yall doing here?"
-- Prime Card: "We were called because you and Volatile wan"
+- Prime Card: "We were called because you and Volatile went rouge"
 
 ## Part 20
 
