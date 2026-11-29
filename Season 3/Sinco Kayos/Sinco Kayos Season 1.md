@@ -23,7 +23,9 @@
 - The contest is a battle royale
 - The contest begins the next day
 
-- Sinco gets to meet
+- Sinco gets to meet new people
+	- Sunoma - Sun land
+	- Loje Waso 0
 ## Part 14
 ## Part 15
 ## Part 16
