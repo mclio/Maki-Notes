@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "151b0183f79b4af8",
+        "id": "9eaaad015fe47a66",
         "type": "tabs",
         "children": [
           {
-            "id": "148ae2d6218b1e2a",
+            "id": "8b3f79dd6f2aaa80",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Sinco Kayos/Sinco Kayos.md",
+                "file": "img/season.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Sinco Kayos"
+              "title": "season"
             }
           }
         ]
@@ -213,11 +213,13 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "148ae2d6218b1e2a",
+  "active": "8b3f79dd6f2aaa80",
   "lastOpenFiles": [
+    "Season 3/Sinco Kayos/Sinco Kayos.md",
+    "img/season.md",
+    "img",
     "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
     "Season 3/Sinco Kayos/img/season 1/24.jpg",
-    "Season 3/Sinco Kayos/Sinco Kayos.md",
     "Season 3/Sinco Kayos/img/season 1/22.jpg",
     "Season 3/Sinco Kayos/img/season 1/25.jpg",
     "Season 3/Sinco Kayos/img/season 1/4.jpg",
@@ -257,9 +259,7 @@
     "Season 3",
     "Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md",
     "Season 2/Dragon Ball/Matty Edition/Dragon Ball Matty Edition.md",
-    "Season 2/Dragon Ball/Deity/Sagas/DBD Saga 1.md",
     "Season 2/Dragon Ball/Deity/Sagas",
-    "Season 2/Dragon Ball/Deity",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "Season 2/KesVerse/Untitled.canvas",
