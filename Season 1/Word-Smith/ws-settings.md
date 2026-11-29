@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: Maki Notes
-- written: 2026-11-08 00:58:10
+- written: 2026-11-29 15:23:36
 
 ```json
 {
@@ -692,7 +692,7 @@ not the plugin folder — can get everything back.
   "historyPerFile": true,
   "historyCountPasted": false,
   "historyBaselines": {
-    "README.md": 23,
+    "README.md": 26,
     "Season 2/KesVerse/Stories/KesVerse Doc.md": 6927,
     "Season 2/KesVerse/Worldbuilding/Keselin Reproduction.md": 178,
     "Season 2/KesVerse/Worldbuilding/Ige/Ige Word Definitions.md": 263,
@@ -703,7 +703,7 @@ not the plugin folder — can get everything back.
     "Season 2/KesVerse/Organizers/KesVerse Seasons.md": 12,
     "Season 2/KesVerse/Organizers/KesVerse Season 1.md": 41,
     "Season 2/KesVerse/Stories/KesVerse Timeline.md": 62,
-    "Season 2/Matty Season 2.md": 3,
+    "Season 2/Matty Season 2.md": 5,
     "Season 2/KesVerse/Stories/Season 1/The Strong One.md": 1013,
     "Season 2/KesVerse/Stories/Season 1/Kumel.md": 468,
     "Season 2/KesVerse/Stories/Season 1/Gego.md": 496,
@@ -717,27 +717,34 @@ not the plugin folder — can get everything back.
     "Season 2/KesVerse/Organizers/KesVerse Season 2.md": 77,
     "Season 2/KesVerse/Stories/Season 1/Flawless Execution.md": 333,
     "Season 2/KesVerse/Stories/Season 1/Zonia.md": 6,
-    "Season 2/KesVerse/Organizers/KesVerse Season 3.md": 77,
+    "Season 2/KesVerse/Organizers/KesVerse Season 3.md": 67,
     "Season 2/KesVerse/Worldbuilding/KesVerse Realms.md": 78,
     "Season 2/KesVerse/KesVerse.md": 17,
-    "Season 1/Granule/Organizers/Granule Planets.md": 4,
     "Season 1/Granule/Groups/The All-over Magicians.md": 22,
-    "Granule Events.md": 0,
-    "Granule Groups.md": 0,
-    "Granule.md": 32,
-    "Objectification/Objectification.md": 74,
-    "Objectification/Organizer/Objectification Characters.md": 7,
-    "Objectification/World.md": 519,
-    "Objectification/Organizer/Objectification AUs.md": 7,
-    "Sinco Colonized AU.md": 7,
     "Season 1/Sinco Renewed/Sinco Renewed.md": 14,
     "Season 1/Sinco Renewed/Explanations/Worldbuilding.md": 36,
-    "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Explanations.md": 12,
+    "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Explanations.md": 10,
     "Season 1/Sinco Renewed/Explanations/Whys.md": 216,
     "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Writing.md": 27,
     "Season 1/Word-Smith/WS.md": 3,
     "Season 1/Matty Season 1.md": 10,
-    "Season 1/CVT.md": 88
+    "Season 1/CVT.md": 88,
+    "Season 1/Sinco Colonized AU.md": 7,
+    "Season 1/Granule/Granule.md": 27,
+    "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Characters.md": 9,
+    "Season 1/Objectification/Objectification.md": 74,
+    "Season 1/Objectification/Organizer/Objectification Characters.md": 7,
+    "Season 1/Objectification/World.md": 519,
+    "Season 1/Objectification/Organizer/Objectification AUs.md": 7,
+    "Season 2/Dragon Ball/Dragon Ball Fanfics.md": 9,
+    "Season 2/Dragon Ball/Deity/Dragon Ball Deity.md": 416,
+    "Season 2/Dragon Ball/Matty Edition/Dragon Ball Matty Edition.md": 10,
+    "Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md": 40,
+    "Season 3/Clio Season 3.md": 4,
+    "Season 3/Nitchi/Nitchi.md": 7,
+    "Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md": 48,
+    "Season 3/Sinco Kayos/Sinco Kayos.md": 8,
+    "Season 3/Sinco Kayos/Sinco Kayos Season 1.md": 377
   },
   "exportOpts": {
     "format": "docx",
