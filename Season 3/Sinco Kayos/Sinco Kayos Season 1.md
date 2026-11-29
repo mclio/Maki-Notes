@@ -114,7 +114,10 @@
 - Sowe punches Sinco away
 - Sinco is nearly hit out of the ring
 
-- 
+- Sinco speeds to Suno
+- Sinco grabs Suno
+- Sinco swings to swings
+- Sinco tosses Suno into Sowe
 
 ## Part 17
 
