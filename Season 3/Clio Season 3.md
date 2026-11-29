@@ -1,4 +1,4 @@
 #season3
 
-[[Nitchi/Nitchi]]
-[[Sinco Kayos/Sinco Kayos]]
+[Nitchi](Nitchi/Nitchi.md)
+[Sinco Kayos](Sinco%20Kayos/Sinco%20Kayos.md)

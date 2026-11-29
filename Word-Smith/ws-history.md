@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 5 days, +4,519 net
+### 2026 — 5 days, +4,526 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-11-29 | 901 | 21 | 880 |
+| 2026-11-29 | 908 | 21 | 887 |
 | 2026-11-16 | 65 | 5 | 60 |
 | 2026-11-08 | 856 | 334 | 522 |
 | 2026-11-07 | 3227 | 1100 | 2127 |
@@ -34,8 +34,8 @@ like outside them.
 | 2026-11-29 | Season 2/KesVerse/Organizers/Ige Language.md | 4 | 0 | 4 |
 | 2026-11-29 | Season 2/KesVerse/Organizers/KesVerse Season 1.md | 27 | 0 | 27 |
 | 2026-11-29 | Season 2/KesVerse/Organizers/KesVerse Worldbuilding.md | 3 | 0 | 3 |
-| 2026-11-29 | Season 2/Matty Season 2.md | 3 | 0 | 3 |
-| 2026-11-29 | Season 3/Clio Season 3.md | 5 | 0 | 5 |
+| 2026-11-29 | Season 2/Matty Season 2.md | 7 | 0 | 7 |
+| 2026-11-29 | Season 3/Clio Season 3.md | 8 | 0 | 8 |
 | 2026-11-29 | Season 3/Lorem.md | 1 | 0 | 1 |
 | 2026-11-29 | Season 3/Nitchi/Nitchi.md | 1 | 0 | 1 |
 | 2026-11-29 | Season 3/Sinco Kayos/Sinco Kayos Season 1.md | 777 | 16 | 761 |
