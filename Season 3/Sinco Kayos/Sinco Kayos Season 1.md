@@ -244,7 +244,10 @@
 - Anger-Fuel is down
 
 - Sinco and Osin attempt escape
-- Prime 
+- Prime appears in front of Osin
+- Prime kicks Osin to the ground
+- Prime jumps after Sinco
+- Sinco fires his energy at Prime
 
 ## Part 23
 
