@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -230,7 +230,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Season 2/KesVerse/Stories/KesVerse Doc.md",
+                "file": "Season 3/Lorem.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -259,12 +259,11 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 299.0999755859375,
-    "collapsed": true
+    "width": 299.0999755859375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -276,11 +275,11 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "6750b299d0c6f8f3",
+  "active": "5705cbd288dccf4f",
   "lastOpenFiles": [
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_035149.jpg",
     "Season 3/Lorem.md",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
-    "Season 3/Sinco Kayos/imgs/season 1/20261128_035149.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_040305.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_032806.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261129_113216.jpg",
