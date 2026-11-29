@@ -1,3 +1,3 @@
 #season3 #nitchi
 
-[[Story/Nitchi (Season 1 Day 1)]]
+[Nitchi (Season 1 Day 1)](Story/Nitchi%20(Season%201%20Day%201).md)
