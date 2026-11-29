@@ -25,7 +25,10 @@
 
 - Sinco gets to meet new people
 	- Sunoma - Sun land
-	- Loje Waso 0
+	- Loje Waso - Red bird
+	- Lete Kon - Cold air
+	- Soweli - Beast
+- Sinco g
 ## Part 14
 ## Part 15
 ## Part 16
