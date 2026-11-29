@@ -166,7 +166,11 @@
 - The last one very far
 
 - Sinco swims slowly to the closer emerald
-- Sinco has to avoid giant animals
+- Sinco has to avoid giant animals that keep trying to eattem
+- Sinco reaches a small island
+
+- Sinco climbs onto the island
+- Sinco checks the 
 
 ## Part 19
 
