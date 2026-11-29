@@ -234,7 +234,13 @@
 - Anger-Fuel blows up the rubble around Prime
 
 - Prime clears the smoke
-- Prime jumps towards Sinco, Osin, and A-
+- Prime jumps towards Sinco, Osin, and A-F
+- Prime summons a spear
+
+< img >
+
+- Prime taps the ground with the staff
+- The land e
 
 ## Part 23
 
