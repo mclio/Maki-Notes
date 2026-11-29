@@ -251,12 +251,13 @@
 - Sinco fires his energy at Prime
 - Prime swats it away
 - Sinco spins downward
-- Prime misses a strike on Sinco
+- Prime misses the strike on Sinco
 - Prime fires spears downward at Sinco
 
 ## Part 23
 
-- Sinco speeds towards Z c
+- Sinco speeds towards Z card
+- Z teleports away
 
 ## Part 24
 
