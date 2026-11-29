@@ -93,6 +93,7 @@
 - Osin is eliminated with a massive shockwave emitting from it
 - The shockwave knocks out Loje Waso
 - Lete teleports toward Sinco
+- Lete and
 
 ## Part 16
 
