@@ -119,6 +119,10 @@
 - Sinco swings to swings
 - Sinco tosses Suno into Sowe
 
+- Sowe punches Suno out the ring
+- Sinco appears in front of Sowe
+- Sinco has a lot 
+
 ## Part 17
 
 
