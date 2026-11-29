@@ -106,7 +106,7 @@
 
 - Sinco speeds in front of Suno
 - Sinco attempts to taze them
-- It doesn't work
+- It doesn't work8
 
 ## Part 17
 
