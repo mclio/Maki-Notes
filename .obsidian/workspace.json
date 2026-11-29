@@ -11,24 +11,10 @@
             "id": "148ae2d6218b1e2a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Sinco Kayos Season 1"
+              "title": "New tab"
             }
           }
         ]
@@ -213,7 +199,7 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "148ae2d6218b1e2a",
+  "active": "38ff71c0b42f161d",
   "lastOpenFiles": [
     "Season 3/Sinco Kayos/img/season 1/24.jpg",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
