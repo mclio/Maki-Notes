@@ -121,7 +121,9 @@
 
 - Sowe punches Suno out the ring
 - Sinco appears in front of Sowe
-- Sinco has a lot 
+- Sinco has a lot of energy charged
+
+- Sinco expects his energy, blasting Sowe out of the ring
 
 ## Part 17
 
