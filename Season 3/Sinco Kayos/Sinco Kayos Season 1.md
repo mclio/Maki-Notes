@@ -188,6 +188,8 @@
 - Sinco arrives at the next emerald
 - In teleports The Trump Card Duo from KSF
 
+< img >
+
 - Sinco: "What the hell are yall doing here?"
 
 - Prime Card: "We were called because you and Volatile went rogue"
@@ -214,9 +216,17 @@
 - A-F closes the mountain
 - A-F blows up the mountain
 
+< img >
+
 ## Part 21
 
-- Sinco, Osin, and 
+- Sinco, Osin, and Anger-fueld
+
+< img >
+
+- The rubble of th 
+
+< img >
 
 ## Part 22
 
