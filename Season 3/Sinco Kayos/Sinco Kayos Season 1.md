@@ -149,7 +149,13 @@
 - Sinco closes the distance on Osin, both of them running on water
 
 - Sinco vs Osin
-- Bo
+- Both are weaker from the battle royale
+- Osin is more weakened
+
+- Osin pays tricks
+- Osin trips up Sinco
+- Osin grabs Sinco
+- Osin slams
 
 ## Part 18
 
