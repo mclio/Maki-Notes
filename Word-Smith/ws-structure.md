@@ -15,16 +15,16 @@ notes outside them.
 - [ ] Season 1/CNU/Explanations/How the universe works.md
 - [ ] Season 1/CNU/Explanations/Universe history.md
 - [ ] Season 1/CNU/Stories/CNU Part 1.md
-- [ ] Season 1/Granule/Granule.md
 - [ ] Season 1/Granule/Events/Earth/The First Blessing.md
 - [ ] Season 1/Granule/Events/Earth/The Magic Mess.md
 - [ ] Season 1/Granule/Events/Earth/The Magic Slave Attack.md
 - [ ] Season 1/Granule/Groups/The All-over Magicians.md
 - [ ] Season 1/Granule/Groups/The Anti-Rouge Magicians.md
 - [ ] Season 1/Granule/Objects/The Tosullin Grain.md
+- [ ] Season 1/Granule/Species/Tosullins.md
 - [ ] Season 1/Granule/Planets/Earth.md
 - [ ] Season 1/Granule/Planets/Tosmut.md
-- [ ] Season 1/Granule/Species/Tosullins.md
+- [ ] Season 1/Granule/Granule.md
 - [ ] Season 1/Objectification/Cumbo.md
 - [ ] Season 1/Objectification/Objectification.md
 - [ ] Season 1/Objectification/World.md
@@ -34,6 +34,8 @@ notes outside them.
 - [ ] Season 1/Objectification/Characters/Katty.md
 - [ ] Season 1/Objectification/Characters/Subas.md
 - [ ] Season 1/Objectification/Characters/Susu.md
+- [ ] Season 1/Objectification/Organizer/Objectification AUs.md
+- [ ] Season 1/Objectification/Organizer/Objectification Characters.md
 - [ ] Season 1/Sinco Renewed/Sinco Renewed.md
 - [ ] Season 1/Sinco Renewed/Explanations/Countries.md
 - [ ] Season 1/Sinco Renewed/Explanations/Whys.md
@@ -42,31 +44,50 @@ notes outside them.
 - [ ] Season 1/Sinco Renewed/Explanations/Characters/Loroc.md
 - [ ] Season 1/Sinco Renewed/Explanations/Characters/Nicom.md
 - [ ] Season 1/Sinco Renewed/Explanations/Characters/Tirok.md
+- [ ] Season 1/Sinco Renewed/Orangizer/Sinco Renewed Characters.md
+- [ ] Season 1/Sinco Renewed/Orangizer/Sinco Renewed Explanations.md
+- [ ] Season 1/Sinco Renewed/Orangizer/Sinco Renewed Writing.md
 - [ ] Season 1/Sinco Renewed/Writing/Era 1/Renewed Nicom.md
 - [ ] Season 1/Sinco Renewed/Writing/Era 1/Renewed.md
 - [ ] Season 1/Sinco Renewed/Writing/Era 2/A Story About Desire.md
 - [ ] Season 1/Sinco Renewed/Writing/Era 2/The Fallen Friend.md
 - [ ] Season 1/Sinco Renewed/Writing/Era 3/Renewed New Gen.md
 - [ ] Season 2/Matty Season 2.md
+- [ ] Season 2/Dragon Ball/Dragon Ball Fanfics.md
+- [ ] Season 2/Dragon Ball/Deity/Dragon Ball Deity.md
 - [ ] Season 2/Dragon Ball/Matty Edition/Dragon Ball Matty Edition.md
 - [ ] Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md
 - [ ] Season 2/Dragon Ball/Matty Edition/Rules.md
+- [ ] Season 2/KesVerse/Organizers/Ige Language.md
+- [ ] Season 2/KesVerse/Organizers/KesVerse Season 1.md
+- [ ] Season 2/KesVerse/Organizers/KesVerse Season 2.md
+- [ ] Season 2/KesVerse/Organizers/KesVerse Season 3.md
+- [ ] Season 2/KesVerse/Organizers/KesVerse Seasons.md
 - [ ] Season 2/KesVerse/Organizers/KesVerse Worldbuilding.md
-- [ ] Season 2/KesVerse/KesVerse.md
-- [ ] Season 2/KesVerse/Stories/KesVerse Arc 1.md
 - [ ] Season 2/KesVerse/Stories/KesVerse Doc.md
+- [ ] Season 2/KesVerse/Stories/KesVerse Timeline.md
 - [ ] Season 2/KesVerse/Stories/Season 1/The Strong One.md
 - [ ] Season 2/KesVerse/Stories/Season 1/Sinco.md
 - [ ] Season 2/KesVerse/Stories/Season 1/Gego.md
 - [ ] Season 2/KesVerse/Stories/Season 1/Kumel.md
 - [ ] Season 2/KesVerse/Stories/Season 1/Kina.md
-- [x] Season 2/KesVerse/Stories/Season 1/The Strong One 2.md
-- [x] Season 2/KesVerse/Stories/Season 1/A Gathering.md
-- [ ] Season 2/KesVerse/Organizers/Ige Language.md
+- [ ] Season 2/KesVerse/Stories/Season 1/The Strong One 2.md
+- [ ] Season 2/KesVerse/Stories/Season 1/Kina 2.md
+- [ ] Season 2/KesVerse/Stories/Season 1/A Gathering.md
+- [ ] Season 2/KesVerse/Stories/Season 1/Sinco 2.md
+- [ ] Season 2/KesVerse/Stories/Season 1/A Dark Time.md
+- [ ] Season 2/KesVerse/Stories/Season 1/Flawless Execution.md
+- [ ] Season 2/KesVerse/Stories/Season 1/Zonia.md
 - [ ] Season 2/KesVerse/Worldbuilding/Keselin Reproduction.md
 - [ ] Season 2/KesVerse/Worldbuilding/Kesumel.md
+- [ ] Season 2/KesVerse/Worldbuilding/KesVerse Realms.md
 - [ ] Season 2/KesVerse/Worldbuilding/Ige/Ige Development.md
 - [ ] Season 2/KesVerse/Worldbuilding/Ige/Ige Word Definitions.md
+- [ ] Season 2/KesVerse/KesVerse.md
+- [ ] Season 3/Clio Season 3.md
+- [ ] Season 3/Nitchi/Nitchi.md
+- [ ] Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md
+- [ ] Season 3/Sinco Kayos/Sinco Kayos.md
 - [ ] Word-Smith/ws-history.md
 - [ ] Word-Smith/ws-settings.md
 - [ ] Word-Smith/ws-structure.md

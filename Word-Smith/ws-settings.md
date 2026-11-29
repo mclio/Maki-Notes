@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: Maki Notes
-- written: 2026-11-29 15:51:11
+- written: 2026-11-29 16:12:09
 
 ```json
 {
@@ -692,14 +692,14 @@ not the plugin folder — can get everything back.
   "historyPerFile": true,
   "historyCountPasted": false,
   "historyBaselines": {
-    "README.md": 29,
+    "README.md": 26,
     "Season 1/Granule/Groups/The All-over Magicians.md": 22,
     "Season 1/Sinco Renewed/Sinco Renewed.md": 16,
     "Season 1/Sinco Renewed/Explanations/Worldbuilding.md": 36,
     "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Explanations.md": 13,
     "Season 1/Sinco Renewed/Explanations/Whys.md": 216,
     "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Writing.md": 36,
-    "Season 1/Matty Season 1.md": 15,
+    "Season 1/Matty Season 1.md": 10,
     "Season 1/CVT.md": 88,
     "Season 1/Sinco Colonized AU.md": 7,
     "Season 1/Granule/Granule.md": 30,
@@ -726,7 +726,7 @@ not the plugin folder — can get everything back.
     "Season 2/KesVerse/Organizers/KesVerse Seasons.md": 12,
     "Season 2/KesVerse/Organizers/KesVerse Season 1.md": 68,
     "Season 2/KesVerse/Stories/KesVerse Timeline.md": 62,
-    "Season 2/Matty Season 2.md": 8,
+    "Season 2/Matty Season 2.md": 5,
     "Season 2/KesVerse/Stories/Season 1/The Strong One.md": 1013,
     "Season 2/KesVerse/Stories/Season 1/Kumel.md": 468,
     "Season 2/KesVerse/Stories/Season 1/Gego.md": 496,
@@ -742,17 +742,15 @@ not the plugin folder — can get everything back.
     "Season 2/KesVerse/Stories/Season 1/Zonia.md": 6,
     "Season 2/KesVerse/Organizers/KesVerse Season 3.md": 67,
     "Season 2/KesVerse/Worldbuilding/KesVerse Realms.md": 78,
-    "Season 2/KesVerse/KesVerse.md": 21,
-    "Season 2/Dragon Ball/Dragon Ball Fanfics.md": 12,
+    "Season 2/KesVerse/KesVerse.md": 17,
+    "Season 2/Dragon Ball/Dragon Ball Fanfics.md": 9,
     "Season 2/Dragon Ball/Deity/Dragon Ball Deity.md": 416,
     "Season 2/Dragon Ball/Matty Edition/Dragon Ball Matty Edition.md": 10,
     "Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md": 40,
-    "Season 3/Clio Season 3.md": 7,
+    "Season 3/Clio Season 3.md": 4,
     "Season 3/Nitchi/Nitchi.md": 8,
     "Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md": 48,
-    "Season 3/Sinco Kayos/Sinco Kayos.md": 8,
-    "Season 3/Sinco Kayos/Sinco Kayos Season 1.md": 842,
-    "Season 3/Lorem.md": 1,
+    "Season 3/Sinco Kayos/Sinco Kayos.md": 6,
     "Word-Smith/WS.md": 3
   },
   "exportOpts": {
@@ -785,7 +783,7 @@ not the plugin folder — can get everything back.
     "centerHeads": true,
     "smartQuotes": false,
     "roundWordCount": false,
-    "outFolder": "",
+    "outFolder": "Season 3",
     "toc": true,
     "headerText": "",
     "tocTitle": "",
@@ -795,7 +793,7 @@ not the plugin folder — can get everything back.
     "email": "",
     "contactOnTitle": false,
     "subtitleText": "",
-    "titleText": "",
+    "titleText": "bob",
     "doubleSpaced": true,
     "indent": true,
     "lineSpacing": "double",
