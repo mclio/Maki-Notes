@@ -11,12 +11,24 @@
             "id": "34cd57cbe9ab6977",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Season 3/Sinco Kayos/imgs/season 1/20261128_110820.jpg"
+                "file": "Season 3/Lorem.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-image",
-              "title": "20261128_110820"
+              "icon": "lucide-file",
+              "title": "Lorem"
             }
           }
         ]
@@ -203,6 +215,8 @@
   },
   "active": "34cd57cbe9ab6977",
   "lastOpenFiles": [
+    "Season 3/Clio Season 3.md",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_110820.jpg",
     "Season 3/Nitchi/Nitchi.md",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_025945.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_035149.jpg",
@@ -217,10 +231,8 @@
     "Season 3/Sinco Kayos/imgs/season 1/20261127_203105.jpg",
     "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
     "Season 3/Sinco Kayos/img_snippets",
-    "Season 3/Clio Season 3.md",
     "README.md",
     "Season 3/Sinco Kayos/imgs/season 1/20261129_111230.jpg",
-    "Season 3/Sinco Kayos/imgs/season 1/20261129_110201.jpg",
     "Season 3/Sinco Kayos/imgs/season 1",
     "Season 3/Sinco Kayos/imgs",
     "Season 3/Sinco Kayos",

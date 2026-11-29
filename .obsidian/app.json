@@ -5,6 +5,6 @@
   "readableLineLength": true,
   "showLineNumber": true,
   "showInlineTitle": true,
-  "newLinkFormat": "absolute",
+  "newLinkFormat": "relative",
   "showUnsupportedFiles": false
 }
