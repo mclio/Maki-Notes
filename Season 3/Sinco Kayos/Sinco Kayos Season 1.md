@@ -145,7 +145,11 @@
 	- Lete Kon saved themselves
 	- Some other miscellaneous characters were saved
 
-- Sinco chases after Os
+- Sinco chases after Osin
+- Sinco closes the distance on Osin, both of them running on water
+
+- Sinco vs Osin
+- Bo
 
 ## Part 18
 
