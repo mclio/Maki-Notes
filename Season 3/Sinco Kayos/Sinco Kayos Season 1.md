@@ -189,8 +189,11 @@
 - In teleports The Trump Card Duo from KSF
 
 - Sinco: "What the hell are yall doing here?"
+
 - Prime Card: "We were called because you and Volatile went rogue"
 - Prime Card: "We're in charge of the emerald mission now!"
+
+- Sinco: "I didn't go rogue! Vola did! They had all our te"
 
 ## Part 20
 
