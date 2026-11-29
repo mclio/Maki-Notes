@@ -208,7 +208,11 @@
 
 - A-F, Osin, and Sinco partner up begrudgingly
 - Sinco and Osin distract Prime with their speed
-- Prime finds an opening to trap Sinco and Osin inside a mountain cave op
+- Prime finds an opening to trap Sinco and Osin inside a mountain cave opening
+
+- Sinco and Osin phase out of the mountain
+- A-F closes the mountain
+- 
 
 ## Part 21
 
