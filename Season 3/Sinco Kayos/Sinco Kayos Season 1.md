@@ -56,7 +56,9 @@
 - Sinco gets to rest
 ## Part 14
 
-- The 
+- The battle royale begins soon
+
+- 
 
 ## Part 15
 
