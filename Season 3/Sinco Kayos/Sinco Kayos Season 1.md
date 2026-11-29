@@ -178,7 +178,8 @@
 - Sinco sprints onto the ocean surface
 - Sinco reaches the emerald first
 
-- Sinco 
+- Sinco  checks the radar
+- 
 
 ## Part 19
 
