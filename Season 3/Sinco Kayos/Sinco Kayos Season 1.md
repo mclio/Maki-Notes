@@ -88,6 +88,9 @@
 - Osin gets the upper hand
 - Sinco spins upward
 - Osin follows
+- Sinco slams downward with Osin
+- Osin is eliminated
+- The massive 
 
 ## Part 16
 
