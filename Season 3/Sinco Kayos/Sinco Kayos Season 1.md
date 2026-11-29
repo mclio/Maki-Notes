@@ -138,7 +138,12 @@
 - Sinco saves as many people as he can
 - The village explodes
 
-- Sinco has saved l
+- Sinco has saved little people
+	- Sunoma
+	- Soweli
+	- Loje Waso
+	- Lete Kon
+	- Some other miscellaneous charact
 
 ## Part 18
 
