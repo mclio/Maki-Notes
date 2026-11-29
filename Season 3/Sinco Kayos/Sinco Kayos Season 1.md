@@ -111,6 +111,10 @@
 - Sinco kicks Suno in the gut, stunning him
 - Sinco speeds to Sowe
 
+- Sowe punches Sinco away
+- Sinco is nearly hit out of the ring
+
+- 
 
 ## Part 17
 
