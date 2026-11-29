@@ -173,7 +173,12 @@
 - Sinco checks the radar again
 - The 3 emeralds have split
 - 1 Enerald is going to Sincos target emerald
-- 
+- The other 2 are around the same path
+
+- Sinco sprints onto the ocean surface
+- Sinco reaches the emerald first
+
+- Sinco 
 
 ## Part 19
 
