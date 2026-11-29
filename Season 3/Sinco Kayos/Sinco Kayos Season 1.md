@@ -124,9 +124,14 @@
 - Sinco has a lot of energy charged
 
 - Sinco expells his energy, blasting Sowe out of the ring
+- Sinco wins the Kayos Emerald
 
 ## Part 17
 
+- Sinco receives the Kayos Emerald
+
+- Osin tackles Sinco
+- Sinco has his emeral
 
 ## Part 18
 
