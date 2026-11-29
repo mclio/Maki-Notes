@@ -19,7 +19,11 @@
 - Sinco arrives inside a village
 - There is a contest being setup where the emerald is the prize
 
-- Sinco join 
+- Sinco joins the contest
+- The contest is a battle royale
+- The contest begins the next day
+
+- Sinco gets to meet
 ## Part 14
 ## Part 15
 ## Part 16
