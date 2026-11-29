@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 5 days, +4,532 net
+### 2026 — 5 days, +4,539 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-11-29 | 914 | 21 | 893 |
+| 2026-11-29 | 921 | 21 | 900 |
 | 2026-11-16 | 65 | 5 | 60 |
 | 2026-11-08 | 856 | 334 | 522 |
 | 2026-11-07 | 3227 | 1100 | 2127 |
@@ -29,7 +29,7 @@ like outside them.
 | 2026-11-29 | Season 1/Sinco Renewed/Orangizer/Sinco Renewed Explanations.md | 3 | 0 | 3 |
 | 2026-11-29 | Season 1/Sinco Renewed/Orangizer/Sinco Renewed Writing.md | 9 | 0 | 9 |
 | 2026-11-29 | Season 1/Sinco Renewed/Sinco Renewed.md | 2 | 0 | 2 |
-| 2026-11-29 | Season 2/Dragon Ball/Dragon Ball Fanfics.md | 3 | 0 | 3 |
+| 2026-11-29 | Season 2/Dragon Ball/Dragon Ball Fanfics.md | 10 | 0 | 10 |
 | 2026-11-29 | Season 2/KesVerse/KesVerse.md | 4 | 0 | 4 |
 | 2026-11-29 | Season 2/KesVerse/Organizers/Ige Language.md | 4 | 0 | 4 |
 | 2026-11-29 | Season 2/KesVerse/Organizers/KesVerse Season 1.md | 27 | 0 | 27 |
