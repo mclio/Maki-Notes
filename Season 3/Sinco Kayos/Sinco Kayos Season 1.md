@@ -185,7 +185,10 @@
 
 ## Part 19
 
-- Sinco arrives at the 
+- Sinco arrives at the next emerald
+- In teleports The Trump Card Duo from KSF
+
+- Sinco: "What the hell are yall doin"
 
 ## Part 20
 
