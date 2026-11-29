@@ -78,7 +78,15 @@
 ## Part 15
 
 - Sinco recovers and charges for Ona
-- Ona retaliate
+- Ona retaliates
+- Sinco speeds around Ona
+- Sinco yanks their hood
+
+- Osin is revealed
+
+- Osin and Sinco battle
+- Osin gets the upper hand
+- Sinco spins upwa
 
 ## Part 16
 
