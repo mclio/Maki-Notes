@@ -139,11 +139,13 @@
 - The village explodes
 
 - Sinco has saved little people
-	- Sunoma
-	- Soweli
-	- Loje Waso
-	- Lete Kon
-	- Some other miscellaneous charact
+	- Sunoma was saved
+	- Soweli was saved
+	- Loje Waso was saved
+	- Lete Kon saved themselves
+	- Some other miscellaneous characters were saved
+
+- Sinco chases after Os
 
 ## Part 18
 
