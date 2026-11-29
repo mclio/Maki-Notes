@@ -240,7 +240,11 @@
 < img >
 
 - Prime taps the ground with the staff
-- The land e
+- The land explodes and reforms
+- Anger-Fuel is down
+
+- Sinco and Osin attempt escape
+- Prime 
 
 ## Part 23
 
