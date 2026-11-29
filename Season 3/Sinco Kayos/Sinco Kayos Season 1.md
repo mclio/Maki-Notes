@@ -216,6 +216,7 @@
 
 ## Part 21
 
+- Sinco, Osin, and 
 
 ## Part 22
 
