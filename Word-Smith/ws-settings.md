@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: Maki Notes
-- written: 2026-11-29 15:46:55
+- written: 2026-11-29 15:51:11
 
 ```json
 {
@@ -176,9 +176,9 @@ not the plugin folder — can get everything back.
   "vimColorVisualLight": "#6a5cb8",
   "vimColorReplaceLight": "#a03c36",
   "vimColorCommandLight": "#b96f1e",
-  "goalsPath": "Season 1/Word-Smith/ws-goals.md",
-  "exportListPath": "Season 1/Word-Smith/ws-export.md",
-  "structurePath": "Season 1/Word-Smith/ws-structure.md",
+  "goalsPath": "Word-Smith/ws-goals.md",
+  "exportListPath": "Word-Smith/ws-export.md",
+  "structurePath": "Word-Smith/ws-structure.md",
   "outlineFlagRenamed": true,
   "uniColOrder": [],
   "organizerFolder": "Season 2/KesVerse/Stories",
@@ -194,7 +194,7 @@ not the plugin folder — can get everything back.
   ],
   "historySeen": true,
   "settingsMirror": true,
-  "settingsMirrorPath": "Season 1/Word-Smith/ws-settings.md",
+  "settingsMirrorPath": "Word-Smith/ws-settings.md",
   "fileGoals": {},
   "fileStatus": {
     "Season 2/KesVerse/Stories/Season 1/A Dark Time.md": "outline",
@@ -688,24 +688,17 @@ not the plugin folder — can get everything back.
     "Fade"
   ],
   "historyTracking": true,
-  "historyFilePath": "Season 1/Word-Smith/ws-history.md",
+  "historyFilePath": "Word-Smith/ws-history.md",
   "historyPerFile": true,
   "historyCountPasted": false,
   "historyBaselines": {
-    "README.md": 30,
-    "S3/Clio Season 3.md": 7,
-    "S3/Nitchi/Nitchi.md": 8,
-    "S3/Nitchi/Story/Nitchi (Season 1 Day 1).md": 48,
-    "S3/Sinco Kayos/Sinco Kayos.md": 8,
-    "S3/Sinco Kayos/Sinco Kayos Season 1.md": 842,
-    "S3/Lorem.md": 1,
+    "README.md": 29,
     "Season 1/Granule/Groups/The All-over Magicians.md": 22,
     "Season 1/Sinco Renewed/Sinco Renewed.md": 16,
     "Season 1/Sinco Renewed/Explanations/Worldbuilding.md": 36,
     "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Explanations.md": 13,
     "Season 1/Sinco Renewed/Explanations/Whys.md": 216,
     "Season 1/Sinco Renewed/Orangizer/Sinco Renewed Writing.md": 36,
-    "Season 1/Word-Smith/WS.md": 3,
     "Season 1/Matty Season 1.md": 15,
     "Season 1/CVT.md": 88,
     "Season 1/Sinco Colonized AU.md": 7,
@@ -753,7 +746,14 @@ not the plugin folder — can get everything back.
     "Season 2/Dragon Ball/Dragon Ball Fanfics.md": 12,
     "Season 2/Dragon Ball/Deity/Dragon Ball Deity.md": 416,
     "Season 2/Dragon Ball/Matty Edition/Dragon Ball Matty Edition.md": 10,
-    "Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md": 40
+    "Season 2/Dragon Ball/Matty Edition/Dragon Ball Z Matty Edition.md": 40,
+    "Season 3/Clio Season 3.md": 7,
+    "Season 3/Nitchi/Nitchi.md": 8,
+    "Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md": 48,
+    "Season 3/Sinco Kayos/Sinco Kayos.md": 8,
+    "Season 3/Sinco Kayos/Sinco Kayos Season 1.md": 842,
+    "Season 3/Lorem.md": 1,
+    "Word-Smith/WS.md": 3
   },
   "exportOpts": {
     "format": "docx",
