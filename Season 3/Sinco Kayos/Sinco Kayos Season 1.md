@@ -207,7 +207,7 @@
 - Sinco runs into a beat up Anger-Fuel and Osin
 
 - A-F, Osin, and Sinco partner up begrudgingly
-- 
+- Sinco and Osin distract Prime with their speed
 
 ## Part 21
 
