@@ -160,7 +160,10 @@
 ## Part 18
 
 - Sinco emerges from the ocean
-- Sinco checks the emerald 
+- Sinco checks the emerald radar
+- 3 emeralds grouped up and moving
+- 1 nearby
+- The last one very far
 
 ## Part 19
 
