@@ -197,7 +197,7 @@
 
 - A spear materializes and is thrown where Sinco was standing
 
-- 
+- Prime Card: "I advise you leave your pathetic excuses for the higher ups SPEEDY"
 
 ## Part 20
 
