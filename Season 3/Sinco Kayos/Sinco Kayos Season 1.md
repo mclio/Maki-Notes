@@ -58,11 +58,15 @@
 
 - The battle royale begins soon
 
-- Sinco gets to see all the contestants
+- Sinco gets to see all the contestants (kinda)
 	- Sunoma
 	- Loje Waso
 	- Lete Kon
-	- Ona (they're hooded)
+	- Ona (they're hooded) - It
+	- Soweli
+- The battle begins
+
+- Sunoma uses electric
 
 ## Part 15
 
