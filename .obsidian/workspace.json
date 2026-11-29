@@ -4,85 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "afd87d880e954e81",
+        "id": "111265aabd296692",
         "type": "tabs",
         "children": [
           {
-            "id": "c72f60d8e4a3e626",
+            "id": "34cd57cbe9ab6977",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Season 3/Nitchi/Nitchi.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Nitchi"
-            }
-          },
-          {
-            "id": "f036c65057f199b6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Nitchi (Season 1 Day 1)"
-            }
-          },
-          {
-            "id": "64c745c4f332319d",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
-            }
-          },
-          {
-            "id": "6750b299d0c6f8f3",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Season 3/Sinco Kayos/imgs/season 1/20261128_035149.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "20261128_035149"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -264,10 +199,15 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "64c745c4f332319d",
+  "active": "34cd57cbe9ab6977",
   "lastOpenFiles": [
-    "Season 3/Lorem.md",
+    "Season 3/Nitchi/Nitchi.md",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_025945.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_035149.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_022534.jpg",
+    "Season 3/Sinco Kayos/imgs/season 1/20261128_014536.jpg",
+    "Season 3/Lorem.md",
+    "Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_040305.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261128_032806.jpg",
@@ -279,17 +219,12 @@
     "README.md",
     "Season 3/Sinco Kayos/imgs/season 1/20261129_111230.jpg",
     "Season 3/Sinco Kayos/imgs/season 1/20261129_110201.jpg",
-    "Season 3/Sinco Kayos/imgs/season 1/20261129_105107.jpg",
-    "Season 3/Sinco Kayos/imgs/season 1/20261129_102914.jpg",
-    "Season 3/Sinco Kayos/imgs/season 1/20261129_100627.jpg",
     "Season 3/Sinco Kayos/imgs/season 1",
     "Season 3/Sinco Kayos/imgs",
     "Season 3/Sinco Kayos",
     "Season 3/The Galaxy/The Galaxy.md",
     "Season 3/The Galaxy",
     "Season 3/Nitchi/Story",
-    "Season 3/Nitchi/Story/Nitchi (Season 1 Day 1).md",
-    "Season 3/Nitchi/Nitchi.md",
     "Season 2/Matty Season 2.md",
     "Season 3/Nitchi/Nitchi Part 1.md",
     "Season 2/KesVerse/Stories/Season 1/Gego.md",
