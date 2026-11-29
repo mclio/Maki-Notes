@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Lorem.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -40,7 +40,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Lorem"
+              "title": "README"
             }
           }
         ],
@@ -226,10 +226,10 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "38ff71c0b42f161d",
+  "active": "4bd4c6e41a48b47f",
   "lastOpenFiles": [
-    "Season 3/Sinco Kayos/img/season 1/20261128_035149.jpg",
     "Season 3/Lorem.md",
+    "Season 3/Sinco Kayos/img/season 1/20261128_035149.jpg",
     "Season 3/Sinco Kayos/img/season 1/20261128_025909.jpg",
     "Season 3/Sinco Kayos/img/season 1/20261128_025945.jpg",
     "Season 3/Sinco Kayos/img/season 1/20261128_134309.jpg",
