@@ -93,7 +93,9 @@
 - Osin is eliminated with a massive shockwave emitting from it
 - The shockwave knocks out Loje Waso
 - Lete teleports toward Sinco
-- Lete and
+- Lete and Sinco battle
+- Soweli sneaks on Lete and gets them out with Telekinesis
+- Sinco vs Soweli vs Su
 
 ## Part 16
 
