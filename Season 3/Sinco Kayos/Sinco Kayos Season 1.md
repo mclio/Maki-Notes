@@ -251,7 +251,8 @@
 - Sinco fires his energy at Prime
 - Prime swats it away
 - Sinco spins downward
-- 
+- Prime misses a strike on Sinco
+- Prime fires spears downward at Sinco
 
 ## Part 23
 
