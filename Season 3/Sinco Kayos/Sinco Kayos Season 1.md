@@ -86,7 +86,8 @@
 
 - Osin and Sinco battle
 - Osin gets the upper hand
-- Sinco spins upwa
+- Sinco spins upward
+- Osin follows
 
 ## Part 16
 
