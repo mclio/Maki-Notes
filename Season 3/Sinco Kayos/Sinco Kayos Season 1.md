@@ -66,7 +66,12 @@
 	- Soweli
 - The battle begins
 
-- Sunoma uses electric
+- Sunoma uses electricity to stun everyone who moved
+	- Loje Waso
+	- Sinco
+	- Soweli
+
+- Lete Kon jumps towards Suno, t
 
 ## Part 15
 
