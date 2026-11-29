@@ -179,10 +179,13 @@
 - Sinco reaches the emerald first
 
 - Sinco  checks the radar
-- 
+- The 2 emeralds are moving to the next emerald fast
+
+- Sinco sprints to the next emerald
 
 ## Part 19
 
+- Sinco arrives at the 
 
 ## Part 20
 
