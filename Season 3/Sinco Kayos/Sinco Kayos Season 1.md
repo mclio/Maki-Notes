@@ -14,7 +14,9 @@
 ## Part 12
 ## Part 13
 - Sinco enters East Prime Devi
-- Sinco run
+- Sinco runs straight towards the emeralds location
+
+- Sinco arrives inside a vi
 ## Part 14
 ## Part 15
 ## Part 16
