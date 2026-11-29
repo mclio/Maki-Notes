@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 5 days, +4,510 net
+### 2026 — 5 days, +4,519 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-11-29 | 892 | 21 | 871 |
+| 2026-11-29 | 901 | 21 | 880 |
 | 2026-11-16 | 65 | 5 | 60 |
 | 2026-11-08 | 856 | 334 | 522 |
 | 2026-11-07 | 3227 | 1100 | 2127 |
@@ -21,7 +21,7 @@ like outside them.
 | --- | --- | ---: | ---: | ---: |
 | 2026-11-29 | README.md | 18 | 5 | 13 |
 | 2026-11-29 | Season 1/Granule/Granule.md | 3 | 0 | 3 |
-| 2026-11-29 | Season 1/Matty Season 1.md | 5 | 0 | 5 |
+| 2026-11-29 | Season 1/Matty Season 1.md | 14 | 0 | 14 |
 | 2026-11-29 | Season 1/Objectification/Objectification.md | 2 | 0 | 2 |
 | 2026-11-29 | Season 1/Objectification/Organizer/Objectification AUs.md | 2 | 0 | 2 |
 | 2026-11-29 | Season 1/Objectification/Organizer/Objectification Characters.md | 4 | 0 | 4 |
