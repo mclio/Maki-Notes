@@ -4,5 +4,6 @@
   "spellcheck": true,
   "readableLineLength": true,
   "showLineNumber": true,
-  "showInlineTitle": true
+  "showInlineTitle": true,
+  "newLinkFormat": "absolute"
 }
