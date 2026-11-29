@@ -123,7 +123,7 @@
 - Sinco appears in front of Sowe
 - Sinco has a lot of energy charged
 
-- Sinco expects his energy, blasting Sowe out of the ring
+- Sinco expells his energy, blasting Sowe out of the ring
 
 ## Part 17
 
