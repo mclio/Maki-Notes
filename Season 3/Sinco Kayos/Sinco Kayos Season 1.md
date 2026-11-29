@@ -106,7 +106,10 @@
 
 - Sinco speeds in front of Suno
 - Sinco attempts to taze them
-- It doesn't work8
+- It doesn't work
+
+- Sinco kicks Suno in the gut, stunning him
+- 
 
 ## Part 17
 
