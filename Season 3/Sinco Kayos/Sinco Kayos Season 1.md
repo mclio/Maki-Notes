@@ -134,9 +134,11 @@
 - Sinco has his emerald taken
 - Osin activates a fuse
 
-- SInco runs through the villiage
+- SInco runs through the village
 - Sinco saves as many people as he can
-- The villahe explodes
+- The village explodes
+
+- Sinco has saved l
 
 ## Part 18
 
