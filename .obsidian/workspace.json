@@ -11,10 +11,12 @@
             "id": "2008e7a9713da4fe",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "image",
+              "state": {
+                "file": "Season 3/Sinco Kayos/img/season 1/part1.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "part1"
             }
           }
         ]
@@ -199,10 +201,10 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "2008e7a9713da4fe",
+  "active": "38ff71c0b42f161d",
   "lastOpenFiles": [
     "Season 3/Sinco Kayos/img/season 1/20261128_035149.jpg",
-    "Season 3/Sinco Kayos/img/season 1/20261127_203105.jpg",
+    "Season 3/Sinco Kayos/img/season 1/part1.jpg",
     "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
     "Season 3/Clio Season 3.md",
     "Season 2/KesVerse/KesVerse.md",
