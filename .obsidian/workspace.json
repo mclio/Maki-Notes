@@ -11,12 +11,24 @@
             "id": "8b3f79dd6f2aaa80",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Season 3/Sinco Kayos/season 1/12.jpg"
+                "file": "Season 3/Sinco Kayos/Sinco Kayos.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-image",
-              "title": "12"
+              "icon": "lucide-file",
+              "title": "Sinco Kayos"
             }
           }
         ]
@@ -201,8 +213,9 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "6caabbe227c453de",
+  "active": "8b3f79dd6f2aaa80",
   "lastOpenFiles": [
+    "Season 3/Sinco Kayos/season 1/12.jpg",
     "Season 3/Sinco Kayos/season 2/03.jpg",
     "Season 3/Sinco Kayos/season 2/02.jpg",
     "Season 3/Sinco Kayos/season 2/01.jpg",
@@ -214,7 +227,6 @@
     "Season 3/Sinco Kayos/season 1/08.jpg",
     "Season 3/Sinco Kayos/season 1/07.jpg",
     "Season 3/Sinco Kayos/season 1/06.jpg",
-    "Season 3/Sinco Kayos/season 1/05.jpg",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
     "Season 3/Sinco Kayos/Sinco Kayos Season 1.md",
     "img/season.md",
