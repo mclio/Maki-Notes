@@ -248,4 +248,6 @@
 - Soyak throws himself in the air (telekinesis)
 
 - Vola jumps after him
-- Vola thinks Soyak is just gonna keep going and commits to attempting an 
+- Vola thinks Soyak is just gonna keep going and commits to attempting an intercept
+- Soyak changes course and begins shooting downward
+- Soyak 
