@@ -296,5 +296,11 @@
 	- Built to take a good amount of damage
 	- Built from scraps from old bases, labs, etc, and just from random tech scraps in general
 
-- Tirok: "Handle Osin and Vola"
+- Tirok: "Heal Osin and Vola"
 - Tirok: "I'll end him"
+
+- Sinco: "You can't!"
+- Sinco: "Retreat!"
+- Sinco: "He'll just use his telekinesis"
+
+- Ti
