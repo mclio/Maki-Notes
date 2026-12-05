@@ -496,4 +496,4 @@ Sinco speeds out the HQ
 - Sinco: "I'll surpass this before you"
 - Osin: "Well that's not fair"
 - Osin: "You have more latent power that can easily get you another form"
-- Osin: "You have more latent power that can easily get you another form"
+- Osin: "I'm still running on my sparks of power from 53 ASG!"
