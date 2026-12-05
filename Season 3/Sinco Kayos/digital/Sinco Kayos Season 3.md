@@ -438,4 +438,7 @@ The first figure sticks a hand out to Sinco
 
 - Sinco grabs his comms device and clicks a button
 - The coordinate display updates and Sinco is now last reported in HQ
-- 
+
+- Tirok notices that Sinco's up
+
+- Tirok: ""
