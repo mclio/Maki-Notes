@@ -695,5 +695,5 @@ Sinco speeds out the HQ
 "Idem faciemus (We shall do the same)"
 
 - Osin (whispering): "What?"
-- 
+
 - The Krether
