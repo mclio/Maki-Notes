@@ -256,4 +256,8 @@
 - Soyak effortlessly dodges with his telekinesis
 
 - Vola is healed by Sinco and charges towards Soyak
-- Soyak telekinetically holds the
+- Soyak telekinetically grabs them and uses them as a shield for Osins blasts
+- Osin stops his attack
+- Soyak throws Vola into Osin
+
+- S
