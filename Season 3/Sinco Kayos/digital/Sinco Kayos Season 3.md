@@ -718,5 +718,6 @@ Sinco speeds out the HQ
 - Osin: "C'mon!"
 - Tirok: "I guess?"
 - Osin: "Thank you"
-- Tirok: "But how're we gonna get you"
+- Tirok: "But how're we gonna get you there?"
+- Osin: "I can fly in my Kayos Spark form and I'm still workin"
  
