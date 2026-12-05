@@ -466,4 +466,7 @@ Sinco speeds out the HQ
 - A pouch is sitting on a rock
 	- Most likely carrying bien pills
 
-- Sinco: "You think you can"
+- Osin notices Sinco
+
+- Osin: "Yo!"
+- Sinco :"
