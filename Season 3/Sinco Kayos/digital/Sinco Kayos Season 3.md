@@ -218,4 +218,5 @@
 - The Kainers are down, about 500 - 600 of them
 
 - Sinco flies to the ground, staring down Soyak
- 
+
+# Part 7
