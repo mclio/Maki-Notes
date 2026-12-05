@@ -757,7 +757,8 @@ Sinco speeds out the HQ
 - Vola charges at Soyak
 - Osin joins
 
-- Vola and Osin both attempts many strike
+- Vola and Osin both attempt many strikes on Soyak which all get dodged
+- Soyak performs a feint on 
 
 # Part 97
 
