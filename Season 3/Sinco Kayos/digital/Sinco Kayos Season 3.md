@@ -111,4 +111,5 @@
 - Sinco: "I think it's only a matter of time before Soyak follows me"
 - Sinco: "So the empty land around Saevio is probably going to have to be where we all rendezvous"
 - Vola: "I see."
-- Sinco: "How's your "
+- Sinco: "What's your energy at?"
+- Vola: ""
