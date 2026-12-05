@@ -591,3 +591,4 @@ Sinco speeds out the HQ
 - Soyak: "Oh?"
 - Soyak: "Because you'll spy on me right?"
 - Sinco: "..!"
+- Soyak: ""
