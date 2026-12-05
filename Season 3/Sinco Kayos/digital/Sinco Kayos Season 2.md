@@ -1,5 +1,3 @@
-# Sinco Kayos Season 2 (Digital Edition)
-
 # Part 38
 
 - November 4th, 53 A.S.G.  

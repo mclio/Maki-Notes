@@ -1,5 +1,3 @@
-# Sinco Kayos Season 1 (Digital Edition)
-
 # Part 1
 
 - Tirok is using greenery as a power source  
