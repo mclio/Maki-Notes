@@ -89,4 +89,4 @@
 
 - Second Devi is to fragile to risk bringing Soyak over there
 - Audax Ars is the root of all their technology, that cannot be risked no matter what
-- Saevio is
+- Saevio is home to many
