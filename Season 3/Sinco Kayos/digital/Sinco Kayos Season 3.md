@@ -700,4 +700,7 @@ Sinco speeds out the HQ
 
 # Part 95
 
-- Tirok: "You"
+- Tirok: "You wanna..."
+- Tirok: "Go to Mars?"
+
+
