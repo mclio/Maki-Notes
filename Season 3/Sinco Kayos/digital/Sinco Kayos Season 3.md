@@ -246,4 +246,6 @@
 - Soyak has landed safely (telekinesis)
 - All of the Order Bringers fire energy beams at Soyak
 - Soyak throws himself in the air (telekinesis)
-- 
+
+- Vola jumps after him
+- Vola thinks Soyak is just gonna keep going and commits to attempting an 
