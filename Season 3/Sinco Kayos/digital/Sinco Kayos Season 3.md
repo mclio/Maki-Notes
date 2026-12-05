@@ -585,4 +585,3 @@ Sinco speeds out the HQ
 - Sinco grabs him in the air and brings him to Vola
 - Sinco heals both Osin and Vola
  - They're both unconscious still
- - 
