@@ -362,4 +362,5 @@
 
 - Tirok: "You're suggesting spy tech?"
 - Sinco: "Spy gear, spy tech..."
-- Sinco: "We can be"
+- Sinco: "A spy drone would be satisfactory"
+- Si
