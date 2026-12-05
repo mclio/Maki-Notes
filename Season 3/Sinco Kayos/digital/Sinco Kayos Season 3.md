@@ -313,4 +313,4 @@
 
 - Soyak throws several corpses at Sinco with his telekinesis
 - Sinco teleports to Tirok
-- Sinco te
+- Sinco teleports
