@@ -140,4 +140,6 @@
 - Sinco: "Charge them with our Kayos Spark Forms and Vola in their Light Form"
 - Osin: "Oh hell yeah, we can finally see that in action"
 - Vola: "Yeah yeah"
-- Vola: "I'm movin'"
+- Vola: "I'm movin' quick though"
+- Sinco: "That's the plan"
+- Sinco: "Handle fast"
