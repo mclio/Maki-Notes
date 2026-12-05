@@ -595,3 +595,5 @@ Sinco speeds out the HQ
 - Sinco: "..!"
 - Soyak: "I can read minds now Sinco"
 - Soyak: "I know of that spy drone and your latin"
+
+- Soyak teleports
