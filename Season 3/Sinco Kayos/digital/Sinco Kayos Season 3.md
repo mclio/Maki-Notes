@@ -719,5 +719,6 @@ Sinco speeds out the HQ
 - Tirok: "I guess?"
 - Osin: "Thank you"
 - Tirok: "But how're we gonna get you there?"
-- Osin: "I can fly in my Kayos Spark form and I'm still workin"
+- Osin: "I can fly in my Kayos Spark form and I'm still working on figuring out how to do it in base"
+- Tirok: "Yeah but that uses up your energy, especially when you go fast"
  
