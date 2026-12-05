@@ -526,3 +526,5 @@ Sinco speeds out the HQ
 
 - Sinco: "TIROK!"
 - Tirok: "It's ready!"
+
+- Tirok 
