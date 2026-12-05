@@ -516,3 +516,4 @@ Sinco speeds out the HQ
 	- 5 years before the first sui generis / super human was created in 1973 AD, leading to the ASG year format afterward (After Sui Generis)
 
 - Sinco and Osins communicators vibrate
+- Sinco puts up his immediately, pausing their training
