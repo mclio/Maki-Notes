@@ -523,3 +523,6 @@ Sinco speeds out the HQ
 - Sinco: "Headquarters, NOW"
 
 - Sinco and Osin speed over to The Order Bringers HQ
+
+- Sinco: "TIROK!"
+- Tirok: "It's ready!"
