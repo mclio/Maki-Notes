@@ -8,8 +8,7 @@
 
 - Can that truly be a good thing though?
 
-6.282
-- The population has fallen to 5.43 million
+- The population has fallen to 5.430 million
 - Progress on rebuilding gets delayed by abuse of power
 
 - The order and balance is gone
