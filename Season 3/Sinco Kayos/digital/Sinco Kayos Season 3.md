@@ -606,4 +606,5 @@ Sinco speeds out the HQ
 - Soyak: "I am going to prevent it"
 
 - Soyak materializes an ice spike that he nearly stabs through Sincos heart
-- Sinco shifted over just eno
+- Sinco shifted over just enough for it to miss
+- Sinco fires an energy blast at S
