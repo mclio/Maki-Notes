@@ -340,4 +340,5 @@
 - Sinco: "Vola"
 - Sinco: "You told the people of Saevio to evacuate right?"
 - Vola: "No"
-- Vola: "I had just gotten the "
+- Vola: "I had just gotten the message from the Messerec a little bit before you appeared"
+- Vola: "I knew you'd get "
