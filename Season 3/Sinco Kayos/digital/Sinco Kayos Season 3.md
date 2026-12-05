@@ -477,3 +477,4 @@ Sinco speeds out the HQ
 - Sinco: "Yeah"
 - Sinco: "That might work"
 - Sinco: "But it's just power"
+- Sinco: "You can atleast try"
