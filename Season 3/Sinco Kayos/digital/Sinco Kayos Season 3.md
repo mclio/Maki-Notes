@@ -612,4 +612,7 @@ Sinco speeds out the HQ
 - Sinco attempts to get back up but Soyak holds him in place telekinetically
 - Soyak stabs Sinco in the heart
 
-- Vola g
+- Vola gets up and fires a full-power attack at Soyak
+- Soyak teleports away
+
+- O
