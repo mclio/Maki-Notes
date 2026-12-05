@@ -137,4 +137,5 @@
 - Sinco nods at Osin
 
 - Osin: "What's the plan Dux?"
-- Sinco: "Charge "
+- Sinco: "Charge them with our Kayos Spark Forms and Vola in their Light Form"
+- Osin: "Oh hell w"
