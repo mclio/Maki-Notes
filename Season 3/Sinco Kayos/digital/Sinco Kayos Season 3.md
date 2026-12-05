@@ -292,6 +292,7 @@
 
 - Sinco looks over
 - It's Tirok in his new robot body that he has been working on
-	- More built-in weaponry
-	- Build to take a good amount of damage
-	- Build from scraps from old bases, 
+	- More built-in weaponry and defence
+	- Built to take a good amount of damage
+	- Built from scraps from old bases, labs, etc, and just from random tech scraps
+	
