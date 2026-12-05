@@ -326,4 +326,6 @@
 
 - Tirok: "Alright, lets see where all of you are at"
 
-- One of Tiroks 
+- One of Tiroks hands transforms into a scanner of sorts
+- Tirok goes from Vola to Osin to Sinco, scanning them
+- 
