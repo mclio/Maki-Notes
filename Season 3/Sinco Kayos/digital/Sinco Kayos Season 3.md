@@ -108,4 +108,4 @@
 
 - Sinco quickly grabs his comms device and clicks a button
 
-- Sinco
+- Sinco: "I think it's only a matter of time before Soyak "
