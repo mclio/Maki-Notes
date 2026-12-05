@@ -492,3 +492,6 @@ Sinco speeds out the HQ
 - Sinco transforms into his Kayos Spark form
 
 - Sinco: "Why don't we find out?"
+- Sinco: "I bet"
+- Sinco: "I'll surpass this before you"
+- Osin: "Wel"
