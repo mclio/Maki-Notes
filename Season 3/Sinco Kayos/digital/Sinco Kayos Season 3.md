@@ -157,4 +157,4 @@
 - Osin: "Is that why you've become so solemn?"
 - Sinco: "..."
 - Sinco: "Maybe subtly... On accident"
-- Sinco: "I did try to fix it earlier on but I "
+- Sinco: "I did try to fix it earlier, but the Earths restoration became more important"
