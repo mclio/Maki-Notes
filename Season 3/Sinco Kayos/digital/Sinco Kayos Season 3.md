@@ -562,4 +562,6 @@ Sinco speeds out the HQ
 
 - Osin: "You were not that powerful last time!"
 - Osin: "What the fuck?"
-- Soyak: "What better vessel for my master then the one he already par"
+- Soyak: "What better vessel for my master then the one he already partially lives in?"
+- Soyak: "I now hold the power and energy of millions"
+- Soyak: "And my only obstacles that "
