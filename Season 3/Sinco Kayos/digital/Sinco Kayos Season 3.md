@@ -652,4 +652,4 @@ Sinco speeds out the HQ
 - May 13th
 
 - Osin wakes up in the middle of the night
-- There's a light coming from the main r of the HQ
+- There's a light coming from the main room of the HQ
