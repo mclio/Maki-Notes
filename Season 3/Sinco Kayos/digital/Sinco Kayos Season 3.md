@@ -459,3 +459,6 @@ Sinco speeds out the HQ
 
 - Sinco arrives in the ancient wasteland Osin's in
 	- It's the old ancient ruins from part 39
+
+- Osin is powering up
+- A bag is 
