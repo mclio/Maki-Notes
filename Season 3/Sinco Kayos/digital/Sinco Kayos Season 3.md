@@ -255,4 +255,5 @@
 - Osin fires beams at Soyak
 - Soyak effortlessly dodges with his telekinesis
 
-- Vola is healed by Sinco and g
+- Vola is healed by Sinco and charges towards Soyak
+- Soyak telekinetically holds the
