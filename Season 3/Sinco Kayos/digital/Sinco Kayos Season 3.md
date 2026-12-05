@@ -417,7 +417,7 @@ The first figure sticks a hand out to Sinco
 
 "Sinco"
 
-"Wake up"
+"Expergiscere (Wake up)"
 
 "Your time is comming"
 
