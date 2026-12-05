@@ -212,5 +212,5 @@
 - Osin spins through several Kainers and transforms as he uncurls and kicks a Kainer to the dirt, white sparkles and silver hair
 
 - The Kainers charge Osin and Vola
-- Vola 
+- Vola charges back with their rage fueling another transformation into their light form which allows them to 
  
