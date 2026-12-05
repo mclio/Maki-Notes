@@ -746,6 +746,9 @@ Sinco speeds out the HQ
 
 - Soyak: "Hello"
 
+- The door is knocked down
+- Vola fires a beam at Soyak
+
 # Part 97
 
 # Part 98
