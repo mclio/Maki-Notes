@@ -812,7 +812,9 @@ Sinco speeds out the HQ
 - Tirok: "Osin!"
 
 - Osin runs to the HQ doors
-- Soyak intercepts him and kicks 
+- Soyak intercepts him and kicks him to the floor
+- Vola charges at Soyak
+- Vola stops midway, performing a feint on Soy
 
 # Part 98
 
