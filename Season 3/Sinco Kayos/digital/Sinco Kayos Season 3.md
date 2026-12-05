@@ -839,7 +839,8 @@ Sinco speeds out the HQ
 - Vola keeps intercepting it and throwing him away
 
 - Vola throws Soyak into an ocean
-- Soyak 
+- Soyak floats upward
+- The ocean begins to form a 
 
 # Part 99
 
