@@ -573,4 +573,5 @@ Sinco speeds out the HQ
 - A chunk of ground flies in front of them that they collide with
 - The ground gets thrown alongside Vola
 - Osin charges at Soyak
-- Soyak 
+- Soyak lets him
+- Osin is about
