@@ -692,4 +692,5 @@ Sinco speeds out the HQ
 
 
 
-""
+"For if our traitor brother Kayos wishes to interfere in our plans once more"
+"We shall do asc"
