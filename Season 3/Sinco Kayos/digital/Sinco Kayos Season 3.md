@@ -753,7 +753,10 @@ Sinco speeds out the HQ
 - Osin: "DAD!"
 - Tirok: "Okay fine! Give me a second"
 
-- Tirok runs to h
+- Tirok runs to his lab
+- Soyak slowly flies into the headquarters
+
+- Soyak: ""
 
 # Part 97
 
