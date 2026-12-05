@@ -134,4 +134,6 @@
 - Osin: "Sup guys"
 - Vola: "Hey"
 
-- Sinco 
+- Sinco nods at Osin
+
+- Osin: "What's the plan ?"
