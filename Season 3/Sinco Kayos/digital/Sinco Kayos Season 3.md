@@ -361,4 +361,5 @@
 - Sinco: "We can kill him"
 
 - Tirok: "You're suggesting spy tech?"
-- Sinco: "Spy gear, tech"
+- Sinco: "Spy gear, spy tech..."
+- Sinco: "We can be"
