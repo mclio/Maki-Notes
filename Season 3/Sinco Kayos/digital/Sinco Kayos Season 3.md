@@ -757,7 +757,7 @@ Sinco speeds out the HQ
 - Vola charges at Soyak
 - Osin joins
 
-- Vola and Osin both attempt fl
+- Vola and Osin both attempts many strike
 
 # Part 97
 
