@@ -823,6 +823,9 @@ Sinco speeds out the HQ
 
 - Osin runs to Tirok
 
+- Tirok: "Here"
+- 
+
 # Part 99
 
 # Part 100
