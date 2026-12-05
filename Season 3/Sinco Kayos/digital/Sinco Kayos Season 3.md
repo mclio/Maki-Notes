@@ -116,7 +116,7 @@
 - Sinco: "Then I recommend you go straight into that 'Light Form' of yours"
 - Vola: "But-"
 
-- Vola gets interu
+- Vola gets interuppted
 
 - Sinco: "It gives you extra speed and power"
 - Sinco: "It'll be what we need"
