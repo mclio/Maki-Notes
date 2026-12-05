@@ -184,7 +184,7 @@
 - Soyak appears in the distance
 - Vola notices first
 
-- Vola: "He's back"
+- Vola: "He's here"
 - Osin: "Guess he really wanted the attention"
 - Sinco: "Get ready"
 
@@ -198,4 +198,6 @@
 
 - Vola charges a bunch of Kainers with rage and bulldozes through countless many
 - Osin uses his hands to slice through many Kainers by vibrating them to extreme speeds
-	- He does accidentally phase through them instead though which ruins his r
+	- He does accidentally phase through them instead though which ruins his rhythm
+
+- Sinco stands in the middle
