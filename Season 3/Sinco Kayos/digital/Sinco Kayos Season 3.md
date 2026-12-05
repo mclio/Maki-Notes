@@ -307,4 +307,8 @@
 
 - Tirok: "Fine"
 
-
+- Tirok begins to run away
+- Sinco teleports to Osin and Vola
+- He heals them
+- He grabs them
+- He teleports to 
