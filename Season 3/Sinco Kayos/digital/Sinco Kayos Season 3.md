@@ -534,4 +534,5 @@ Sinco speeds out the HQ
 - Osin: "Yep"
 - Vola: "Yes"
 
-- 
+- Sinco runs off north
+- Osin grabs Vola and 
