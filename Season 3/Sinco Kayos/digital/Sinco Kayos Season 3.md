@@ -668,9 +668,9 @@ Sinco speeds out the HQ
 "Mars"
 
 
-"Mars est quo tibi eundum est. (Mars is where you need to go)"
+"Mars est quo tibi eundum est (Mars is where you need to go)"
 
-"Res ibi est. (There is an object there)"
+"Res ibi est (There is an object there)"
 
 "The Shard of Creation"
 "The Shafen"
