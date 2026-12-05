@@ -48,3 +48,4 @@
 
 - Soyak: "Kainers! Attack!"
 
+- An army of people comes out from hiding spots
