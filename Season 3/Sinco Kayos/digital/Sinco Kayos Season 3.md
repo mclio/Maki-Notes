@@ -605,6 +605,5 @@ Sinco speeds out the HQ
 - Soyak: "Something that'd make you even more powerful"
 - Soyak: "I am going to prevent it"
 
-- Soyak materializes an ice spike that he stabs through Sincos heart
-
-- 
+- Soyak materializes an ice spike that he nearly stabs through Sincos heart
+- Sinco shifted over just eno
