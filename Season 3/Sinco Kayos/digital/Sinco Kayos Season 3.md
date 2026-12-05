@@ -188,4 +188,6 @@
 - Osin: "Guess he really wanted the attention"
 - Sinco: "Get ready"
 
-- The Kainers appear behind
+- The Kainers appear behind Soyak, walking in and creating a circle in which The Order Bringers are the center of
+
+- 
