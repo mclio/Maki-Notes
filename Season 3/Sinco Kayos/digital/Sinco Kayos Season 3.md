@@ -112,4 +112,5 @@
 - Sinco: "So the empty land around Saevio is probably going to have to be where we all rendezvous"
 - Vola: "I see."
 - Sinco: "What's your energy at?"
-- Vola: ""
+- Vola: "Just about full"
+- Sinco: "Then I recommend you go straight into that '"
