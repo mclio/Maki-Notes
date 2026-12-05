@@ -556,6 +556,7 @@ Sinco speeds out the HQ
 
 - The Order Bringers look over
 - Soyak is just sitting besides them
+
 - Soyak slowly lifts his palm upward
 
 - A massive energy blast comes out of his palm
@@ -568,3 +569,4 @@ Sinco speeds out the HQ
 - Osin: "Oh fuck"
 
 - The ground crumbles as pieces of it fly at Sinco, Osin, and Vola
+- Vola transforms into their Kayos Spark form 
