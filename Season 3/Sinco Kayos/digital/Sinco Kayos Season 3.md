@@ -154,4 +154,4 @@
 - Sinco: "Primary issue I see with Kayos Spark that needs improvement is the energy consumption"
 - Sinco: "It's too emotional a form"
 - Sinco: "It causes waste"
-- Osin: ""
+- Osin: "Is that why you've become so "
