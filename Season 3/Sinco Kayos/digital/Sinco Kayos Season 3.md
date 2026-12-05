@@ -129,3 +129,6 @@
 - Sinco: "Good"
 
 # Part 92
+- Osin arrives in Saevio
+
+- Osin: "Sup guys"
