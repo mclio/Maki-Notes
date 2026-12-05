@@ -181,4 +181,6 @@
 
 # Part 93
 
-- Soyak
+- Soyak appears in the distance
+
+- Sinco: "Stand your ground"
