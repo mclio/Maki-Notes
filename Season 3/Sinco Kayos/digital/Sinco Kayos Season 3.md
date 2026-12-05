@@ -63,4 +63,9 @@
 - The children are killed by The Kainers and they begin to run through the village to kill everyone they can
 
 - Soyak approaches Sinco
-- Sinco teleports behind Soyak
+- Sinco teleports behind Soyak and attempts to strike him
+- Soyak swipes a hand and Sinco is flung backwards
+
+- Sinco teleports away
+
+- 
