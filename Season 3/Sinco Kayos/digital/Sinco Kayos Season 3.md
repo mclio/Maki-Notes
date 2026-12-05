@@ -6,4 +6,7 @@
 
 - Power
 
-- Can that true
+- Can that truly be a good thing though?
+
+- The population has fallen to 43-44 million
+- P
