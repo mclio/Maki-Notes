@@ -497,6 +497,8 @@ Sinco speeds out the HQ
 - Osin: "Well that's not fair"
 - Osin: "You have more latent power that can easily get you another form"
 - Osin: "I'm still running on my sparks of power from 53 ASG!"
+	- He's referring to 
+
 - Sinco (Mockingly): "Awww"
 - Sinco (Mockingly): "What's wrong?"
 - Sinco (Mockingly): "Scared you'll fall behind even further?"
