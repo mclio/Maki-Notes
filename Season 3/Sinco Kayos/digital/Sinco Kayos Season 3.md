@@ -265,4 +265,7 @@
 - Soyak tries to throw corpses on them but they're evaded
 - The Sincos charge beam attacks
 - Soyak telekinetically grabs Osin and Vola and shields himself with them
-- All the Sinco after images 
+- All the Sinco after images disappear
+- Sinco is no where to be seen
+
+- Soyak tosses Osin a
