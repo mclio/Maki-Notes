@@ -373,3 +373,7 @@
 - Tirok: "What?"
 - Osin: "What?"
 - Sinco: "What?"
+
+- Vola lifts their head up
+
+- Vola: "What?"
