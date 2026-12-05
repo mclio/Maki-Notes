@@ -276,7 +276,7 @@
   "syntaxStyle": "text",
   "checksEnabled": true,
   "checkStyle": "line",
-  "checkFiller": true,
+  "checkFiller": false,
   "checkFillerSoft": false,
   "checkFillerColor": "#8a7fd1",
   "checkPassive": false,
@@ -701,7 +701,7 @@
     "Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md": 3137,
     "Season 3/Sinco Kayos/digital/Sinco Kayos Season 1.md": 3513,
     "Season 3/Sinco Kayos/digital/Sinco Kayos Season 2.md": 4461,
-    "Season 3/Sinco Kayos/digital/Sinco Kayos.md": 4
+    "Season 3/Sinco Kayos/digital/Sinco Kayos.md": 7974
   },
   "exportOpts": {
     "format": "docx",
