@@ -366,4 +366,6 @@
 - Tirok: "That's possible"
 - Tirok: "Wireless connection, controller, camera..."
 - Tirok: "The camera might be a challenge"
-- Sin: ""
+- Sinco: "Can it be done?"
+- Tirok: "With time"
+- S
