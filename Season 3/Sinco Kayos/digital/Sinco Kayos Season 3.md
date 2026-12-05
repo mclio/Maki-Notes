@@ -636,4 +636,5 @@ Sinco speeds out the HQ
 - Tirok: "We'll do it again"
 - Osin: "What can we do dad?"
 - Osin: "What can we do?"
-- Osin: "What can we do?"
+- Tirok: "Osin"
+- Tirok: "Just be patient"
