@@ -28,3 +28,5 @@
 
 - Soyaks goal is to harvest as much energy and power as he can into a form for Kayos to posses
 - For Kayos speaks to him and pushes him to this goal
+
+- And May 8th, 1 AKA
