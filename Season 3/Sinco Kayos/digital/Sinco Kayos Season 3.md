@@ -520,4 +520,6 @@ Sinco speeds out the HQ
 
 - "Soyak has been reported heading north"
 
-- Sinco: ""
+- Sinco: "Headquarters, NOW"
+
+- Sinco and Osin speed over to The Order Bringers HQ
