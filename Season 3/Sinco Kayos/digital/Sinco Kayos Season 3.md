@@ -598,4 +598,4 @@ Sinco speeds out the HQ
 
 - Soyak teleports behind Sinco and kicks him to the floor
 
-- Soyak: "My master tells me that "
+- Soyak: "My master warned me that "
