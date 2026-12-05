@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: Maki Notes
-- written: 2026-12-05 08:16:08
+- written: 2026-12-05 11:54:27
 
 ```json
 {
@@ -693,7 +693,11 @@ not the plugin folder — can get everything back.
   "historyCountPasted": false,
   "historyBaselines": {
     "README.md": 26,
-    "Word-Smith/WS.md": 3
+    "Word-Smith/WS.md": 3,
+    "Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md": 3137,
+    "Season 3/Sinco Kayos/digital/Sinco Kayos Season 1.md": 3513,
+    "Season 3/Sinco Kayos/digital/Sinco Kayos Season 2.md": 4461,
+    "Season 3/Sinco Kayos/digital/Sinco Kayos.md": 7974
   },
   "exportOpts": {
     "format": "docx",
