@@ -731,5 +731,7 @@ Sinco speeds out the HQ
 - Vola: "We could use you down here"
 - Vola: "It's only a matter of time before Soyak starts more trouble"
 - Vola: "Or maybe before he finds us"
-- Osin: "That's why"
+- Osin: "That's why I want to do it now"
+- Osin: "Not only can we get Sinco right back in the fight"
+- Osin: "It means we'll be ready "
  
