@@ -587,4 +587,6 @@ Sinco speeds out the HQ
 - They're both unconscious still
 
 - Soyak: "They're having a nice dream"
-- Sinco: ""
+- Sinco: "You're not going to win this time"
+- Soyak: "Oh?"
+- Soyak: "Oh?"
