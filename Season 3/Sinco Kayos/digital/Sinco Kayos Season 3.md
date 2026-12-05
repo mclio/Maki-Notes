@@ -717,5 +717,6 @@ Sinco speeds out the HQ
 - Osin: "Latine loqui scio!! (I know how to speak Latin!)"
 - Osin: "C'mon!"
 - Tirok: "I guess?"
-- 
+- Osin: "Thank you"
+- Tirok: "But how're we gonna get you"
  
