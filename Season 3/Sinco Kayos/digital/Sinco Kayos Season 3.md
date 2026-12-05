@@ -614,5 +614,6 @@ Sinco speeds out the HQ
 
 - Vola gets up and fires a full-power attack at Soyak
 - Soyak teleports away
+- Osin gets up
 
-- O
+- 
