@@ -74,8 +74,8 @@
 - May 9th
 
 - Sinco has arrived in The New Nation, the home of The Order Bringers
-- Sinco heads in to their headquarters and activates the Messerec (message recorder)
+- Sinco heads in to their headquarters and activates the Messerec (Message Recorder)
 
 - Sinco: "Soyak is back with an army"
 
-- Sinco 
+- Sinco then immediately 
