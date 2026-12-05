@@ -512,4 +512,4 @@ Sinco speeds out the HQ
 - May 12th
 
 - Sinco and Osin are back in the Ancient Ruins training
-- They have discovered it's where the Kayos Emeralds where discovered in 1968 A.D.
+- They have discovered it's where the Kayos Emeralds where discovered in 1968 AD, 6 years before 
