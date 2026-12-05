@@ -315,4 +315,4 @@
 - Sinco teleports to around Tirok
 - Sinco teleports away
 
-- Soyak begins to harvest the corpse
+- Soyak begins to harvest the Kainer corpses for energy and power
