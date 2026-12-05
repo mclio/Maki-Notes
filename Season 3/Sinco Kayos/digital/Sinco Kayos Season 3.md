@@ -188,4 +188,4 @@
 - Osin: "Guess he really wanted the attention"
 - Sinco: "Get ready"
 
-- 
+- The Kainers appear behind
