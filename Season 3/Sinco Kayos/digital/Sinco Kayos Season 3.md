@@ -795,8 +795,10 @@ Sinco speeds out the HQ
 - Vola: "Uhh"
 - Osin: "The dude we fought with..."
 - Osin: "When I first used the Kayos Emerald Ritual"
-- Vola: "Oh!"
-- Vola
+- Vola: "Oh! Anger-Fuel"
+- Vola: "What about him?"
+- Osin: "Think he could help here?"
+- Vola: "I think that'd deadass be more fuel to the f"
 
 # Part 98
 
