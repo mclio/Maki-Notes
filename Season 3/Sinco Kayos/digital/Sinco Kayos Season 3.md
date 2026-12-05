@@ -631,3 +631,4 @@ Sinco speeds out the HQ
 - Osin: "Soyak is out there getting more powerful"
 - Osin: "And we can't keep up or attack in any meaningful way"
 - Vola: "You think I know?"
+- Tirok: "We "
