@@ -435,4 +435,6 @@ The first figure sticks a hand out to Sinco
 	- Vola last reported in West Second Devi
 	- Tirok last reported in HQ
 	- Sinco last reported in Saevio
-	- 
+
+- Sinco grabs his comms device and clicks a button
+- The coordinate display updates and Sinco is now last reported in HQ
