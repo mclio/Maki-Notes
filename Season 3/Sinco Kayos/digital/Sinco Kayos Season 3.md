@@ -780,7 +780,12 @@ Sinco speeds out the HQ
 
 # Part 97
 
-- Osin bursts out the ground and jumps to Vol
+- Osin bursts out the ground
+- Vola runs to Osin
+
+- Osin: "You remember bomb-head?"
+- Vola: "Uhmm"
+- Vo
 
 # Part 98
 
