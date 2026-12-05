@@ -836,7 +836,10 @@ Sinco speeds out the HQ
 - Osin transforms into his Kayos Spark form and flies upward
 
 - Soyak is attempting to try and get closer to Osin
-- Vol
+- Vola keeps intercepting it and throwing him away
+
+- Vola throws Soyak into an ocean
+- Soyak 
 
 # Part 99
 
