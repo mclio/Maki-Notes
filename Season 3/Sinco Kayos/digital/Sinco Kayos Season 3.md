@@ -560,4 +560,6 @@ Sinco speeds out the HQ
 
 - A massive energy blast comes out of his palm
 
-- Osin: "You w"
+- Osin: "You were not that powerful last time!"
+- Osin: "What the fuck?"
+- Soyak: "What better vessel for my master then the one he already par"
