@@ -475,3 +475,5 @@ Sinco speeds out the HQ
 - Osin: "Get stronger"
 - Osin: "Y'know?"
 - Sinco: "Yeah"
+- Sinco: "That might work"
+- Sinco: "But it's just power"
