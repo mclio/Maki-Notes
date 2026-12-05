@@ -73,4 +73,4 @@
 
 - May 9th
 
-- Sinco has arrived in The New 
+- Sinco has arrived in The New Nation, the homebase
