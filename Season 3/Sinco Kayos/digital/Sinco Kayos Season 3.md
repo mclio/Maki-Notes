@@ -674,3 +674,9 @@ Sinco speeds out the HQ
 
 "The Shard of Creation"
 "The Shafen"
+
+
+
+
+
+"It can bring "
