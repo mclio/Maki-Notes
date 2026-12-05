@@ -687,3 +687,9 @@ Sinco speeds out the HQ
 - Osin: "Who are you???"
 
 "Krether sum (I am a Krether)"
+
+"Et hic sum ut Sinco ascendere adiuvem. (And I am here to help Sinco ascend)"
+
+
+
+""
