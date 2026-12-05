@@ -765,7 +765,10 @@ Sinco speeds out the HQ
 - Soyak: "But you people are fun to toy with!"
 
 - Osin performs a feint on Soyak, pretending to try and fire an energy beam
-- Soyak puts his g
+- Soyak puts his guard up
+- Osin uses both his legs to kick Soyak in the groin
+- Soyak is hurt
+- Osin jumps up 
 
 # Part 97
 
