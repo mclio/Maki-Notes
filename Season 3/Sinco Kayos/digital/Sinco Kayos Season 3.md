@@ -204,4 +204,5 @@
 - Sinco dodges or phases through the attacks
 - Eventually Sinco gets dogpiled
 
-- A b
+- A beam of light emerges from within the pile
+- Sinco shoots out, golden hair and white sparkles
