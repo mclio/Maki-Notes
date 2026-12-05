@@ -213,7 +213,7 @@
 - Osin spins through several Kainers and transforms as he uncurls and kicks a Kainer to the dirt, white sparkles and silver hair
 
 - The Kainers charge Osin and Vola
-- Vola charges back with their rage fueling another transformation into their light form which allows them to kill their attackers effortlessly, their entire body glowing white besides their eyes which glow light blue, their base hair color
+- Vola charges back with their rage fueling another transformation into their light form which allows them to kill their attackers effortlessly, their entire form glowing white besides their eyes which glow light blue, their base form hair color
 - Osin styles on his attackers and kills them with one big energy beam
 
 - The Kainers are down, about 500 - 600 of them
