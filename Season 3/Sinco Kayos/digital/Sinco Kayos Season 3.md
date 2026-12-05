@@ -368,4 +368,4 @@
 - Tirok: "The camera might be a challenge"
 - Sinco: "Can it be done?"
 - Tirok: "With time"
-- S
+- Sinco: "Good enough"
