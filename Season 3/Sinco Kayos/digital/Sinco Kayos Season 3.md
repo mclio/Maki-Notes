@@ -621,4 +621,5 @@ Sinco speeds out the HQ
 
 # Part 93
 
-- 
+- Order Bringers HQ
+- Sinco is dead
