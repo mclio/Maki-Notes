@@ -97,3 +97,7 @@
     - And there's a large amount of empty space around it
 
 - Sinco leaves the HQ after turning off all devices and closing the entrance and heads for Saevio
+
+# Part 91
+
+- Sinco
