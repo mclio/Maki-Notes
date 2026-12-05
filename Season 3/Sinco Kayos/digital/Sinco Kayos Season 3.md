@@ -600,6 +600,6 @@ Sinco speeds out the HQ
 
 - Soyak: "My master warned me that something was coming for you"
 - Soyak: "I am going to prevent it"
-- Soyak: "Then I will harvest the entire "
+- Soyak: "Then I will harvest the entire Earth"
 
 - Soyak materializes an ice spike that 
