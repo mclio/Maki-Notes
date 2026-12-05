@@ -356,4 +356,4 @@
 - Sinco: "..."
 - Sinco: "His telekinesis is a big problem..."
 - Sinco: "He isn't omnipotent however"
-- Sinco: "We "
+- Sinco: "We need to find where he operates"
