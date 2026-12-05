@@ -624,4 +624,4 @@ Sinco speeds out the HQ
 - Order Bringers HQ
 
 - Sinco is dead
-- His body is held within a impedom tube (impedo letum)design to preserve it and prevent it's decomposition
+- His body is held within a impetum tube to preserve it and prevent it's decomposition
