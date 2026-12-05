@@ -60,7 +60,7 @@
 - Sinco cannot handle it all
 - Soyak grabs Sinco telekinetically and tosses him into the ground
 
-- The children are killed by The Kainers and they run through the village to kill everyone they can
+- The children are killed by The Kainers and they begin to run through the village to kill everyone they can
 
 - Soyak approaches Sinco
-- Sinco 
+- Sinco teleports behind Soyak
