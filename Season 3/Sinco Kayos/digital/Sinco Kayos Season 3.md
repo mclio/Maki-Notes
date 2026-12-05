@@ -91,8 +91,8 @@
 
 - Second Devi is to fragile to risk bringing Soyak over there
 - Audax Ars is the root of all their technology, that cannot be risked no matter what
-- Saevio only has villages in it as far as Sinco knows
+- Saevio only has villages in it as far as Sinco knows for it's an ancient land repurposed for civilization
     - And not even a lot, even better
-    - And there's a large amount
+    - And there's a large amount of empty space around it
 
 - Sinco leaves the HQ after turning off all devices and closing the entrance and heads for Saevio
