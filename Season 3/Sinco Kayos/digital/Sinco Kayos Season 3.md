@@ -596,4 +596,6 @@ Sinco speeds out the HQ
 - Soyak: "I can read minds now Sinco"
 - Soyak: "I know of that spy drone and your latin"
 
-- Soyak teleports
+- Soyak teleports behind Sinco and kicks him to the floor
+
+- Soyak: "My master tells me that "
