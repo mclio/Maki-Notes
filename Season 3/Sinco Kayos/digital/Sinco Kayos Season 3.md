@@ -844,7 +844,7 @@ Sinco speeds out the HQ
 - The ocean hammer quickly begins to fall over towards Vola
 - Vola attempts escape
 - The ocean hammer hits them and they begin to fall downward with the hammer
-- Vola quickly reverts to their 
+- Vola quickly reverts to their Kayos Spark form and back into their Light form, creating a disturbance in the water that lets them get out and chase S
 
 # Part 99
 
