@@ -151,7 +151,7 @@
 - Osin: "You have a lot of chunks of Kayos power in you"
 - Osin: "What've you been doin'?"
 - Sinco: "I've been focusing on my new abilities more than my power"
-- Sinco: "That's the only power I"
+- Sinco: "I've honestly surpressed the power for a while"
 - Sinco: "The primary issue with Kayos Spark that needs improvement is the energy waste"
 - Sinco: "It's too emotional a form"
 - Sinco: "It causes waste"
