@@ -9,4 +9,9 @@
 - Can that truly be a good thing though?
 
 - The population has fallen to 43-44 million
-- P
+- Progress on rebuilding gets delayed by abuse of power
+
+- The order and balance is gone
+- Only chaos remains
+
+- 
