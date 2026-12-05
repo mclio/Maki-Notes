@@ -207,3 +207,5 @@
 - A beam of light emerges from within the pile
 - Sinco shoots out, golden hair and white sparkles
 - Sinco fires a blast below him and the Kainers that dogpiled him are all killed effortlessly
+
+- Vola is in the middle of attacking when they
