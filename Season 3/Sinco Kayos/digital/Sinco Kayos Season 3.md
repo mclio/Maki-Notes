@@ -19,3 +19,4 @@
 - Tirok helps technology redevelop
 - Osin helps establish villages and cities of sorts
 - Vola helps bring culture and religion back
+- Sinco helps redevelop 
