@@ -607,4 +607,6 @@ Sinco speeds out the HQ
 
 - Soyak materializes an ice spike that he nearly stabs through Sincos heart
 - Sinco shifted over just enough for it to miss
-- Sinco fires an energy blast at S
+- Sinco fires an energy blast at Soyak
+- Soyak falters
+- 
