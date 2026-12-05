@@ -294,5 +294,7 @@
 - It's Tirok in his new robot body that he has been working on
 	- More built-in weaponry and defence
 	- Built to take a good amount of damage
-	- Built from scraps from old bases, labs, etc, and just from random tech scraps
-	
+	- Built from scraps from old bases, labs, etc, and just from random tech scraps in general
+
+- Tirok: "Handle Osin and Vola"
+- Tirok: "I'll end him"
