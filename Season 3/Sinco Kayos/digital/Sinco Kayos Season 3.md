@@ -391,8 +391,21 @@
 
 # Part 87
 
+Inside Sincos mind
+
+
+
+
+A white void
+
+
+
+
+
+
+
 "Sinco"
 
 
 
-""
+"Wake Up"
