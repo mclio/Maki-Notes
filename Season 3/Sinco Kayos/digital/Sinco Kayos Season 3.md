@@ -136,4 +136,4 @@
 
 - Sinco nods at Osin
 
-- Osin: "What's the plan ?"
+- Osin: "What's the plan Dux?"
