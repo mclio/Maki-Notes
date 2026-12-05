@@ -260,4 +260,4 @@
 - Osin stops his attack
 - Soyak throws Vola into Osin
 
-- S
+- Sinco once again tries the after image technique, this time 10 Sinco after imag
