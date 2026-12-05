@@ -575,4 +575,7 @@ Sinco speeds out the HQ
 - Osin charges at Soyak
 - Soyak lets him
 - Osin is about to land a massive blow to Soyaks face
-- Osin f
+- Osin freezes midair
+
+- Soyak walks around Osin
+- He summons fire to burn 
