@@ -527,7 +527,7 @@ Sinco speeds out the HQ
 - Tirok is still in the lab
 
 - Sinco: "TIROK!"
-- Tirok: "It's ready!"
+- Tirok: "Drone's ready!"
 - Tirok: "Though the feed's black and white"
 - Sinco: "That's fine"
 - Sinco: "Vola, Osin, are you ready?"
