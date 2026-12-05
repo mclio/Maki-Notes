@@ -358,4 +358,7 @@
 - Sinco: "He isn't omnipotent however"
 - Sinco: "We need to find where he operates"
 - Sinco: "If we can surprise him"
-- Sinco: "We can k"
+- Sinco: "We can kill him"
+
+- Tirok: "You're suggesting spy tech?"
+- Sinco: "Spy gear, tech"
