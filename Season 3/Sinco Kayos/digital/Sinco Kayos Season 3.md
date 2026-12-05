@@ -713,5 +713,6 @@ Sinco speeds out the HQ
 - Osin: "He didn't know a lick of Latin ever before and then knew it before passing out for 12 hours!"
 - Osin: "I didn't know it either!"
 - Osin: "But then that thing appeared"
-- Osin: "Et nunc Latine loqui scio! (And now I know how to speak Latin!)"
+- Osin: "And not only do I understand it"
+- Osin: "Latine loqui scio!! (I know how to speak Latin!)"
  
