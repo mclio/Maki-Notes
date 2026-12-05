@@ -264,4 +264,5 @@
 - The Sincos circle Soyak
 - Soyak tries to throw corpses on them but they're evaded
 - The Sincos charge beam attacks
-- Soyak telekin
+- Soyak telekinetically grabs Osin and Vola and shields himself with them
+- All the Sinco after images 
