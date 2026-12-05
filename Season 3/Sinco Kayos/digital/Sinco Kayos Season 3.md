@@ -574,4 +574,5 @@ Sinco speeds out the HQ
 - The ground gets thrown alongside Vola
 - Osin charges at Soyak
 - Soyak lets him
-- Osin is about to land a massive blow to Soyaks
+- Osin is about to land a massive blow to Soyaks face
+- Osin f
