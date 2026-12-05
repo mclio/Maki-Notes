@@ -151,4 +151,5 @@
 - Osin: "You have a good chunk of Kayos power in you"
 - Osin: "What have you been doin'?"
 - Sinco: "I'm more focused on testing what abilities I've gained from it"
-- Sinco: "Primary issue I see with "
+- Sinco: "Primary issue I see with Kayos Spark that needs improvement is the energy consumption"
+- Sinco: "It's too erratic a form"
