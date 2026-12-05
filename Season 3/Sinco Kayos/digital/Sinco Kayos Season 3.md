@@ -807,7 +807,12 @@ Sinco speeds out the HQ
 
 - Soyak: "AGAIN!?"
 - Soyak: "REALLY!?"
-- Tirok: "Yes"
+- Tirok: "Yes!"
+
+- Tirok: "Osin!"
+
+- Osin runs to the HQ doors
+- Soyak intercepts him and kicks 
 
 # Part 98
 
