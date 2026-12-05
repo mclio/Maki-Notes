@@ -230,4 +230,5 @@
 
 - Sinco runs so fast he creates 4 after images of himself
 - Sinco circles Soyak
-- Soyak is a
+- Soyak is overwhelmed
+- All the Sincos charge an attack
