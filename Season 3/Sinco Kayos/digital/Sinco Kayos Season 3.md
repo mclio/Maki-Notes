@@ -513,4 +513,4 @@ Sinco speeds out the HQ
 
 - Sinco and Osin are back in the Ancient Ruins training
 - They have discovered it's where the Kayos Emeralds where discovered in 1968 AD
-	- 6 years before the first sui generis / super human was created in 1 ASG (After Sui Generis)
+	- 5 years before the first sui generis / super human was created in 1973, leading to the ASG (After Sui Generis)
