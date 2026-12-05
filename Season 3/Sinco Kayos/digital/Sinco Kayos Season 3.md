@@ -125,3 +125,5 @@
 - Vola: "And in the end we needed something else to finish it"
 - Sinco: "This isn't Kayos"
 - Sinco: "Just some followers of it"
+- Vola: "Fine"
+- 
