@@ -581,6 +581,8 @@ Sinco speeds out the HQ
 - He performs several attacks around Osin that are frozen
 - Soyak lets them all go
 
-- An explosion appears and Osin comes flying out
+- An explosion appears and Osin comes flying out in base form
 - Sinco grabs him in the air and brings him to Vola
 - Sinco heals both Osin and Vola
+
+ - 
