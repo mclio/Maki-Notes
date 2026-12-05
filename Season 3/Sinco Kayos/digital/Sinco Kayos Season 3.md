@@ -366,4 +366,4 @@
 - Tirok: "That's possible"
 - Tirok: "Wireless connection, controller, camera..."
 - Tirok: "The camera might be a challenge"
-- Tirok: ""
+- Sin: ""
