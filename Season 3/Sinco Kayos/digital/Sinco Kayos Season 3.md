@@ -73,4 +73,5 @@
 
 - May 9th
 
-- Sinco has arrived in The New Nation, the homebase
+- Sinco has arrived in The New Nation, the home of The Order Bringers
+- 
