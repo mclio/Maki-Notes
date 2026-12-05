@@ -250,7 +250,9 @@
 - Vola jumps after him
 - Vola thinks Soyak is just gonna keep going and commits to attempting an intercept
 - Soyak changes course and begins shooting downward via his telekinesis
-- Soyak double-hammer fists Vola to the ground
+- Soyak double-hammer fists Vola to the ground on the way
 - Sinco catches them
 - Osin fires beams at Soyak
 - Soyak effortlessly dodges with his telekinesis
+
+- Vola is healed by Sinco and g
