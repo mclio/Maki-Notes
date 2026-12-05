@@ -334,4 +334,8 @@
 - Tirok: "You did too much"
 - Tirok: "Osin, you're fine, 63%"
 - Tirok: "Sinco, you're at 46%"
-- Sinco: ""
+
+- Vola goes to lay down
+
+- Sinco: "Vola"
+- Sinco: "You told the people of "
