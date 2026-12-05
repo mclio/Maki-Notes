@@ -161,6 +161,8 @@
 - Sinco: "It's too emotional a form, too ecstatic"
 - Sinco: "It causes us to waste energy"
 - Sinco: "Like the original Kayos Form"
+- Sinco: "And with the Light form"
+- Sinco: "Except you said that it's more like being dr"
 - Osin: "Is that why you've become so solemn?"
 - Sinco: "..."
 - Sinco: "Maybe..."
