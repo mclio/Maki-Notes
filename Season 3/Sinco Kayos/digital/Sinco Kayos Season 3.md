@@ -700,8 +700,10 @@ Sinco speeds out the HQ
 
 # Part 95
 
+- Morning
+
 - Tirok: "You wanna..."
 - Tirok: "Go to Mars?"
 - Osin: "Yes!"
 - Osin: "I'm tellin' you"
-- Osin: "A Krether app"
+- Osin: "A Krether appeared in the middle of the night and said there was something there that could bring back S
