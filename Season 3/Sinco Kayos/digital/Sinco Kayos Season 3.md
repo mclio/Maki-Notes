@@ -723,4 +723,5 @@ Sinco speeds out the HQ
 - Tirok: "Yeah but that uses up your energy"
 - Tirok: "Especially when you go fast"
 - Tirok: "Which you'll have to do in space"
+- 
  
