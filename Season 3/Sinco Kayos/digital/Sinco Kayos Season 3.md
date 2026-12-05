@@ -558,4 +558,6 @@ Sinco speeds out the HQ
 - Soyak is just sitting besides them
 - Soyak slowly lifts his palm upward
 
+- A massive energy blast comes out of his palm
 
+- Osin: "You w"
