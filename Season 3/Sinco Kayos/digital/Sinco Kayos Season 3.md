@@ -518,4 +518,6 @@ Sinco speeds out the HQ
 - Sinco and Osins communicators vibrate
 - Sinco puts up his immediately, pausing their training
 
-- "Soyak has been reported "
+- "Soyak has been reported heading north"
+
+- Sinco: ""
