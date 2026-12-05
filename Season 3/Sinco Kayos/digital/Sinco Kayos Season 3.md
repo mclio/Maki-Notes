@@ -518,14 +518,16 @@ Sinco speeds out the HQ
 - Sinco and Osins communicators vibrate
 - Sinco puts up his immediately, pausing their training
 
-- "Soyak moving north"
+- Vola: "Soyak moving north"
 
 - Sinco: "Headquarters, NOW"
 
 - Sinco and Osin speed over to The Order Bringers HQ
+- Vola is at the Messerec
+- 
 
 - Sinco: "TIROK!"
 - Tirok: "It's ready!"
 - Tirok: "The feed's black and white"
 - Sinco: "That's fine"
-- 
+
