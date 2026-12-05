@@ -831,8 +831,10 @@ Sinco speeds out the HQ
 - Tirok: "Careful with the space suit, it might not be able to handle you moving super-fast in Earths atmosphere"
 - Osin: "Got it, thanks"
 
-- Osin grabs one of the bien pill
-- Osin puts on the space suit in a blur of quick movement and grabs the bie
+- Osin grabs one of the bien pills and eats it
+- Osin puts on the space suit in a blur of quick movement and grabs the other bien pill
+- Osin transforms into his Kayos Spark form
+
 
 # Part 99
 
