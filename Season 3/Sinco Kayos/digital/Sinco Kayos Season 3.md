@@ -733,5 +733,6 @@ Sinco speeds out the HQ
 - Vola: "Or maybe before he finds us"
 - Osin: "That's why I want to do it now"
 - Osin: "Not only can we get Sinco right back in the fight"
-- Osin: "It means we'll be ready "
+- Osin: "It means we'll be ready for when Soyak arrives"
+- Osin: "And whatever the more is in what this Sh"
  
