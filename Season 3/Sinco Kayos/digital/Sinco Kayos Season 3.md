@@ -78,4 +78,4 @@
 
 - Sinco: "Soyak is back with an army"
 
-- Sinco dubs his recording finished and 
+- Sinco dubs his recording finished and sends it
