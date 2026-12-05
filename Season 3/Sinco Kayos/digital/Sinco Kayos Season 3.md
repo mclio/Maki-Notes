@@ -447,4 +447,4 @@ The first figure sticks a hand out to Sinco
 - Sinco: "Yes?"
 - Tirok: "You've been asleep for 12 hours"
 - Tirok: "Osin went to go train his Kayos Spark form"
-- Tirok: "Vola thus took his job of "
+- Tirok: "Vola thus took his job of helping the Second Devi restoration"
