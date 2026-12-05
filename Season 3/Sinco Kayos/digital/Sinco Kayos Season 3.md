@@ -623,3 +623,4 @@ Sinco speeds out the HQ
 
 - Order Bringers HQ
 - Sinco is dead
+- His body is held within a tube design to perserve
