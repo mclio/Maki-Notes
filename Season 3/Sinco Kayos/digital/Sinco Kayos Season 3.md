@@ -18,4 +18,4 @@
 - The Order Bringers have each taken a part of Earth and decided to help rebuild it
 - Tirok helps technology redevelop
 - Osin helps establish villages and cities of sorts
-- Vola helps bring 
+- Vola helps bring culture and religion back
