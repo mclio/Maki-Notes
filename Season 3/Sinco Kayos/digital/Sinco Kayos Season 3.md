@@ -457,4 +457,4 @@ Sinco speeds out the HQ
 
 # Part 89
 
-- 
+- Sinco arrives in the pyramid
