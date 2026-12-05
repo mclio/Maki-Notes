@@ -58,4 +58,6 @@
 	- Water
 
 - Sinco cannot handle it all
-- Soyak grabs Sinco telekinetically and 
+- Soyak grabs Sinco telekinetically and tosses him to the ground
+
+- The children are killed by The Kainers a
