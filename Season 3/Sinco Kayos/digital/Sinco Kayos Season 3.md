@@ -368,4 +368,8 @@
 - Tirok: "The camera might be a challenge"
 - Sinco: "Can it be done?"
 - Tirok: "With time"
-- Sinco: "Good enough"
+
+- Sinco: "Satis Bonum"
+- Tirok: "What?"
+- Osin: "What?"
+- Sinco: "What?"
