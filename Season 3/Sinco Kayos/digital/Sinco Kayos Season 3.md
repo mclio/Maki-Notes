@@ -748,6 +748,12 @@ Sinco speeds out the HQ
 
 - The door is knocked down
 - Vola fires a beam at Soyak
+- Soyak is briefly stunned
+
+- Osin: "DAD!"
+- Tirok: "Okay fine! Give me a second"
+
+- Tirok runs to h
 
 # Part 97
 
