@@ -14,4 +14,4 @@
 - The order and balance is gone
 - Only chaos remains
 
-- 
+- TIrok, Sinco, Osin and Volatile, the 
