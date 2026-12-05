@@ -491,4 +491,4 @@ Sinco speeds out the HQ
 
 - Sinco transforms into his Kayos Spark form
 
-- S
+- Sinco: "Why don't we find out?"
