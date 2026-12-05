@@ -703,4 +703,6 @@ Sinco speeds out the HQ
 - Tirok: "You wanna..."
 - Tirok: "Go to Mars?"
 
+- Osin 
 
+- Osin: "Yes!"
