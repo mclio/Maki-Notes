@@ -73,20 +73,19 @@
 
 - May 9th
     
-- Sinco has arrived in The New Nation, the home of The Order Bringers
-    
+- Sinco has arrived in New Nation, the home of The Order Bringers
+
 - Sinco heads in to their headquarters and activates the Messerec (Message Recorder)
-    
+
 - Sinco: "Soyak is back with an army"
-    
+
 - Sinco dubs his recording finished and sends it off
-    
+
 - The technology they have is limited and thus the message had to be short
-    
     - This is to avoid tech errors that currently cannot be fixed, the systems were rushed to have something functional and working, it's not future-proof
-        
+    
 - Sinco looks at the coordinate display
-    - Osin last reported in East Second Devi
+    - Osin last reported in East Second Devi, the restor
     - Vola last reported in Saevio
     - Tirok last reported in Audax Ars
 
