@@ -544,4 +544,5 @@ Sinco speeds out the HQ
 
 - Sinco: "I see him ahead"
 - Sinco: "What's our energy looking like?"
-- Osin: "I think me and you are full enough for this if we don't transform"
+- Osin: "I think me and you are full enough for this if we go back to base"
+- 
