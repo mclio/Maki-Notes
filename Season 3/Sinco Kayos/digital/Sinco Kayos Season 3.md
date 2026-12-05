@@ -313,4 +313,6 @@
 
 - Soyak throws several corpses at Sinco with his telekinesis
 - Sinco teleports to around Tirok
-- Sinco grabs Tirok
+- Sinco teleports away
+
+- Soyak begins to harvest the corpse
