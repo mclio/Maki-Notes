@@ -26,4 +26,4 @@
 
 - And he helps prevent Soyaks plans to bring Kayos back
 
-- Soyaks goal is to harvest as much energy and power as he can into a form for Kyos to posses, for Kayos speaks to 
+- Soyaks goal is to harvest as much energy and power as he can into a form for Kayos to posses, for Kayos speaks to him and pushes him to this goal
