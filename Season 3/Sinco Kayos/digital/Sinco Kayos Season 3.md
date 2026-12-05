@@ -163,7 +163,7 @@
 - Sinco: "It causes us to waste energy"
 - Sinco: "Like the original Kayos Form"
 - Sinco: "And with the Light form"
-- Sinco: "Except it's a state of full ferocity instead of ecstacy"
+- Sinco: "Except it's a state of full ferocity instead of ecstasy"
 - Vola: "Yeah"
 
 - Osin: "Is that why you've become so solemn?"
