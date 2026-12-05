@@ -679,6 +679,9 @@ Sinco speeds out the HQ
 
 
 
-"Sinconem reducere potest. (It can bring Sinco back)"
+"Sinconem reducere potest (It can bring Sinco back)"
 
-"And it will do so much more"
+"Et multo plura faciet (And it will do so much more)"
+"Gratias nobis (Thanks to us)"
+
+- Osin: "Who are you???"
