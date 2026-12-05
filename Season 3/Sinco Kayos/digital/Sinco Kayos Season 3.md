@@ -148,3 +148,6 @@
 - Osin: "Have you still not figured out a way to surpass Kayos Spark?"
 - Sinco: "It hasn't been a priority"
 - Osin: "C'mon dude"
+- Osin: "You have a good chunk of Kayos power in you"
+- Osin: "What have you been doin'?"
+- Sinco: "I"
