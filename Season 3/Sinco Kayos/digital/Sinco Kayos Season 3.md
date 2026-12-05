@@ -526,4 +526,6 @@ Sinco speeds out the HQ
 
 - Sinco: "TIROK!"
 - Tirok: "It's ready!"
-- Tirok: "The feed's black and white and upwards"
+- Tirok: "The feed's black and white"
+- Sinco: "That's fine"
+- 
