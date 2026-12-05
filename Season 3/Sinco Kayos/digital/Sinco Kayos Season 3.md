@@ -764,7 +764,8 @@ Sinco speeds out the HQ
 - Soyak: "I shouldn't be playing with my food like this"
 - Soyak: "But you people are fun to toy with!"
 
-
+- Osin performs a feint on Soyak, pretending to try and fire an energy beam
+- Soyak puts his g
 
 # Part 97
 
