@@ -541,6 +541,7 @@ Sinco speeds out the HQ
 
 - Sinco arrives in North Rezot
 - Osin and Vola arrive shortly after
+- A drone is in the sky following them slowly that moves to cover
 
 - Sinco: "I see him ahead"
 - Sinco: "What's our energy looking like?"
@@ -550,4 +551,4 @@ Sinco speeds out the HQ
 - Sinco: "I mean c'mon"
 - Sinco: "We've been able to hold it for 2 days"
 - Sinco: "The waste has definitely gone down"
-- Osin: 
+- Osin: "Yeah but still"
