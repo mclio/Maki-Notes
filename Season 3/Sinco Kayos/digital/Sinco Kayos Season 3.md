@@ -78,4 +78,5 @@
 
 - Sinco: "Soyak is back with an army"
 
-- Sinco dubs his recording finished and sends it
+- Sinco dubs his recording finished and sends it off
+- The technology they 
