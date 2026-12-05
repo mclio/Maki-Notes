@@ -628,4 +628,5 @@ Sinco speeds out the HQ
 
 - Osin: "Well now what?"
 - Osin: "Sinco's dead"
-- Osin: "Soyak is out there "
+- Osin: "Soyak is out there getting more powerful"
+- Osin: "And we can't keep up or attack"
