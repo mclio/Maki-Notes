@@ -509,6 +509,7 @@ Sinco speeds out the HQ
 
 # Part 90
 
-- May 13th
+- May 12th
 
-- 
+- Sinco and Osin are back in the Ancient Ruins training
+- They have discovered it's
