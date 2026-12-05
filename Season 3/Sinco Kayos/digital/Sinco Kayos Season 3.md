@@ -197,4 +197,5 @@
 - Soyak makes a noise and the Kainers charge in
 
 - Vola charges a bunch of Kainers with rage and bulldozes through countless many
-- Osin uses his hands to slice through many Kainers via 
+- Osin uses his hands to slice through many Kainers by vibrating them to extreme speeds
+	- He does accidentally phase through them instead though which ruins his r
