@@ -454,3 +454,7 @@ The first figure sticks a hand out to Sinco
 - Sinco: "Crystal"
 
 Sinco speeds out the HQ
+
+# Part 89
+
+- 
