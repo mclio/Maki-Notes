@@ -205,8 +205,8 @@
 - Eventually Sinco gets dogpiled
 
 - A beam of light emerges from within the pile
-- Sinco shoots out, golden hair and white sparkles, his Kayos Spark form
+- Sinco shoots out, golden spikey hair that points upward besides his bangs and white sparkles, his Kayos Spark form
 - Sinco fires a blast below him and the Kainers that dogpiled him are all killed effortlessly
 
-- Vola is in the middle of attacking when they transform into their Kayos Spark form, white sparkles, brown hair and some antler-like hair grows out
+- Vola is in the middle of attacking when they transform into their Kayos Spark form, white sparkles, brown spikey hair and some antler-like hair that grows out
  
