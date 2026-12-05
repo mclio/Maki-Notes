@@ -803,6 +803,12 @@ Sinco speeds out the HQ
 - Osin: "..."
 - Osin (whispering): "After we're done with Soyak we need to get more people in the team"
 
+- A missile hits Soyak in the back
+
+- Soyak: "AGAIN!?"
+- Soyak: "REALLY!?"
+- Tirok: "Yes"
+
 # Part 98
 
 # Part 99
