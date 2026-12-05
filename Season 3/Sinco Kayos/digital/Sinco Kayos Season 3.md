@@ -528,7 +528,7 @@ Sinco speeds out the HQ
 
 - Sinco: "TIROK!"
 - Tirok: "It's ready!"
-- Tirok: "The feed's black and white"
+- Tirok: "Though the feed's black and white"
 - Sinco: "That's fine"
 - Sinco: "Vola, Osin, are you ready?"
 - Osin: "Yep"
