@@ -226,4 +226,6 @@
 - Soyak punishes them by telekinetically shoving them in the ground
 - Osin charges next
 - Soyak telekinetically tosses him away
-- Sinc
+- Sinco changes stance and prepares to run
+
+- Sinco 
