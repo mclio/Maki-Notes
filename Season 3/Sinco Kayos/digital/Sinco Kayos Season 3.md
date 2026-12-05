@@ -168,3 +168,7 @@
 - Sinco: "Becoming as serious and focused as I could"
 - Sinco: "But the Earths restoration became more important"
 - Sinco: "And I guess the leadership role made the solemness take over"
+- Osin: "All good man"
+- Osin: "Just try and have a little fun"
+- Sinco: "..."
+- Sincop
