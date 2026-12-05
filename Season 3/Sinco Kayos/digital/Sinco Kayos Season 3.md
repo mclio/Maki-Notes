@@ -487,4 +487,5 @@ Sinco speeds out the HQ
 - Sinco: "Just stay in the form and try not to succumb to the ecstasy"
 - Osin: "You don't think that's actually gonna work"
 - Osin: "Right?"
-- Sinco: ""
+- Sinco: "..."
+- Sinco: "."
