@@ -208,4 +208,5 @@
 - Sinco shoots out, golden hair and white sparkles, his Kayos Spark form
 - Sinco fires a blast below him and the Kainers that dogpiled him are all killed effortlessly
 
-- Vola is in the middle of attacking when they transform into their Kayos Spark form, brown hair and some  more like antlers
+- Vola is in the middle of attacking when they transform into their Kayos Spark form, white sparkles, brown hair and some antler-like hair grows out
+ 
