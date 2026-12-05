@@ -403,7 +403,7 @@ Green and blue particles and objects float through the entire place
 
 A figure that looks related to Kayos appears in front of Sinco
 
-Though they have a more soft appearance, they have wings like Sinco in his Kayos Form, and their head looks more like it has hair, like how Kayos' Estur brothers had more hairl 
+Though they have a more soft appearance, they have wings like Sinco in his Kayos Form, and their head looks more like it has hair, like how Kayos' Estur brothers had headshapes that looked like they had hair 
 
 
 
