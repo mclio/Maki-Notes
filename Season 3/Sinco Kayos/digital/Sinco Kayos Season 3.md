@@ -855,6 +855,6 @@ Sinco speeds out the HQ
 # Part 99
 
 - Osin speeds through space as fast as he can
-- If anything he's faster 
+- If anything he's faster then on Earth
 
 # Part 100
