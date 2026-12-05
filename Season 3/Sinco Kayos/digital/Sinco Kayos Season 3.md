@@ -72,24 +72,27 @@
 # Part 80
 
 - May 9th
-
+    
 - Sinco has arrived in The New Nation, the home of The Order Bringers
+    
 - Sinco heads in to their headquarters and activates the Messerec (Message Recorder)
-
+    
 - Sinco: "Soyak is back with an army"
-
+    
 - Sinco dubs his recording finished and sends it off
+    
 - The technology they have is limited and thus the message had to be short
-	- This is to avoid tech errors that currently cannot be fixed, the systems were rushed to have something functional and working, it's not future-proof
-
-- Sinco looks at the map
-	- Osin last reported in East Second Devi
-	- Vola last reported in Saevio
-	- Tirok last reported in Audax Ars
+    
+    - This is to avoid tech errors that currently cannot be fixed, the systems were rushed to have something functional and working, it's not future-proof
+        
+- Sinco looks at the coordinate display
+    - Osin last reported in East Second Devi
+    - Vola last reported in Saevio
+    - Tirok last reported in Audax Ars
 
 - Second Devi is to fragile to risk bringing Soyak over there
 - Audax Ars is the root of all their technology, that cannot be risked no matter what
 - Saevio only has villages in it as far as Sinco knows
-	- And not even a lot, even better
+    - And not even a lot, even better
 
-- Sinco leaves the HQ after turning off all devices and heads for Saevio
+- Sinco leaves the HQ after turning off all devices and closing the entrance and heads for Saevio
