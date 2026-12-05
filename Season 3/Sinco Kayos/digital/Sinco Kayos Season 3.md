@@ -539,7 +539,7 @@ Sinco speeds out the HQ
 
 # Part 91
 
-- Sinco arrives in North Letum
+- Sinco arrives in North Accedo Letum
 - Osin and Vola arrive shortly after
 - A drone is in the sky following them slowly that moves to cover
 
