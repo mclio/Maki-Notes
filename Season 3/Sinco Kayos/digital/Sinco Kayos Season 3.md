@@ -213,5 +213,7 @@
 
 - The Kainers charge Osin and Vola
 - Vola charges back with their rage fueling another transformation into their light form which allows them to kill their attackers effortlessly, their entire body glowing white besides their eyes which glow light blue, their base hair color
-- Osin 
+- Osin styles on his attackers and kills them with one big energy beam
+
+- Sinco descends to the floor, standin
  
