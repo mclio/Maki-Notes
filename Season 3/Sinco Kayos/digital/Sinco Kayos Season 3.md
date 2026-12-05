@@ -850,8 +850,10 @@ Sinco speeds out the HQ
 
 - Soyak appears in front of him only to be tackles by Vola straight downward
 
-- Osin lea
+- Osin leaves the planet and has entered space
 
 # Part 99
+
+- 
 
 # Part 100
