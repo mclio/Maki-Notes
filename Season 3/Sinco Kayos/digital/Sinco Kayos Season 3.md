@@ -668,7 +668,7 @@ Sinco speeds out the HQ
 
 "Mars est quo tibi eundum est (Mars is where you need to go)"
 
-- Osin (whispering): "Wha-"
+- Osin (whispering): "What"
 
 "Res ibi est (There is an object there)"
 
@@ -677,14 +677,12 @@ Sinco speeds out the HQ
 
 
 
-
-
 "Sinconem reducere potest (It can bring Sinco back)"
 
 "Et multo plura faciet (And it will do so much more)"
 "Gratias nobis (Thanks to us)"
 
-- Osin: "Who are you???"
+- Osin (whispering): "Who are you???"
 
 "Krether sum (I am a Krether)"
 
@@ -695,3 +693,5 @@ Sinco speeds out the HQ
 "Nam si frater noster perfidus Kayos iterum in consilia nostra intervenire vult (For if our traitor brother Kayos wishes to interfere in our plans once more)"
 
 "Idem faciemus (We shall do the same)"
+- 
+- Osin (whispering): "Who are you???"
