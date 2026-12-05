@@ -630,3 +630,4 @@ Sinco speeds out the HQ
 - Osin: "Sinco's dead"
 - Osin: "Soyak is out there getting more powerful"
 - Osin: "And we can't keep up or attack in any meaningful way"
+- Tirok
