@@ -432,9 +432,10 @@ The first figure sticks a hand out to Sinco
 - Tirok is in the lab creating something
 - The coordinate display shows
 	- Vola last reported in West Second Devi
-	- Osin last reported in anAncient Wasteland
+	- Osin last reported in an ancient wasteland
 	- Tirok last reported in HQ
 	- Sinco last reported in Saevio
 
 - Sinco grabs his comms device and clicks a button
 - The coordinate display updates and Sinco is now last reported in HQ
+- 
