@@ -377,3 +377,6 @@
 - Vola lifts their head up
 
 - Vola: "What?"
+
+- Sinco: "Good. Enough."
+- Tirok: "That was latin"
