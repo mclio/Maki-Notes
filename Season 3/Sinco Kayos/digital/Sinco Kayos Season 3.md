@@ -268,4 +268,7 @@
 - All the Sinco after images disappear
 - Sinco is no where to be seen
 
-- Soyak tosses Osin a
+- Soyak tosses Osin and Volas corpses
+- Sinco teleports in front of Soyak and fires his beam point-blank
+
+
