@@ -840,7 +840,8 @@ Sinco speeds out the HQ
 
 - Vola throws Soyak into an ocean
 - Soyak floats upward
-- The ocean begins to form a 
+- The ocean begins to form a MASSIVE hammer
+- The ocean hammer quickly begins to fall ove
 
 # Part 99
 
