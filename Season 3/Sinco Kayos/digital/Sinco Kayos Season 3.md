@@ -591,4 +591,5 @@ Sinco speeds out the HQ
 - Soyak: "Oh?"
 - Soyak: "Because you'll spy on me right?"
 - Sinco: "..!"
-- Soyak: ""
+- Soyak: "I can read minds now Sinco"
+- Soyak: "I know of that spy drone and your latin"
