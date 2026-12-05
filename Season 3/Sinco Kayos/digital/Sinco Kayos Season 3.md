@@ -634,3 +634,4 @@ Sinco speeds out the HQ
 - Tirok: "We'll figure out something"
 - Tirok: "We've done it before"
 - Tirok: "We'll do it again"
+- Osin: "What can w"
