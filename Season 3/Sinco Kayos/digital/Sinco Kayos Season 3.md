@@ -450,4 +450,4 @@ The first figure sticks a hand out to Sinco
 - Tirok: "Vola thus took his job of helping the Second Devi restoration"
 - Sinco: "I see"
 - Sinco: "I'll join Osin in that"
-- 
+- Tirok: "Are yo"
