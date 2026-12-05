@@ -108,5 +108,5 @@
 
 - Sinco quickly grabs his comms device and clicks a button
 
-- Sinco: "I think it's only a matter of time before Soyak follows me
-- "
+- Sinco: "I think it's only a matter of time before Soyak follows me"
+- Sinco
