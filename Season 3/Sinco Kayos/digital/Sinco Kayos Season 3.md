@@ -22,3 +22,4 @@
 
 - Sinco helps redevelop a sort of military
 - He assists in people discovering how to use their powers
+- He assists in teaching 
