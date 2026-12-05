@@ -709,5 +709,6 @@ Sinco speeds out the HQ
 - Osin: "A Krether appeared in the middle of the night and said there was something there that could bring back Sinco"
 - Vola: "Osin, we've been through some weird shit"
 - Vola: "But that's a bit too much to believe"
-- Osin: "What about "
+- Osin: "What about Sinco randomly speaking Latin?"
+- Osin: "He didn't know a lick of Latin e"
  
