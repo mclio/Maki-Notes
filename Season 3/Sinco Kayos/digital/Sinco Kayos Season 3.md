@@ -789,7 +789,6 @@ Sinco speeds out the HQ
 - Osin: "The dude that..."
 
 - Osin looks over at Soyak
-
 - Soyak smiles
 
 - Osin: "Blue and yellow?"
