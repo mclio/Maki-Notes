@@ -311,4 +311,6 @@
 - Sinco teleports to Osin and Vola
 - He heals and grabs them
 
-
+- Soyak throws several corpses at Sinco with his telekinesis
+- Sinco teleports to Tirok
+- Sinco te
