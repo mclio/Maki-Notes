@@ -379,4 +379,8 @@
 - Vola: "What?"
 
 - Sinco: "Good. Enough."
-- Tirok: "That was latin"
+- Tirok: "That was Latin"
+- Tirok: "How do you know Latin?"
+- Sinco: "I..."
+- Sinco: "Don't..."
+- Sinco: "Don't..."
