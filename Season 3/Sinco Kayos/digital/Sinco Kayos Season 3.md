@@ -780,6 +780,8 @@ Sinco speeds out the HQ
 
 # Part 97
 
+- Osin bursts out the ground and jumps to Vol
+
 # Part 98
 
 # Part 99
