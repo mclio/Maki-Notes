@@ -14,4 +14,4 @@
 - The order and balance is gone
 - Only chaos remains
 
-- Tirok, Sinco, Osin and Volatile, the Kayos
+- Tirok, Sinco, Osin and Volatile, "The Order Bringers"
