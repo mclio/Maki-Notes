@@ -458,4 +458,4 @@ Sinco speeds out the HQ
 # Part 89
 
 - Sinco arrives in the ancient wasteland Osin's in
-	- It's the old ancient ruins from 
+	- It's the old ancient ruins from part 39
