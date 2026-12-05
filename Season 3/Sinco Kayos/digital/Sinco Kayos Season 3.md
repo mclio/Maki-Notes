@@ -156,6 +156,7 @@
 - Sinco: "I've been focusing on my new abilities more than my power"
 - Sinco: "I've honestly suppressed the power for a lot of this time"
 - Sinco: "I know not if I could truly tap into it again"
+- Sinco: "..."
 - Sinco: "But the primary issue with Kayos Spark is the energy waste"
 - Sinco: "It's too emotional a form, too hyperactive"
 - Sinco: "It causes us to waste energy"
@@ -171,4 +172,4 @@
 - Osin: "All good man"
 - Osin: "Just try and have a little fun"
 - Sinco: "..."
-- Sincop
+- Sinco: "I'll try"
