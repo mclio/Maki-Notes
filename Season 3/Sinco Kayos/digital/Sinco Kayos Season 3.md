@@ -126,4 +126,6 @@
 - Sinco: "This isn't Kayos"
 - Sinco: "Just some followers of it"
 - Vola: "Fine"
-- 
+- Sinco: "Good"
+
+# Part 92
