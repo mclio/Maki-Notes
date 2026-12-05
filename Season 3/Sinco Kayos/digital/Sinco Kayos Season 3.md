@@ -539,4 +539,4 @@ Sinco speeds out the HQ
 
 # Part 91
 
-- Sinco
+- Sinco arrives in North Rezot
