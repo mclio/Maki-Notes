@@ -407,9 +407,9 @@ Though they have no emerald, a more soft appearance, they have wings like Sinco 
 
 
 
-2 other figures appear in similar appearance but different, more shorter 'hair' and one of them has a more round 
+2 other figures appear in similar appearance but different, more shorter 'hair' and one of them has a more round style, they both have their right hand on their chest
 
-
+The 
 
 "Sinco"
 
