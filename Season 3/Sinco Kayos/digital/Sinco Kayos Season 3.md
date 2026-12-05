@@ -150,4 +150,5 @@
 - Osin: "C'mon dude"
 - Osin: "You have a good chunk of Kayos power in you"
 - Osin: "What have you been doin'?"
-- Sinco: "I'm more focused on testing what abilities I've "
+- Sinco: "I'm more focused on testing what abilities I've gained from it"
+- Sinco: "Primary issue I see with "
