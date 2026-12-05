@@ -303,4 +303,8 @@
 - Sinco: "Retreat!"
 - Sinco: "He'll just use his telekinesis"
 
-- Tiroks han
+- Tiroks blasters transform into hands
+
+- Tirok: "Fine"
+
+
