@@ -291,4 +291,5 @@
 - ?????: "Watch your words"
 
 - Sinco looks over
-- It's Ti
+- It's Tirok in his new robot body that he has been working on
+	- More built-in we
