@@ -457,4 +457,4 @@ Sinco speeds out the HQ
 
 # Part 89
 
-- Sinco arrives 
+- Sinco arrives in the ancient wasteland Osin's in
