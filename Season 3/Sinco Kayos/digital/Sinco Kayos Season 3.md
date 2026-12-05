@@ -603,4 +603,4 @@ Sinco speeds out the HQ
 
 - Soyak materializes an ice spike that he stabs through Sincos heart
 
-
+- 
