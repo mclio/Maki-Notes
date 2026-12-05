@@ -816,7 +816,8 @@ Sinco speeds out the HQ
 - Vola charges at Soyak
 - Vola stops midway, performing a feint on Soyak which leaves him open
 - Vola kicks Soyak in the face
-- Vola transforms to their 
+- Vola transforms to their Kayos Spark form and then to their Light form
+- Vola charges after Soyak
 
 # Part 98
 
