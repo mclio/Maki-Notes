@@ -37,4 +37,5 @@
 
 - Inside of the Nilem Village Sinco is training a group of kids to harness their power
 
-- Soyak jumps in and 
+- Soyak jumps in and hits Sinco from behind
+- All of the kids are telekinetically tossed into th
