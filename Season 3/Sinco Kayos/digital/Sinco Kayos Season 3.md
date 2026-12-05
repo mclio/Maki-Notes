@@ -681,4 +681,4 @@ Sinco speeds out the HQ
 
 "It can bring Sinco back"
 
-"And it wi"
+"And it will do so much more"
