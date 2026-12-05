@@ -99,7 +99,7 @@
 
 - Sinco leaves the HQ after turning off all devices and closing the entrance and heads for Saevio
 
-# Part 91
+# Part 81
 
 - Sinco arrives in Saevio
 - Vola is on their way to leave
@@ -132,7 +132,7 @@
 - Vola: "Fine"
 - Sinco: "Good"
 
-# Part 92
+# Part 82
 - Osin arrives in Saevio
 
 - Osin: "Sup guys"
@@ -180,7 +180,7 @@
 - Sinco: "..."
 - Sinco: "I'll try"
 
-# Part 93
+# Part 83
 
 - Soyak appears in the distance
 - Vola notices first
@@ -220,4 +220,4 @@
 
 - Sinco flies to the ground, staring down Soyak
 
-# Part 74
+# Part 84
