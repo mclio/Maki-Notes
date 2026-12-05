@@ -119,4 +119,5 @@
 - Sinco: "It'll be what we need"
 - Sinco: "Surely they can't match 3 fast moving powerful figures"
 - Sinco: "Especially since we're ready this time."
-- Sinco: ""
+- Sinco: "We don't need the form to be perfect for it to work"
+- Sinco: "Just like out Kayos Spark For"
