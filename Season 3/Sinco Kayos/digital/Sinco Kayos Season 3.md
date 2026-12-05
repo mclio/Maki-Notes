@@ -768,7 +768,9 @@ Sinco speeds out the HQ
 - Soyak puts his guard up
 - Osin uses both his legs to kick Soyak in the groin
 - Soyak is hurt
-- Osin jumps up 
+- Osin jumps up and fires a quickly charged beam at Soyak that gets redirected back
+- Osin dodges and gets uppercut by Soyak
+- Vola 
 
 # Part 97
 
