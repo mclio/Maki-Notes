@@ -137,3 +137,4 @@
 - Sinco nods at Osin
 
 - Osin: "What's the plan Dux?"
+- Sinco: "Charge "
