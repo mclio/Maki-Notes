@@ -663,12 +663,12 @@ Sinco speeds out the HQ
 
 "Osin"
 
-- Osin (whispering): "Wha-"
-
 "Mars"
 
 
 "Mars est quo tibi eundum est (Mars is where you need to go)"
+
+- Osin (whispering): "Wha-"
 
 "Res ibi est (There is an object there)"
 
@@ -692,5 +692,6 @@ Sinco speeds out the HQ
 
 
 
-"For if our traitor brother Kayos wishes to interfere in our plans once more"
-"We shall do asc"
+"Nam si frater noster perfidus Kayos iterum in consilia nostra intervenire vult (For if our traitor brother Kayos wishes to interfere in our plans once more)"
+
+"Idem faciemus (We shall do the same)"
