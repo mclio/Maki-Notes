@@ -656,3 +656,9 @@ Sinco speeds out the HQ
 - Osin goes to investigate
 
 - A being similar to Kayos stands in the center
+- Osin fires an energy beam straight at it
+
+- The beam disappears
+- The being looks over at him
+
+- ""
