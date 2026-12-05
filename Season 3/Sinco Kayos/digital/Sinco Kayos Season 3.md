@@ -754,9 +754,10 @@ Sinco speeds out the HQ
 - Tirok: "Okay fine! Give me a second"
 
 - Tirok runs to his lab
-- Soyak slowly flies into the headquarters
+- Vola charges at Soyak
+- Osin joins
 
-- Soyak: ""
+- Vola and Osin both attempt fl
 
 # Part 97
 
