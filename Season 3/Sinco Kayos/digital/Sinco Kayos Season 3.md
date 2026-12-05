@@ -431,8 +431,8 @@ The first figure sticks a hand out to Sinco
 - Sinco wakes up in The Order Bringers HQ
 - Tirok is in the lab creating something
 - The coordinate display shows
-	- Osin last reported in West Second Devi
 	- Vola last reported in West Second Devi
+	- Osin last reported in 
 	- Tirok last reported in HQ
 	- Sinco last reported in Saevio
 
