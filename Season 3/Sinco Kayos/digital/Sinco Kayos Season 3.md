@@ -271,4 +271,4 @@
 - Soyak tosses Osin and Volas corpses
 - Sinco teleports in front of Soyak and fires his beam point-blank
 
-
+- It gets redirected to Sinco
