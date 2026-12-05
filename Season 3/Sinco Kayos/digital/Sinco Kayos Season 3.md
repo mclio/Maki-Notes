@@ -36,3 +36,5 @@
 - It's another day of restoration
 
 - Inside of the Nilem Village Sinco is training a group of kids to harness their power
+
+- Soyak jumps in and 
