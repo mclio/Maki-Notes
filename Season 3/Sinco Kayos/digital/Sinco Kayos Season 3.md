@@ -84,7 +84,7 @@
 
 - Sinco looks at the map
 	- Osin last reported in East Second Devi
-	- Volatile last reported in Saevio
+	- Vola last reported in Saevio
 	- Tirok last reported in Audax Ars
 
 - Second Devi is to fragile to risk bringing Soyak over there
