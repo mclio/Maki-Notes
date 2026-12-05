@@ -798,7 +798,10 @@ Sinco speeds out the HQ
 - Vola: "Oh! Anger-Fuel"
 - Vola: "What about him?"
 - Osin: "Think he could help here?"
-- Vola: "I think that'd deadass be more fuel to the f"
+- Vola: "I think that'd deadass be more fuel to the fire"
+- Vola: "Also we don't know where he is, let alone if he's even alive"
+- Osin: "..."
+- Osin: "After"
 
 # Part 98
 
