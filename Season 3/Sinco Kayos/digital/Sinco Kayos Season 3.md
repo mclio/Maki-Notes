@@ -25,3 +25,5 @@
 - He assists in teaching people how to fight aswell
 
 - And he helps prevent Soyaks plans to bring Kayos back
+
+- Soyaks goal is to harvest as 
