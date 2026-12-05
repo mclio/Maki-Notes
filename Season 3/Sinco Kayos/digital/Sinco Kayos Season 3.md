@@ -445,3 +445,5 @@ The first figure sticks a hand out to Sinco
 - Tirok: "You good now?"
 - Sinco: "..."
 - Sinco: "Yes?"
+- Tirok: "You've been asleep for 12 hours"
+- 
