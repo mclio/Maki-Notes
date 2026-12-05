@@ -540,3 +540,6 @@ Sinco speeds out the HQ
 # Part 91
 
 - Sinco arrives in North Rezot
+- Osin and Vola arrive shortly after
+
+- Si
