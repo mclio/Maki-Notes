@@ -106,4 +106,6 @@
 - Sinco: "Did you get the message?"
 - Vola: "Was on my way back to base to figure out the plan"
 
-- Sinco quickly grabs their Messeres (Message Recei)
+- Sinco quickly grabs his comms device and clicks a button
+
+- Sinco
