@@ -343,4 +343,4 @@
 - Vola: "I had just gotten the message from the Messerec a little bit before you appeared"
 - Vola: "I knew you'd get here quick so I had them hide in the bunker"
 - Sinco: "Hmm"
-- Sinco: "How deep is the bunker"
+- Sinco: "And I'm assuming inside this bunker they 
