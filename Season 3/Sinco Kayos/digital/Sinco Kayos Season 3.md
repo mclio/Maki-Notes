@@ -642,3 +642,4 @@ Sinco speeds out the HQ
 - Osin pouts and goes to his room
 
 - Vola: "He's not wrong"
+- Tirok: "Don't start"
