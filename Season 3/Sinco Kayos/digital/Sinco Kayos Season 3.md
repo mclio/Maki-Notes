@@ -146,9 +146,9 @@
 
 - Osin: "Wait"
 - Osin: "Have you still not figured out a way to surpass Kayos Spark?"
-- Sinco: "It hasn't been a priority"
+- Sinco: "It hasn't been a priority for me"
 - Osin: "C'mon dude"
-- Osin: "You have a good chunk of Kayos power in you"
+- Osin: "You have a lot of chunk of Kayos power in you"
 - Osin: "What have you been doin'?"
 - Sinco: "I'm more focused on testing what abilities I've gained from the power"
 - Sinco: "Primary issue I see with Kayos Spark that needs improvement is the energy consumption"
