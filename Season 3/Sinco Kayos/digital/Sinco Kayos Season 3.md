@@ -190,4 +190,5 @@
 
 - The Kainers appear behind Soyak, walking in and creating a circle in which The Order Bringers are the center of
 
-- 
+- Osin: "How do we handle them?"
+- Sinco: "Don't really wanna deal with them again so just go for the kill"
