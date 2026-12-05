@@ -646,3 +646,7 @@ Sinco speeds out the HQ
 - Tirok interrupts Vola
 
 - Tirok: "Don't start"
+
+# Part 94
+
+- Osin wakes up
