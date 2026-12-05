@@ -542,4 +542,5 @@ Sinco speeds out the HQ
 - Sinco arrives in North Rezot
 - Osin and Vola arrive shortly after
 
-- Si
+- Sinco: "I see him ahead"
+- Sinco: ""
