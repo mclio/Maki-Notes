@@ -49,4 +49,12 @@
 - Soyak: "Kainers! Attack!"
 
 - An army of people comes out from hiding spots and goes after Sinco
-- A variety of powers are firing towards s
+- A variety of powers are firing towards Sinco
+	- Fire
+	- Ice
+	- Rock
+	- Lazers
+	- Wind
+	- Water
+
+- Sinco cannot handle it all
