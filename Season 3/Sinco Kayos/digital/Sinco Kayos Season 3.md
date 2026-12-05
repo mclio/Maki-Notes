@@ -786,7 +786,11 @@ Sinco speeds out the HQ
 - Osin: "You remember bomb-head?"
 - Vola: "Uhmm"
 - Vola: "Who?"
-- Osin: "The dude that "
+- Osin: "The dude that..."
+
+- Osin looks over at Soyak
+
+- Osin: "Blue "
 
 # Part 98
 
