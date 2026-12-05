@@ -441,4 +441,7 @@ The first figure sticks a hand out to Sinco
 
 - Tirok notices that Sinco's up
 
-- Tirok: ""
+- Tirok: "Yo!"
+- Tirok: "You good now?"
+- Sinco: "..."
+- Sinco: "Yes?"
