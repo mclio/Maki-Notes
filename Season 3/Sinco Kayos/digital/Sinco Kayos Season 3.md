@@ -76,4 +76,6 @@
 - Sinco has arrived in The New Nation, the home of The Order Bringers
 - Sinco heads in to their headquarters and activates the communication
 
-- Sinco: ""
+- Sinco: "Soyak is back with an army"
+
+
