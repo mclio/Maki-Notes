@@ -67,5 +67,4 @@
 - Soyak swipes a hand and Sinco is flung backwards
 
 - Sinco teleports away
-
-- 
+- His 
