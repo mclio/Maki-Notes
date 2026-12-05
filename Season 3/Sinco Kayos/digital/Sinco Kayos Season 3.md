@@ -589,4 +589,5 @@ Sinco speeds out the HQ
 - Soyak: "They're having a nice dream"
 - Sinco: "You're not going to win this time"
 - Soyak: "Oh?"
-- Soyak: "Oh?"
+- Soyak: "Because you'll spy on me right?"
+- Sinco: "..!"
