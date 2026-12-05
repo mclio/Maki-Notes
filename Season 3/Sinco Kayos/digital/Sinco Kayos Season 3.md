@@ -828,7 +828,10 @@ Sinco speeds out the HQ
 - Tirok hands Osin a space suit and 2 bien pills
 
 - Tirok: "One for now so you can be recharged and healed, one for when you come back"
-- Tirok: "Careful with the space suit, it might not be able to handle you "
+- Tirok: "Careful with the space suit, it might not be able to handle you moving super-fast in Earths atmosphere"
+- Osin: "Got it, thanks"
+
+- Osin 
 
 # Part 99
 
