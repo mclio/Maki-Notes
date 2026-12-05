@@ -471,4 +471,7 @@ Sinco speeds out the HQ
 
 - Osin: "Yo!"
 - Sinco: "Hey"
-- Osin: "So y'know how Vola got their light form"
+- Osin: "I'm tryna go past this"
+- Osin: "Get stronger"
+- Osin: "Y'know?"
+- Sinco: "Yeah"
