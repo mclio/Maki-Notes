@@ -729,5 +729,7 @@ Sinco speeds out the HQ
 - Osin: "Please"
 - Vola: "I dunno..."
 - Vola: "We could use you down here"
-- Vola: "It's only a matter of time be"
+- Vola: "It's only a matter of time before Soyak starts more trouble"
+- Vola: "Or maybe before he finds us"
+- Osin: "That's why"
  
