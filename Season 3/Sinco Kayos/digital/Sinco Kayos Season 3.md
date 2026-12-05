@@ -407,6 +407,11 @@ Though they have a more soft appearance, they have wings like Sinco in his Kayos
 
 
 
+
+2 other figures appear in similar appe
+
+
+
 "Sinco"
 
 "Wake up"
