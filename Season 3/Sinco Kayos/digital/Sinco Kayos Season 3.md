@@ -494,4 +494,6 @@ Sinco speeds out the HQ
 - Sinco: "Why don't we find out?"
 - Sinco: "I bet"
 - Sinco: "I'll surpass this before you"
-- Osin: "Wel"
+- Osin: "Well that's not fair"
+- Osin: "You have more latent power that can easily get you another form"
+- Osin: "You have more latent power that can easily get you another form"
