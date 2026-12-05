@@ -330,10 +330,10 @@
 - Tirok goes from Vola to Osin to Sinco, scanning them
 
 - Tirok: "Vola, you need to rest"
-- Tirok: "Your energy levels are at 25%"
+- Tirok: "Your energy levels are at 21%"
 - Tirok: "You did too much"
 - Tirok: "Osin, you're fine, 63%"
-- Tirok: "Sinco, you're at 46%"
+- Tirok: "Sinco, you're at 48%"
 
 - Vola goes to lay down
 
@@ -351,4 +351,4 @@
 - Osin: "So"
 - Osin: "Uh"
 - Osin: "How're we gonna beat this guy?"
-- Osin: "He's ju"
+- Osin: "He's just gonna throw"
