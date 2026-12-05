@@ -801,7 +801,8 @@ Sinco speeds out the HQ
 - Vola: "I think that'd deadass be more fuel to the fire"
 - Vola: "Also we don't know where he is, let alone if he's even alive"
 - Osin: "..."
-- Osin: "After"
+- Osin (whispering): "After we're done with Soyak we need to get more people in the crew"
+- 
 
 # Part 98
 
