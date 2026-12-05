@@ -224,4 +224,6 @@
 
 - Vola charges at Soyak straight away
 - Soyak punishes them by telekinetically shoving them in the ground
-- Osin c
+- Osin charges next
+- Soyak telekinetically tosses him away
+- Sinc
