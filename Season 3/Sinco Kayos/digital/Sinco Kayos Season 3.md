@@ -346,4 +346,6 @@
 - Sinco: "And they have ample resources for if they have to stay a couple of days?"
 - Vola: "They have enough for about a week if I remember correctly"
 - Sinco: "..."
-- Sinco: "Just will have "
+- Sinco: "Just will have to make it work I guess"
+
+- Osin: "So we all can all agree that we nee"
