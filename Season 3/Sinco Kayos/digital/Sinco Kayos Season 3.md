@@ -155,5 +155,6 @@
 - Sinco: "It's too emotional a form"
 - Sinco: "It causes waste"
 - Osin: "Is that why you've become so solemn?"
-- Sinco: ""
-- Sinco: "Maybe subtly"
+- Sinco: "..."
+- Sinco: "Maybe subtly... On accident"
+- Sinco: "I did try to sur"
