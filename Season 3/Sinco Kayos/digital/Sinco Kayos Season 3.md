@@ -84,5 +84,7 @@
 
 - Sinco looks at the map
 	- Osin last reported in East Second Devi
-	- Volatile last reported in Audax Ars
-	- Tirok last reported in 
+	- Volatile last reported in Saevio
+	- Tirok last reported in Audax Ars
+
+- Se
