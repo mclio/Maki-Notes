@@ -145,4 +145,6 @@
 - Sinco: "Handle the minions as quick as we can and then go for Soyak"
 
 - Osin: "Wait"
-- Osin: "Have you still not figured out a way to surpass the"
+- Osin: "Have you still not figured out a way to surpass Kayos Spark?"
+- Sinco: "It hasn't been a priority"
+- Osin: "C'mon dude"
