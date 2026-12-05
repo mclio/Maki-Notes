@@ -697,3 +697,7 @@ Sinco speeds out the HQ
 - Osin (whispering): "What?"
 
 - The Krether disappears
+
+# Part 95
+
+- Tirok: "You"
