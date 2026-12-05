@@ -739,7 +739,9 @@ Sinco speeds out the HQ
 
 # Part 96
 
-- There's a knock on the HQ door
+- There's a knock on the Order Bringers HQ door
+
+
 
 # Part 97
 
