@@ -775,7 +775,8 @@ Sinco speeds out the HQ
 - The ground shakes as pillars of ground surround Vola and nearly stab them
 - Osin fires a beam at Soyak
 - Soyak dodges
-- Soyak telekinetically grabs his ground pillars and 
+- Soyak forms the ground pillars into a hammer
+- Soyak telekinetically grabs the hammer and slams Osin into the ground
 
 # Part 97
 
