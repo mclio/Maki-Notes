@@ -328,4 +328,6 @@
 
 - One of Tiroks hands transforms into a scanner of sorts
 - Tirok goes from Vola to Osin to Sinco, scanning them
-- 
+
+- Tirok: "Vola, you need to rest"
+- Tirok: "Yo"
