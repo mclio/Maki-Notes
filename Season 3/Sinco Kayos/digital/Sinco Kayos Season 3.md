@@ -15,4 +15,4 @@
 - Only chaos remains
 
 - Tirok, Sinco, Osin and Volatile, "The Order Bringers"
-- The 
+- The Order Bringers have each taken
