@@ -403,6 +403,8 @@ Green and blue particles and objects float through the entire place
 
 A figure that looks related to Kayos appears in front of Sinco
 
+They have a
+
 
 
 "Sinco"
