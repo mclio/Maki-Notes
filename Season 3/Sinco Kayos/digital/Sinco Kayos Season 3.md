@@ -693,5 +693,7 @@ Sinco speeds out the HQ
 "Nam si frater noster perfidus Kayos iterum in consilia nostra intervenire vult (For if our traitor brother Kayos wishes to interfere in our plans once more)"
 
 "Idem faciemus (We shall do the same)"
+
+- Osin (whispering): "What?"
 - 
-- Osin (whispering): "Who are you???"
+- The Krether
