@@ -221,3 +221,5 @@
 - Sinco flies to the ground, staring down Soyak
 
 # Part 84
+
+- Vola charges at Soyak 
