@@ -103,4 +103,7 @@
 - Sinco arrives in Saevio
 - Vola is on their way to leave
 
-- Sinco: "Did you "
+- Sinco: "Did you get the message?"
+- Vola: "Was on my way back to base to figure out the plan"
+
+- 
