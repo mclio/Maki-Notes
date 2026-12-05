@@ -824,7 +824,8 @@ Sinco speeds out the HQ
 - Osin runs to Tirok
 
 - Tirok: "Here"
-- 
+
+- Tirok hands Osin a space suit and 2
 
 # Part 99
 
