@@ -353,4 +353,5 @@
 - Osin: "How're we gonna beat this guy?"
 - Osin: "He's just gonna throw us at each other"
 - Osin: "And probably rip dad apart circuit by circuit"
-- Sinco: "We have to get"
+- Sinco: "..."
+- Sinco: ""
