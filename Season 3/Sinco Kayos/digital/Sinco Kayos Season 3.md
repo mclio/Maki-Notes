@@ -661,4 +661,8 @@ Sinco speeds out the HQ
 - The beam disappears
 - The being looks over at him
 
-- ""
+"Osin"
+
+- Osin (whispering): "Wha-"
+
+""
