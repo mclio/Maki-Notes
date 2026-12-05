@@ -292,7 +292,7 @@
 
 - Sinco looks over
 - It's Tirok in his new robot body that he has been working on
-	- More built-in weaponry and defence
+	- More built-in weaponry and defenses
 	- Built to take a good amount of damage
 	- Built from scraps from old bases, labs, etc, and just from random tech scraps in general
 
@@ -303,4 +303,4 @@
 - Sinco: "Retreat!"
 - Sinco: "He'll just use his telekinesis"
 
-- Ti
+- Tiroks han
