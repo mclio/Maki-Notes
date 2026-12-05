@@ -446,4 +446,4 @@ The first figure sticks a hand out to Sinco
 - Sinco: "..."
 - Sinco: "Yes?"
 - Tirok: "You've been asleep for 12 hours"
-- 
+- Tirok: "Osin went to go train his Kayos Spark form and Vola was sent to "
