@@ -552,4 +552,4 @@ Sinco speeds out the HQ
 - Sinco: "We've been able to hold it for 2 days"
 - Sinco: "The waste has definitely gone down"
 - Osin: "Yeah but still-"
-
+- Soyak: "Whatcha talkin about?"
