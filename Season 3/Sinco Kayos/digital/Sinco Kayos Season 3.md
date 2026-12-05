@@ -102,3 +102,5 @@
 
 - Sinco arrives in Saevio
 - Vola is on their way to leave
+
+- Sinco: "Did you "
