@@ -338,4 +338,6 @@
 - Vola goes to lay down
 
 - Sinco: "Vola"
-- Sinco: "You told the people of "
+- Sinco: "You told the people of Saevio to evacuate right?"
+- Vola: "No"
+- Vola: "I had just gotten the "
