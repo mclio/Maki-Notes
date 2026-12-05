@@ -843,7 +843,8 @@ Sinco speeds out the HQ
 - The ocean begins to form a MASSIVE hammer
 - The ocean hammer quickly begins to fall over towards Vola
 - Vola attempts escape
-- The ocean hammer hits 
+- The ocean hammer hits them and they begin to fall downward with the hammer
+- Vola quickly reverts to their 
 
 # Part 99
 
