@@ -588,7 +588,7 @@ Sinco speeds out the HQ
 
 # Part 92
 
-- Sinco looks over to s
+- Sinco looks over to Soyak
 
 - Sinco: "You're not going to win this time"
 - Soyak: "Oh?"
@@ -596,6 +596,7 @@ Sinco speeds out the HQ
 - Sinco: "..!"
 - Soyak: "I can read minds now Sinco"
 - Soyak: "I know of that spy drone and your Latin"
+- Soyak: "I will be honest there's not much to learn"
 
 - Soyak teleports behind Sinco and kicks him to the floor
 
