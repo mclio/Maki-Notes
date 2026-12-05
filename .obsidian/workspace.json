@@ -30,19 +30,8 @@
               "icon": "lucide-file",
               "title": "Sinco Kayos Season 3"
             }
-          },
-          {
-            "id": "d146630d41d01004",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,7 +213,7 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "d146630d41d01004",
+  "active": "8b3f79dd6f2aaa80",
   "lastOpenFiles": [
     "Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md",
     "Season 3/Sinco Kayos/digital/Sinco Kayos Season 2.md",
