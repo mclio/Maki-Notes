@@ -638,3 +638,7 @@ Sinco speeds out the HQ
 - Osin: "What can we do?"
 - Tirok: "Osin"
 - Tirok: "Just be patient"
+
+- Osin pouts and goes to his room
+
+- 
