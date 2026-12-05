@@ -649,4 +649,6 @@ Sinco speeds out the HQ
 
 # Part 94
 
-- Osin wakes up
+- May 13th
+
+- Osin wakes up in the middle of the night
