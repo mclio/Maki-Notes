@@ -848,7 +848,9 @@ Sinco speeds out the HQ
 
 - Osin gets closer and closer to space
 
-- Soyak a
+- Soyak appears in front of him only to be tackles by Vola straight downward
+
+- Osin lea
 
 # Part 99
 
