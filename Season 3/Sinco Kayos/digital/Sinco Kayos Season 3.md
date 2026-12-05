@@ -201,4 +201,7 @@
 	- He does accidentally phase through them instead though which ruins his rhythm
 
 - Sinco stands in the middle and many Kainers try to attack him
-- Sinco stays stoic and dodges or phases through the attacks
+- Sinco dodges or phases through the attacks
+- Eventually Sinco gets dogpiled
+
+- A b
