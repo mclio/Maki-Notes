@@ -626,4 +626,6 @@ Sinco speeds out the HQ
 - Sinco is dead
 - His body is held within a impetum tube to preserve it and prevent it's decomposition
 
-- Osin
+- Osin: "Well now what?"
+- Osin: "Sinco's dead"
+- Osin: "Soyak is out there "
