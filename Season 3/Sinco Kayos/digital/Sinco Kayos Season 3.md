@@ -132,3 +132,6 @@
 - Osin arrives in Saevio
 
 - Osin: "Sup guys"
+- Vola: "Hey"
+
+- Sinco 
