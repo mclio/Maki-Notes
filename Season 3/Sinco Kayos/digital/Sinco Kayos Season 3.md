@@ -115,6 +115,9 @@
 - Vola: "Just about full"
 - Sinco: "Then I recommend you go straight into that 'Light Form' of yours"
 - Vola: "But-"
+
+- Vola gets interu
+
 - Sinco: "It gives you extra speed and power"
 - Sinco: "It'll be what we need"
 - Sinco: "Surely they can't match 3 fast moving powerful figures"
