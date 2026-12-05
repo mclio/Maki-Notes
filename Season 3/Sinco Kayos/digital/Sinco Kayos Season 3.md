@@ -314,6 +314,7 @@
 
 - Soyak throws several corpses at Sinco with his telekinesis
 - Sinco teleports to around Tirok
-- Sinco teleports away
+- He grabs Tirok
+- He teleports away
 
 - Soyak begins to harvest the Kainer corpses for energy and power
