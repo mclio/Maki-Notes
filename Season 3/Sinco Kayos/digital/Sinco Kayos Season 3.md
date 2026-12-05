@@ -588,7 +588,8 @@ Sinco speeds out the HQ
 
 # Part 92
 
-- Soyak: "They're having a nice dream"
+- Sinco looks over to s
+
 - Sinco: "You're not going to win this time"
 - Soyak: "Oh?"
 - Soyak: "Because you'll spy on me right?"
