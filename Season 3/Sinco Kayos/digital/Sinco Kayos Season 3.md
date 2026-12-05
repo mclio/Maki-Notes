@@ -653,4 +653,6 @@ Sinco speeds out the HQ
 
 - Osin wakes up in the middle of the night
 - There's a light coming from the main room of the HQ
-- Osin goes to investiag
+- Osin goes to investigate
+
+- A being similar to Kayos stands in the center
