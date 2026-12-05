@@ -237,4 +237,8 @@
 - Soyak telekinetically flings Sinco into the sky
 - Soyak moves himself telekinetically to join Sinco in the sky
 - Soyak kicks Sinco downward
+
+- Sinco slams into the ground
+- Sinco heals himself and jumps right back up
+- Sinco runs to Osin and Vola to quickly heal them and get them out
 - 
