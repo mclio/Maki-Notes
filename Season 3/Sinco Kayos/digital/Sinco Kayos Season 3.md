@@ -196,4 +196,5 @@
 
 - Soyak makes a noise and the Kainers charge in
 
-- Vola charges a bunch o
+- Vola charges a bunch of Kainers with rage and bulldozes through countless many
+- Osin 
