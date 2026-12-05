@@ -42,4 +42,6 @@
 - Soyak fires energy blasts at the kids
 - Sinco fires his own energy blasts to cancel them out
 	- One kid gets hit
-- Sinco goes in 
+
+- Sinco spins towards Soyak to tackle him
+- Si
