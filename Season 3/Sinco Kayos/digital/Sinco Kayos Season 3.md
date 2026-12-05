@@ -462,4 +462,5 @@ Sinco speeds out the HQ
 
 - Osin is powering up
 - A pouch is sitting on a rock
-	- Most likey carrying bien 
+	- Most likely carrying bien pills
+
