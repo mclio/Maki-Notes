@@ -234,4 +234,7 @@
 - All the Sincos charge an attack
 - Soyak grabs several of the corpses from the battle field with his telekinesis and throws them on top of the Sinco afterimages
 - Sinco is thrown off-balance
-- Soyak telekinetic
+- Soyak telekinetically flings Sinco into the sky
+- Soyak moves himself telekinetically to join Sinco in the sky
+- Soyak kicks Sinco downward
+- 
