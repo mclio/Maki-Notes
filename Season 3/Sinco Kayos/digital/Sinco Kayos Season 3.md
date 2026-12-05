@@ -261,5 +261,7 @@
 - Soyak throws Vola into Osin
 
 - Sinco once again tries the after image technique, this time 10 Sinco after images
-- The Sincos circle
-- Soyak tries to throw corpses on them
+- The Sincos circle Soyak
+- Soyak tries to throw corpses on them but they're evaded
+- The Sincos charge beam attacks
+- Soyak telekin
