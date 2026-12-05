@@ -41,4 +41,5 @@
 - All of the kids are telekinetically tossed into the sky by Soyak
 - Soyak fires energy blasts at the kids
 - Sinco fires his own energy blasts to cancel them out
+	- One kid gets hit
 - 
