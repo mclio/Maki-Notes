@@ -324,4 +324,6 @@
 
 - The Order Bringers arrive in their headquarters in New Nation
 
-- Tirok: "Alright, "
+- Tirok: "Alright, lets see where all of you are at"
+
+- One of Tiroks 
