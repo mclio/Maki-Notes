@@ -742,7 +742,9 @@ Sinco speeds out the HQ
 - There's a knock on the Order Bringers HQ door
 
 - The computer screen turns on and displays static
-- Soyak 
+- Soyak appears on the screen
+
+- Soyak: "Hello"
 
 # Part 97
 
