@@ -526,5 +526,4 @@ Sinco speeds out the HQ
 
 - Sinco: "TIROK!"
 - Tirok: "It's ready!"
-
-- Tirok 
+- Tirok: "The feed's only 16 bit"
