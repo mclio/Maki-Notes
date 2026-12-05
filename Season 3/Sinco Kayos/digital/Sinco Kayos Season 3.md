@@ -710,5 +710,6 @@ Sinco speeds out the HQ
 - Vola: "Osin, we've been through some weird shit"
 - Vola: "But that's a bit too much to believe"
 - Osin: "What about Sinco randomly speaking Latin?"
-- Osin: "He didn't know a lick of Latin e"
+- Osin: "He didn't know a lick of Latin ever before and then knew it before passing out for 12 hours!"
+- Osin: "I didn't"
  
