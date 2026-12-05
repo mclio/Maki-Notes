@@ -502,3 +502,5 @@ Sinco speeds out the HQ
 - Sinco (Mockingly): "Scared you'll fall behind even further?"
 - Osin: "..."
 - Osin: "Ight man"
+
+- Sinco and Osin chuckle
