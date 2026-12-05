@@ -286,3 +286,9 @@
 - Soyak: "Over and over again"
 - Soyak: "Wouldn't it be nice to just die?"
 
+- A missile hits Soyak in the back
+
+- ?????: "Watch your words"
+
+- Sinco looks over
+- It's Ti
