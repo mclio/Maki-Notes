@@ -22,4 +22,6 @@
 
 - Sinco helps redevelop a sort of military
 - He assists in people discovering how to use their powers
-- He assists in teaching 
+- He assists in teaching people how to fight aswell
+
+- And he helps prevent Soyaks plans to bring Kayos back
