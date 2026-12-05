@@ -88,4 +88,4 @@
 	- Tirok last reported in Audax Ars
 
 - Second Devi is to fragile to risk bringing Soyak over there
-- Audax Ars has 
+- Audax Ars is home to technology
