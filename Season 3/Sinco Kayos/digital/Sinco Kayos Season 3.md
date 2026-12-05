@@ -419,4 +419,7 @@ The first figure sticks a hand out to Sinco
 
 "Wake up"
 
-"Your time will come soon"
+"Your time is comming"
+
+
+"Your time to ascend"
