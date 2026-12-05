@@ -35,4 +35,4 @@
 
 - It's another day of restoration
 
-- Inside of the Nilem Village Sinco is training 
+- Inside of the Nilem Village Sinco is training a group of kids to harness their power
