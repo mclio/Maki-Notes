@@ -15,4 +15,7 @@
 - Only chaos remains
 
 - Tirok, Sinco, Osin and Volatile, "The Order Bringers"
-- The Order Bringers have each taken a part of Earth and decided to h
+- The Order Bringers have each taken a part of Earth and decided to help rebuild it
+- Tirok helps technology redevelop
+- Osin helps establish villages and cities of sorts
+- Vola helps bring 
