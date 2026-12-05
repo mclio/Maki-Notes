@@ -572,3 +572,4 @@ Sinco speeds out the HQ
 - Vola transforms into their Kayos Spark form and then their Light form and then charges towards Soyak
 - A chunk of ground flies in front of them that they collide with
 - The ground gets thrown alongside Vola
+- Osin charges to Soyak
