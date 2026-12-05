@@ -35,4 +35,4 @@
 
 - It's another day of restoration
 
-- Inside of Nilem Village 
+- Inside of the Nilem Village 
