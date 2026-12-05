@@ -792,7 +792,7 @@ Sinco speeds out the HQ
 
 - Osin: "Blue and yellow?"
 - Vola: "Uhh"
-- Osin: "The dude we fought with"
+- Osin: "The dude we fought with against the "
 
 # Part 98
 
