@@ -44,4 +44,7 @@
 	- One kid gets hit
 
 - Sinco spins towards Soyak to tackle him
-- Si
+- Sinco gets tackled himself
+
+- Soyak: "Kainers! Attack!"
+
