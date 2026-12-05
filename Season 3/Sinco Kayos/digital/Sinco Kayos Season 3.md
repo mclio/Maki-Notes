@@ -80,4 +80,4 @@
 
 - Sinco dubs his recording finished and sends it off
 - The technology they have is limited and thus the message had to be short
-	- This is to avoid errors with the s
+	- This is to avoid tech errors that currently cannot be fixed,
