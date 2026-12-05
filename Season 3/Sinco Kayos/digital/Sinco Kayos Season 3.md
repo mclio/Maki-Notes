@@ -488,4 +488,7 @@ Sinco speeds out the HQ
 - Osin: "You don't think that's actually gonna work"
 - Osin: "Right?"
 - Sinco: "..."
-- Sinco: "."
+
+- Sinco transforms into his Kayos Spark form
+
+- S
