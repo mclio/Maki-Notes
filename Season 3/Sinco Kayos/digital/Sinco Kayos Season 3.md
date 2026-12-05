@@ -419,9 +419,9 @@ The first figure sticks a hand out to Sinco
 
 "Expergiscere (Wake up)"
 
-"Your time is comming"
+"Tempus tuum venit (Your time's coming)"
 
 
-"Your time to ascend"
+"Tempus tuum ascendendi (Your time to ascend)"
 
 # Part 88
