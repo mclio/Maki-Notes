@@ -477,5 +477,5 @@ Sinco speeds out the HQ
 - Sinco: "Yeah"
 - Sinco: "That might work"
 - Sinco: "But it's just power"
-- Sinco: "Vola got their light form because of a catalyst via his"
+- Sinco: "Vola got their light form because of a catalyst via their"
 - Sinco: "You gotta try to find your own catalyst"
