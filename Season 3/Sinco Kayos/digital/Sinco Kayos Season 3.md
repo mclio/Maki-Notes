@@ -833,8 +833,10 @@ Sinco speeds out the HQ
 
 - Osin grabs one of the bien pills and eats it
 - Osin puts on the space suit in a blur of quick movement and grabs the other bien pill
-- Osin transforms into his Kayos Spark form
+- Osin transforms into his Kayos Spark form and flies upward
 
+- Soyak is attempting to try and get closer to Osin
+- Vol
 
 # Part 99
 
