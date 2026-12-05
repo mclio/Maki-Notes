@@ -524,7 +524,7 @@ Sinco speeds out the HQ
 
 - Sinco and Osin speed over to The Order Bringers HQ
 - Vola is at the Messerec
-- 
+- Tirok is still in the lab
 
 - Sinco: "TIROK!"
 - Tirok: "It's ready!"
