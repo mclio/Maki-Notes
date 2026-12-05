@@ -597,10 +597,12 @@ Sinco speeds out the HQ
 - Soyak: "I can read minds now Sinco"
 - Soyak: "I know of that spy drone and your Latin"
 - Soyak: "I will be honest there's not much to learn"
+- Soyak: "I go where ever and I harvest everything in my way"
 
 - Soyak teleports behind Sinco and kicks him to the floor
 
-- Soyak: "My master warned me that something was coming for you"
+- Soyak: "My master warned me that something was coming"
+- Soyak: "I am going to prevent it"
 - Soyak: "I am going to prevent it"
 
 - Soyak materializes an ice spike that he stabs through Sincos heart
