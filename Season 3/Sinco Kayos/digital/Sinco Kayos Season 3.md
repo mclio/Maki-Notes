@@ -847,7 +847,7 @@ Sinco speeds out the HQ
 - Vola quickly reverts to their Kayos Spark form and back into their Light form, creating a disturbance in the water that lets them get out and chase Soyak
 
 - Osin gets closer and closer to space
-- 
+- The clouds 
 
 # Part 99
 
