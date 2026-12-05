@@ -776,7 +776,7 @@ Sinco speeds out the HQ
 - Osin fires a beam at Soyak
 - Soyak dodges
 - Soyak forms the ground pillars into a hammer
-- Soyak telekinetically grabs the hammer and slams Osin into the ground
+- Soyak telekinetically grabs the hammer and slams Osin into the ground with it
 
 # Part 97
 
@@ -795,6 +795,8 @@ Sinco speeds out the HQ
 - Vola: "Uhh"
 - Osin: "The dude we fought with..."
 - Osin: "When I first used the Kayos Emerald Ritual"
+- Vola: "Oh!"
+- Vola
 
 # Part 98
 
