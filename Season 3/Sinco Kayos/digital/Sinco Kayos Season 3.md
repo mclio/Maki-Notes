@@ -332,4 +332,5 @@
 - Tirok: "Vola, you need to rest"
 - Tirok: "Your energy levels are at 25%"
 - Tirok: "You did too much"
-- Vola:
+- Tirok: "Osin, you're fine, 63%"
+- Tirok: "Sinco, you're at "
