@@ -278,4 +278,4 @@
 - Sinco is hurt on the ground
 - Soyak approaches him
 
-- Soyak: "You"
+- Soyak: "You have something that belongs to my master"
