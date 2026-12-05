@@ -282,4 +282,7 @@
 
 - Sinco heals himself and teleports upward in the sky
 
-- Soyak
+- Soyak: "This is just gonna keep going"
+- Soyak: "Over and over again"
+- Soyak: "Wouldn't it be nice to just die?"
+
