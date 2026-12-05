@@ -162,5 +162,6 @@
 - Sinco: "Maybe..."
 - Sinco: "On accident..."
 - Sinco: "I did try to fix it earlier"
-- Sinco: "Becoming as serious as I could"
+- Sinco: "Becoming as serious and focused as I could"
 - Sinco: "But the Earths restoration became more important"
+- Sinco: "And I guess the leadership role made the solemness take over"
