@@ -792,7 +792,8 @@ Sinco speeds out the HQ
 
 - Osin: "Blue and yellow?"
 - Vola: "Uhh"
-- Osin: "The dude we fought with against the "
+- Osin: "The dude we fought with..."
+- Osin: "When I first used the Kayos Emerald Ritu"
 
 # Part 98
 
