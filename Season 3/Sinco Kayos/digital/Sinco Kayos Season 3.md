@@ -158,7 +158,7 @@
 - Sinco: "I know not if I could truly tap into it again"
 - Sinco: "..."
 - Sinco: "But the primary issue with Kayos Spark is the energy waste"
-- Sinco: "It's too emotional a form, too hyperactive"
+- Sinco: "It's too emotional a form, too ecstatic"
 - Sinco: "It causes us to waste energy"
 - Sinco: "Like the original Kayos Form"
 - Osin: "Is that why you've become so solemn?"
@@ -174,4 +174,4 @@
 - Sinco: "..."
 - Sinco: "I'll try"
 
-- 
+# Part 
