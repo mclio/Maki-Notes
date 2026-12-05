@@ -511,8 +511,8 @@ Sinco speeds out the HQ
 
 - May 12th
 
-- Sinco and Osin are back in the Ancient Ruins training
+- Sinco and Osin are in the Ancient Ruins training
 - They have discovered it's where the Kayos Emeralds where discovered in 1968 AD
 	- 5 years before the first sui generis / super human was created in 1973 AD, leading to the ASG year format afterward (After Sui Generis)
 
-- Sinco and
+- Sinco and Osins communicator 
