@@ -87,4 +87,5 @@
 	- Volatile last reported in Saevio
 	- Tirok last reported in Audax Ars
 
-- Se
+- Second Devi is to fragile to risk bringing Soyak over there
+- Audax Ars has 
