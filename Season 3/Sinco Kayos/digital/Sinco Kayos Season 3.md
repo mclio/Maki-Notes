@@ -602,7 +602,7 @@ Sinco speeds out the HQ
 - Soyak teleports behind Sinco and kicks him to the floor
 
 - Soyak: "My master warned me that something was coming"
-- Soyak: "I am going to prevent it"
+- Soyak: "Something that'd make you even more powerful"
 - Soyak: "I am going to prevent it"
 
 - Soyak materializes an ice spike that he stabs through Sincos heart
