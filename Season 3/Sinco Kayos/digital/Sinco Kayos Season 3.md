@@ -1,6 +1,6 @@
 # Part 78
 
-- May, 1 AKA (After Kayos Attack)
+- May 8th, 1 AKA (After Kayos Attack)
 - It has been 5 - 6 months since Kayos was freed
 - The Earth gained something good after its defeat
 
