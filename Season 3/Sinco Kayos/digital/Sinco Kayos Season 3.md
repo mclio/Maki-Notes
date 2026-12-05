@@ -118,4 +118,5 @@
 - Sinco: "It gives you extra speed and power"
 - Sinco: "It'll be what we need"
 - Sinco: "Surely they can't match 3 fast moving powerful figures"
-- Sinco: "Especially since we're ready"
+- Sinco: "Especially since we're ready this time."
+- Sinco: ""
