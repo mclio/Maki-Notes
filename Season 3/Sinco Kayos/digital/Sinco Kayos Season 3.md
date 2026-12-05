@@ -279,3 +279,7 @@
 - Soyak approaches him
 
 - Soyak: "You have something that belongs to my master"
+
+- Sinco heals himself and teleports upward in the sky
+
+- Soyak
