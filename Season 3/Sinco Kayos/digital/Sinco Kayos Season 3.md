@@ -555,3 +555,7 @@ Sinco speeds out the HQ
 - Soyak: "Whatcha talkin about?"
 
 - The Order Bringers look over
+- Soyak is just sitting besides them
+- Soyak slowly lifts his palm upward
+
+
