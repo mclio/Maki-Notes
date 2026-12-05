@@ -553,3 +553,5 @@ Sinco speeds out the HQ
 - Sinco: "The waste has definitely gone down"
 - Osin: "Yeah but still-"
 - Soyak: "Whatcha talkin about?"
+
+- The Order Bringers look over
