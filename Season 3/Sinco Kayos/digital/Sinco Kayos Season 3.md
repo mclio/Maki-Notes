@@ -564,4 +564,7 @@ Sinco speeds out the HQ
 - Osin: "What the fuck?"
 - Soyak: "What better vessel for my master then the one he already partially lives in?"
 - Soyak: "I now hold the power and energy of millions"
-- Soyak: "And my only obstacles that "
+- Soyak: "And my only obstacles that exist are you 'Order Bringers'"
+- Osin: "Oh fuck"
+
+
