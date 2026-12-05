@@ -58,4 +58,4 @@
 	- Water
 
 - Sinco cannot handle it all
-- Sinco 
+- Soyak grabs Sinco telekinetically and 
