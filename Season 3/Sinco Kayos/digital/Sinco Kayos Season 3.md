@@ -275,4 +275,7 @@
 
 # Part 85
 
-- Sinco h
+- Sinco is hurt on the ground
+- Soyak approaches him
+
+- Soyak: "You"
