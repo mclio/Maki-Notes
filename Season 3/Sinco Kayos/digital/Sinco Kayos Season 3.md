@@ -547,4 +547,6 @@ Sinco speeds out the HQ
 - Osin: "I think me and you are full enough for this if we go back to base"
 - Sinco: "I still think we could overcome the energy waste"
 - Sinco: "I mean c'mon"
-- Sinco: "We've been able to hold it for 2"
+- Sinco: "We've been able to hold it for 2 days"
+- Sinco: "The waste has definitely gone down"
+- Sin
