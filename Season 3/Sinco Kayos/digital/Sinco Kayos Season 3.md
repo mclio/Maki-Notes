@@ -142,4 +142,4 @@
 - Vola: "Yeah yeah"
 - Vola: "I'm movin' quick though"
 - Sinco: "That's the plan"
-- Sinco: "Handle fast"
+- Sinco: "Handle the minions as quick as we can and then go for Soyak"
