@@ -157,4 +157,4 @@
 - Osin: "Is that why you've become so solemn?"
 - Sinco: "..."
 - Sinco: "Maybe subtly... On accident"
-- Sinco: "I did try to sur"
+- Sinco: "I did try to fix it earlier on but I "
