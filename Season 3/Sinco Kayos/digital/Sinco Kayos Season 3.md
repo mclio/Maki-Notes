@@ -383,4 +383,8 @@
 - Tirok: "How do you know Latin?"
 - Sinco: "I..."
 - Sinco: "Don't..."
-- Sinco: "Don't..."
+- Sinco: "..."
+
+- Sincos head falls and it looks like he fell asleep
+
+- Osin: ""
