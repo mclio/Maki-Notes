@@ -485,4 +485,6 @@ Sinco speeds out the HQ
 - Sinco: "Practice"
 - Osin: "Practice?"
 - Sinco: "Just stay in the form and try not to succumb to the ecstasy"
-- Osin: "You don't thin"
+- Osin: "You don't think that's actually gonna work"
+- Osin: "Right?"
+- Sinco: ""
