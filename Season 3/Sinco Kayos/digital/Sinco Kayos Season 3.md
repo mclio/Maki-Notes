@@ -330,4 +330,6 @@
 - Tirok goes from Vola to Osin to Sinco, scanning them
 
 - Tirok: "Vola, you need to rest"
-- Tirok: "Yo"
+- Tirok: "Your energy levels are at 25%"
+- Tirok: "You did too much"
+- Vola:
