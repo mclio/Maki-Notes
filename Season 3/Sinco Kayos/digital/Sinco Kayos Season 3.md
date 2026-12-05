@@ -759,7 +759,10 @@ Sinco speeds out the HQ
 
 - Vola and Osin both attempt many strikes on Soyak which all get dodged
 - Soyak performs a feint on Osin and Vola, pretending to attempt a strike to their heads
-- Soyak quickly 
+- Soyak quickly trips them over and kicks them to the ground
+
+- Soyak: "You people are fun to toy with!"
+- Soyak: "You people are fun to toy with!"
 
 # Part 97
 
