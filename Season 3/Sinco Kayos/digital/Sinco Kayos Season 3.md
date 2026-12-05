@@ -672,13 +672,13 @@ Sinco speeds out the HQ
 
 "Res ibi est (There is an object there)"
 
-"The Shard of Creation"
-"The Shafen"
+"Fragmentum Creationis (The Shard of Creation)"
+"Shafen (The Shafen)"
 
 
 
 
 
-"It can bring Sinco back"
+"Sinconem reducere potest. (It can bring Sinco back)"
 
 "And it will do so much more"
