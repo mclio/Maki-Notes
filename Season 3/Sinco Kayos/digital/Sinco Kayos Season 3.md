@@ -567,4 +567,4 @@ Sinco speeds out the HQ
 - Soyak: "And my only obstacles that exist are you 'Order Bringers'"
 - Osin: "Oh fuck"
 
-- The ground 
+- The ground crumbles as pieces of it
