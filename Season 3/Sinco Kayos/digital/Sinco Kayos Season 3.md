@@ -70,4 +70,7 @@
 - He has gained abilities and strength from his battle with Kayos, but power isn't everything, he knows this
 
 # Part 80
-- 
+
+- May 9th
+
+- Sinco has arrived
