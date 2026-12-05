@@ -322,4 +322,6 @@
 
 # Part 86
 
-- Sinco teleport
+- The Order Bringers arrive in their headquarters in New Nation
+
+- Tirok: "Alright, "
