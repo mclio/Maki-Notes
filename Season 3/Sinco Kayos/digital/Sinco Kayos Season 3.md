@@ -403,12 +403,12 @@ Green and blue particles and objects float through the entire place
 
 A figure that looks related to Kayos appears in front of Sinco
 
-Though they have wings, like Sinco in his Kayos Form
+Though they have a more soft appearance, they have wings like Sinco in his Kayos Form,
 
 
 
 "Sinco"
 
-"Wake Up"
+"Wake up"
 
-"Your time will come "
+"Your time will come soon"
