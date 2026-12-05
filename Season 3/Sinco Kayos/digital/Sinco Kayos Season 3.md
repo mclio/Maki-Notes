@@ -33,4 +33,6 @@
 
 # Part 79
 
-- It's a day
+- It's another day of restoration
+
+- Inside of 
