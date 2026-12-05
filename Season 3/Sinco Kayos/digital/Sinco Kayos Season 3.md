@@ -8,6 +8,7 @@
 
 - Can that truly be a good thing though?
 
+6.282
 - The population has fallen to 43-44 million
 - Progress on rebuilding gets delayed by abuse of power
 
