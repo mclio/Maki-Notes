@@ -665,4 +665,10 @@ Sinco speeds out the HQ
 
 - Osin (whispering): "Wha-"
 
-""
+"Mars"
+
+
+"Mars is where you need to go"
+
+"There is an object there"
+
