@@ -312,5 +312,5 @@
 - He heals and grabs them
 
 - Soyak throws several corpses at Sinco with his telekinesis
-- Sinco teleports to Tirok
-- Sinco teleports
+- Sinco teleports to around Tirok
+- Sinco grabs Tirok
