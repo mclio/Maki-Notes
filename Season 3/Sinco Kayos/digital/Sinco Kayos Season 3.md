@@ -387,4 +387,7 @@
 
 - Sincos head falls and it looks like he fell asleep
 
-- Osin: ""
+- Osin: "The fuck?"
+
+# Part 87
+
