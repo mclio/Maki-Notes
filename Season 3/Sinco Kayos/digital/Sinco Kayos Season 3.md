@@ -244,4 +244,6 @@
 - Sinco runs to Osin and Vola to quickly heal them and get them out
 
 - Soyak has landed safely (telekinesis)
-- All of the Order
+- All of the Order Bringers fire energy beams at Soyak
+- Soyak throws himself in the air (telekinesis)
+- 
