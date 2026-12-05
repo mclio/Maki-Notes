@@ -182,5 +182,8 @@
 # Part 93
 
 - Soyak appears in the distance
+- Vola notices first
 
+- Vola: "He's back"
+- Osin: "Guess he really wanted the at"
 - Sinco: "Stand your ground"
