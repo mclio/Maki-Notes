@@ -194,4 +194,6 @@
 - Sinco: "Don't really wanna deal with them again so just go for the kill"
 - Vola: "I like the sound of that"
 
-- 
+- Soyak makes a noise and the Kainers charge in
+
+- Sinco 
