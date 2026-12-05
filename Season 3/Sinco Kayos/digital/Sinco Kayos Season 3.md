@@ -580,4 +580,4 @@ Sinco speeds out the HQ
 - Soyak walks around Osin
 - He performs several attacks around Osin that are frozen
 - Soyak lets them all go
-- An e
+- An explosion
