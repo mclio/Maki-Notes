@@ -499,4 +499,6 @@ Sinco speeds out the HQ
 - Osin: "I'm still running on my sparks of power from 53 ASG!"
 - Sinco (Mockingly): "Awww"
 - Sinco (Mockingly): "What's wrong?"
-- Sinco (Mockingly): "Scared you'll fall behind"
+- Sinco (Mockingly): "Scared you'll fall behind even further?"
+- Osin: "..."
+- Osin: "Ight man"
