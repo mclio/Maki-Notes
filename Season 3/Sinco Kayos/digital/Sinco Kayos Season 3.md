@@ -348,4 +348,7 @@
 - Sinco: "..."
 - Sinco: "Just will have to make it work I guess"
 
-- Osin: "So we all can all agree that we nee"
+- Osin: "So"
+- Osin: "Uh"
+- Osin: "How're we gonna beat this guy?"
+- Osin: "He's ju"
