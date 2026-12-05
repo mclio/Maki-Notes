@@ -231,7 +231,8 @@
 - Sinco runs so fast he creates 4 after images of himself
 - Sinco circles Soyak
 - Soyak is overwhelmed
-- All the Sincos charge an attack
+- All the Sincos charge a beam attack
+
 - Soyak grabs several of the corpses from the battle field with his telekinesis and throws them on top of the Sinco afterimages
 - Sinco is thrown off-balance
 - Soyak telekinetically flings Sinco into the sky
@@ -241,4 +242,5 @@
 - Sinco slams into the ground
 - Sinco heals himself and jumps right back up
 - Sinco runs to Osin and Vola to quickly heal them and get them out
-- 
+
+- Soyak 
