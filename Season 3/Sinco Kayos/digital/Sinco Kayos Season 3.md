@@ -185,5 +185,7 @@
 - Vola notices first
 
 - Vola: "He's back"
-- Osin: "Guess he really wanted the at"
-- Sinco: "Stand your ground"
+- Osin: "Guess he really wanted the attention"
+- Sinco: "Get ready"
+
+- 
