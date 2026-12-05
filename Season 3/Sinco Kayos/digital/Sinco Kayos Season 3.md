@@ -785,7 +785,8 @@ Sinco speeds out the HQ
 
 - Osin: "You remember bomb-head?"
 - Vola: "Uhmm"
-- Vo
+- Vola: "Who?"
+- Osin: "The dude that "
 
 # Part 98
 
