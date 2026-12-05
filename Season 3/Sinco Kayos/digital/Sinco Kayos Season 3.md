@@ -586,6 +586,8 @@ Sinco speeds out the HQ
 - Sinco heals both Osin and Vola
 - They're both unconscious still
 
+# Part 92
+
 - Soyak: "They're having a nice dream"
 - Sinco: "You're not going to win this time"
 - Soyak: "Oh?"
