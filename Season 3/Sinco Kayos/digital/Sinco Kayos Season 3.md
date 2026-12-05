@@ -790,7 +790,9 @@ Sinco speeds out the HQ
 
 - Osin looks over at Soyak
 
-- Osin: "Blue "
+- Osin: "Blue and yellow?"
+- Vola: "Uhh"
+- Osin: "The dude we fought with"
 
 # Part 98
 
