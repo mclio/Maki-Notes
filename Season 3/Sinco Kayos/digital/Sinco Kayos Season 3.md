@@ -319,3 +319,7 @@
 - He teleports away
 
 - Soyak begins to harvest the Kainer corpses for energy and power
+
+# Part 86
+
+- 
