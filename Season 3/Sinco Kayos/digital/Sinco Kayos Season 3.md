@@ -538,7 +538,7 @@ Sinco speeds out the HQ
 - Osin grabs Vola and follows
 
 # Part 91
-X
+
 - Sinco arrives in North Accedo Letum
 - Osin and Vola arrive shortly after
 - A drone is in the sky following them slowly that moves to cover
