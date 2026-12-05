@@ -354,4 +354,5 @@
 - Osin: "He's just gonna throw us at each other"
 - Osin: "And probably rip dad apart circuit by circuit"
 - Sinco: "..."
-- Sinco: ""
+- Sinco: "His telekinesis is a big problem..."
+- 
