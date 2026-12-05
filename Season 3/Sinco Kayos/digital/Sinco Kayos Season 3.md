@@ -727,4 +727,7 @@ Sinco speeds out the HQ
 - Osin: "Actually no that can't work, never mind"
 - Osin: "I'll just go and come back"
 - Osin: "Please"
+- Vola: "I dunno..."
+- Vola: "We could use you down here"
+- Vola: "It's only a matter of time be"
  
