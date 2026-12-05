@@ -484,4 +484,4 @@ Sinco speeds out the HQ
 - Sinco: "..."
 - Sinco: "Practice"
 - Osin: "Practice?"
-- Sinco: "J"
+- Sinco: "Just stay in the form and try not to succumb to the ecstasy"
