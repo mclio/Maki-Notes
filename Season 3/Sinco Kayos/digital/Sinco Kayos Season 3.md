@@ -734,5 +734,6 @@ Sinco speeds out the HQ
 - Osin: "That's why I want to do it now"
 - Osin: "Not only can we get Sinco right back in the fight"
 - Osin: "It means we'll be ready for when Soyak arrives"
-- Osin: "And whatever the more is in what this Sh"
+- Osin: "And whatever the more is in what this Shafen does to Sinco"
+- Osin: "I feel very confident it'll be helpful"
  
