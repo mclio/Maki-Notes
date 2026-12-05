@@ -222,4 +222,6 @@
 
 # Part 84
 
-- Vola charges at Soyak 
+- Vola charges at Soyak straight away
+- Soyak punishes them by telekinetically shoving them in the ground
+- Osin c
