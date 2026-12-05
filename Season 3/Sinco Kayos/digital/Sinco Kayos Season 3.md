@@ -156,7 +156,7 @@
 - Sinco: "I've been focusing on my new abilities more than my power"
 - Sinco: "I've honestly suppressed the power for a lot of this time"
 - Sinco: "It felt like too much to just hold in my base, too much power"
-- Sinco: "I know not if I could truly tap into it again after all the"
+- Sinco: "I know not if I could truly tap into it again after all this time"
 - Sinco: "..."
 - Sinco: "But the primary issue with Kayos Spark is the energy waste"
 - Sinco: "It's too emotional a form, too ecstatic"
