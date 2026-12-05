@@ -357,3 +357,5 @@
 - Sinco: "His telekinesis is a big problem..."
 - Sinco: "He isn't omnipotent however"
 - Sinco: "We need to find where he operates"
+- Sinco: "If we can surprise him"
+- Sinco: "We can k"
