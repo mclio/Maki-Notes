@@ -696,4 +696,4 @@ Sinco speeds out the HQ
 
 - Osin (whispering): "What?"
 
-- The Krether
+- The Krether disappears
