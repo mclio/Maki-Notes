@@ -143,5 +143,6 @@
 - Vola: "I'm movin' quick though"
 - Sinco: "That's the plan"
 - Sinco: "Handle the minions as quick as we can and then go for Soyak"
+
 - Osin: "Wait"
-- 
+- Osin: "Have you still not figured out a way to surpass the"
