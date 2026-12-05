@@ -21,4 +21,4 @@
 - Vola helps bring culture and religion back
 
 - Sinco helps redevelop a sort of military
-- He assists in people discovers
+- He assists in people discovering how to use their powers
