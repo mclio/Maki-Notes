@@ -351,4 +351,5 @@
 - Osin: "So"
 - Osin: "Uh"
 - Osin: "How're we gonna beat this guy?"
-- Osin: "He's just gonna throw"
+- Osin: "He's just gonna throw us at each other"
+- Osin: "And probably rip "
