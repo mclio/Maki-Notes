@@ -773,7 +773,9 @@ Sinco speeds out the HQ
 - Vola grabs Soyak by the legs and throws him into the ground
 - Soyak punches the ground
 - The ground shakes as pillars of ground surround Vola and nearly stab them
-- Osin fires a beam at So
+- Osin fires a beam at Soyak
+- Soyak dodges
+- Soyak telekinetically grabs his ground pillars and 
 
 # Part 97
 
