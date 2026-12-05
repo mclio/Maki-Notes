@@ -702,7 +702,6 @@ Sinco speeds out the HQ
 
 - Tirok: "You wanna..."
 - Tirok: "Go to Mars?"
-
-- Osin 
-
 - Osin: "Yes!"
+- Osin: "I'm tellin' you"
+- Osin: "A Krether app"
