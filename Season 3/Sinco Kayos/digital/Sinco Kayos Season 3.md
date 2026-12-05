@@ -73,4 +73,4 @@
 
 - May 9th
 
-- Sinco has arrived
+- Sinco has arrived in The New 
