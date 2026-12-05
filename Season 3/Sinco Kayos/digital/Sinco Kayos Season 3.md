@@ -469,4 +469,5 @@ Sinco speeds out the HQ
 - Osin notices Sinco
 
 - Osin: "Yo!"
-- Sinco :"
+- Sinco: "Hey"
+- Osin: "So y'know how Vola got their light form"
