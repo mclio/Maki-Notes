@@ -121,4 +121,5 @@
 - Sinco: "Especially since we're ready this time."
 - Sinco: "We don't need the form to be perfect for it to work"
 - Sinco: "Just like our Kayos Spark Form from when we fought Kayos."
-- Sinco: "It was not ready but we made it work as much as we c"
+- Sinco: "It was not ready but we made it work as much as we could"
+- Vola: "And in the end we needed something else"
