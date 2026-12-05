@@ -616,4 +616,4 @@ Sinco speeds out the HQ
 - Soyak teleports away
 - Osin gets up
 
-- 
+-  
