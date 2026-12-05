@@ -79,4 +79,4 @@
 - Sinco: "Soyak is back with an army"
 
 - Sinco dubs his recording finished and sends it off
-- The technology they have is limited and they have to keep the me
+- The technology they have is limited and thus the message had to be short
