@@ -398,9 +398,7 @@ Inside Sincos mind
 
 A white void
 
-
-
-Green and blue 
+Green and blue particles and objects float through the entire place
 
 
 
