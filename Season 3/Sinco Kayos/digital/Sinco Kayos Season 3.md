@@ -333,4 +333,5 @@
 - Tirok: "Your energy levels are at 25%"
 - Tirok: "You did too much"
 - Tirok: "Osin, you're fine, 63%"
-- Tirok: "Sinco, you're at "
+- Tirok: "Sinco, you're at 46%"
+- Sinco: ""
