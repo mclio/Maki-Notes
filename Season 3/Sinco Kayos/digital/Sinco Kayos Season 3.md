@@ -461,7 +461,9 @@ Sinco speeds out the HQ
 	- It's the old ancient ruins from part 39
 
 - Osin is powering up
-	- 
+	- That's it
 
 - A pouch is sitting on a rock
 	- Most likely carrying bien pills
+
+- Sinco: "You think you can"
