@@ -67,4 +67,4 @@
 - Soyak swipes a hand and Sinco is flung backwards
 
 - Sinco teleports away
-- He has gained 
+- He has gained abilities and strength from 
