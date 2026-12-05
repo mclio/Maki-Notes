@@ -790,10 +790,12 @@ Sinco speeds out the HQ
 
 - Osin looks over at Soyak
 
+- Soyak smiles
+
 - Osin: "Blue and yellow?"
 - Vola: "Uhh"
 - Osin: "The dude we fought with..."
-- Osin: "When I first used the Kayos Emerald Ritu"
+- Osin: "When I first used the Kayos Emerald Ritual"
 
 # Part 98
 
