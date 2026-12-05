@@ -856,7 +856,7 @@ Sinco speeds out the HQ
 
 - Osin speeds through space as fast as he can
 - If anything he's faster then on Earth
-- No air means no air resistance so nothing to slow him down
-- 
+- No air means no friction so nothing to slow him down
+- No friction 
 
 # Part 100
