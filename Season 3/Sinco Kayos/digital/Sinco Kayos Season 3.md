@@ -428,4 +428,5 @@ The first figure sticks a hand out to Sinco
 
 - May 10th
 
-- Sinco wakes up in The Order Bringe
+- Sinco wakes up in The Order Bringers HQ
+- Tirok is in the 
