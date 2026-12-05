@@ -578,4 +578,4 @@ Sinco speeds out the HQ
 - Osin freezes midair
 
 - Soyak walks around Osin
-- He summons fire to burn 
+- He performs several attacks around Osin that are fro
