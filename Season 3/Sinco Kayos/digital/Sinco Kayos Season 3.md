@@ -83,4 +83,4 @@
 	- This is to avoid tech errors that currently cannot be fixed, the systems were rushed to have something functional and working, it's not future-proof
 
 - Sinco looks at the map
-	- Osin last reported in 
+	- Osin last reported in Devi
