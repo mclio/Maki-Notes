@@ -91,4 +91,4 @@
 - Audax Ars is the root of all their technology, that cannot be risked no matter what
 - Saevio only has villages in it as far as Sinco knows
 
-- Sinc
+- Sinco leaves the HQ after turning off all devices and heads for Saevio
