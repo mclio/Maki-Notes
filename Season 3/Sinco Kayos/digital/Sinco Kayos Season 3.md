@@ -344,4 +344,6 @@
 - Vola: "I knew you'd get here quick so I had them hide in the bunker"
 - Sinco: "Hmm"
 - Sinco: "And they have ample resources for if they have to stay a couple of days?"
-- Vola: ""
+- Vola: "They have enough for about a week if I remember correctly"
+- Sinco: "..."
+- Sinco: "Just will have "
