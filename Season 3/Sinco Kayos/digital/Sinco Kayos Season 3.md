@@ -610,4 +610,4 @@ Sinco speeds out the HQ
 - Sinco fires an energy blast at Soyak
 - Soyak falters
 - Sinco attempts to get back up but Soyak holds him in place telekinetically
-- Soyak stab
+- Soyak stabs Sinco in the heart
