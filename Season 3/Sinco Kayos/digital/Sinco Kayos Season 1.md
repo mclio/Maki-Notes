@@ -1,3 +1,4 @@
+#season3 #sinco #sincoau #kayos
 # Part 1
 
 - Tirok is using greenery as a power source  

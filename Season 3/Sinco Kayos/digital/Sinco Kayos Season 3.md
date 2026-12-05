@@ -1,3 +1,4 @@
+#season3 #sinco #sincoau #kayos
 # Part 78
 
 - May 8th, 1 AKA (After Kayos Attack)
@@ -219,4 +220,4 @@
 
 - Sinco flies to the ground, staring down Soyak
 
-# Part 7
+# Part 74
