@@ -67,4 +67,4 @@
 - Soyak swipes a hand and Sinco is flung backwards
 
 - Sinco teleports away
-- He has gained abilities and strength from 
+- He has gained abilities and strength from his battle with Kayos, but power isn't everything, he knows this
