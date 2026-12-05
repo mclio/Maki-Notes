@@ -85,7 +85,7 @@
     - This is to avoid tech errors that currently cannot be fixed, the systems were rushed to have something functional and working, it's not future-proof
     
 - Sinco looks at the coordinate display
-    - Osin last reported in East Second Devi, the restor
+    - Osin last reported in East Second Devi, the restoration of East Prime Devi
     - Vola last reported in Saevio
     - Tirok last reported in Audax Ars
 
