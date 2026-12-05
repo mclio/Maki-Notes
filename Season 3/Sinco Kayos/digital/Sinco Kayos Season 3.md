@@ -228,4 +228,6 @@
 - Soyak telekinetically tosses him away
 - Sinco changes stance and prepares to run
 
-- Sinco 
+- Sinco runs so fast he creates 4 after images of himself
+- Sinco circles Soyak
+- Soyak is a
