@@ -551,4 +551,5 @@ Sinco speeds out the HQ
 - Sinco: "I mean c'mon"
 - Sinco: "We've been able to hold it for 2 days"
 - Sinco: "The waste has definitely gone down"
-- Osin: "Yeah but still"
+- Osin: "Yeah but still-"
+
