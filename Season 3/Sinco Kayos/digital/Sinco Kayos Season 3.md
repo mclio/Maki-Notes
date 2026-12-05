@@ -515,4 +515,4 @@ Sinco speeds out the HQ
 - They have discovered it's where the Kayos Emeralds where discovered in 1968 AD
 	- 5 years before the first sui generis / super human was created in 1973 AD, leading to the ASG year format afterward (After Sui Generis)
 
-- 
+- Sinco 
