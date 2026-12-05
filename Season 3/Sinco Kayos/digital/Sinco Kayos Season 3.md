@@ -643,6 +643,6 @@ Sinco speeds out the HQ
 
 - Vola: "He's not wro-"
 
-- Tirok interupts 
+- Tirok interrupts Vola
 
 - Tirok: "Don't start"
