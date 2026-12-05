@@ -814,7 +814,9 @@ Sinco speeds out the HQ
 - Osin runs to the HQ doors
 - Soyak intercepts him and kicks him to the floor
 - Vola charges at Soyak
-- Vola stops midway, performing a feint on Soy
+- Vola stops midway, performing a feint on Soyak which leaves him open
+- Vola kicks Soyak in the face
+- Vola transforms to their 
 
 # Part 98
 
