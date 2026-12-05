@@ -243,4 +243,5 @@
 - Sinco heals himself and jumps right back up
 - Sinco runs to Osin and Vola to quickly heal them and get them out
 
-- Soyak 
+- Soyak has landed safely (telekinesis)
+- All of the Order
