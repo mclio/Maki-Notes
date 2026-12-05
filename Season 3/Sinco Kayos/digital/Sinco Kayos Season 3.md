@@ -200,4 +200,5 @@
 - Osin uses his hands to slice through many Kainers by vibrating them to extreme speeds
 	- He does accidentally phase through them instead though which ruins his rhythm
 
-- Sinco stands in the middle
+- Sinco stands in the middle and many Kainers try to attack him
+- Sinco stays stoic and dodges or phases through the attacks
