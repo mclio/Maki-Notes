@@ -724,5 +724,6 @@ Sinco speeds out the HQ
 - Tirok: "Especially when you go fast"
 - Tirok: "Which you'll have to do in space"
 - Osin: "I'll bring bien pills to heal and recharge"
-- Osin: ""
+- Osin: "Actually no that can't work, nevermind"
+- Osin: "I'll just go and come back"
  
