@@ -113,4 +113,6 @@
 - Vola: "I see."
 - Sinco: "What's your energy at?"
 - Vola: "Just about full"
-- Sinco: "Then I recommend you go straight into that '"
+- Sinco: "Then I recommend you go straight into that 'Light Form' of yours"
+- Vola: "But-"
+- Sinco: "It gives you extra speed and power,"
