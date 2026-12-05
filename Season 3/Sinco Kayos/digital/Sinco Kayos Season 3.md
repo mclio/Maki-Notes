@@ -770,7 +770,8 @@ Sinco speeds out the HQ
 - Soyak is hurt
 - Osin jumps up and fires a quickly charged beam at Soyak that gets redirected back
 - Osin dodges and gets uppercut by Soyak
-- Vola 
+- Vola grabs Soyak by the legs and throws him into the ground
+- 
 
 # Part 97
 
