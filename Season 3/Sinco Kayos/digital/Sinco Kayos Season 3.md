@@ -1163,6 +1163,9 @@ Sinco speeds out the HQ
 - Vola transforms into his Kayos Spark Form and then his Light Form
 - Osin transforms into his Kayos Spark Form
 
+- Osin and Vola charge at Soyak at the same time
+- Soyak creates 2 other clones of himself, 
+
 # Part 106
 
 - 
