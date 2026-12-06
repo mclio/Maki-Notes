@@ -970,8 +970,8 @@ Sinco speeds out the HQ
 
 - Osin marks the recording complete and sends it
 - Osin runs into the lab and finds the bien pill container
-- Osin grabs 5 and pockets them
-	- 5 Sh
+- Osin grabs 6 and pockets them
+	- 6 Should be enough, right?
 
 - Osin runs to his room and hides the Shafen under his bed
 - Osin flies outside and floats upward right above the HQ
