@@ -1487,8 +1487,11 @@ Sinco grabs the center figures hand
 
 - Sinco wakes up
 - He's covered in dirt and grime
-- His wounds heal, though the Shafen is now embedded into his chest
+- His damage heals, though the Shafen is now embedded into his chest
 
 - Sinco gets up, looking around
 - It is mid day
 - The sun is beginning to set
+
+- Sinco senses something
+- Something bad
