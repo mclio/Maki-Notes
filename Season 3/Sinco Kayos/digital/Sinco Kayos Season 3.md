@@ -1655,4 +1655,5 @@ Sinco grabs the center figures hand
 - Sinco yawns
 
 - Sinco: "I kinda hoped you'd wait dude"
-- Kayos: "And I hoped that I could prevent you"
+- Kayos: "And I hoped you'd died"
+- Sinco: ""
