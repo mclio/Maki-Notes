@@ -1031,4 +1031,8 @@ Sinco speeds out the HQ
 - Soyak smiles and lets the ocean fill once more
 - Osin becomes engulfed in the sea
 
-- Soyak: "Now to look for the o"
+- Soyak: "Now to look for the other 2"
+
+# Part 104
+
+- 
