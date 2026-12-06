@@ -1095,10 +1095,6 @@ Sinco speeds out the HQ
 - Tirok: "I'll use it to get you a birthday present after all this"
 - Vola: "Bleh"
 
-# Part 105
-
-- Takes place during Part 103
-
 - Tirok grabs Sincos body and begins to fly out
 - Vola holds on to Tirok
 - They're all moving slowly to New Nation
@@ -1120,6 +1116,9 @@ Sinco speeds out the HQ
 - Tirok: "Unless he suddenly became schizophrenic somehow "
 - Tirok: "But even then, I feel he wouldn't have left without getting the thing"
 - Vola: "Who knows"
+
+- The Earth shakes
+- I
 
 - The Earth shakes
 - The river ripples with an impact coming from a far that slowly creates a mini tidal wave
