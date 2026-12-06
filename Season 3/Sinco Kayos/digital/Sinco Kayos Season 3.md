@@ -1245,8 +1245,8 @@ Sinco speeds out the HQ
 - Soyak A teleports upward, charging an energy beam
 - Soyak B remains still, charging an energy beam
 - Vola grabs Soyak B and throws him at Soyak A
-- Both Soyaks fire their beams at each other
-- Both Soyaks 
+- Both Soyaks fire their beams at each other and cannot teleport away
+- Vola fires their own energy beam and both of them
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
