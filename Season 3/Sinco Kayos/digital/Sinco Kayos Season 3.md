@@ -1396,7 +1396,10 @@ Sinco speeds out the HQ
 - Vola sees Osin and Tirok get thrown at them
 - Vola grabs Osin
 - Tirok recomposed and is flying right above the ground
-- Soyak lands in 
+- Soyak lands ahead of them
+- Vola hands the Shafen to Osin
+- Vola charges at Soyak
+- Vola 
 
 - Sinco revived
 - Sinco vs Soyak
