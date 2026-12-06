@@ -1541,4 +1541,4 @@ Sinco grabs the center figures hand
 - Sinco: "You said I had something that belongs to Kayos"
 - Sinco: "Yes?"
 
-- Sa
+- Soyaks face scrunches
