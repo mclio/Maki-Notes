@@ -1205,4 +1205,6 @@ Sinco speeds out the HQ
 - Soyak: "I want to feel the crushing of each and every one of your heads"
 - Soyak: "The cracking of their bones"
 - Soyak: "The crunching of your metal"
-- Tirok: "You l"
+- Tirok: "Whatever"
+
+- Tirok lift
