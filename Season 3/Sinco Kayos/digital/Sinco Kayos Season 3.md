@@ -1161,7 +1161,7 @@ Sinco speeds out the HQ
 
 - Vola eats the bien pill
 - Vola transforms into his Kayos Spark Form and then his Light Form
-- Osin transforms into his 
+- Osin transforms into his Kayos Spark Form
 
 # Part 107
 
