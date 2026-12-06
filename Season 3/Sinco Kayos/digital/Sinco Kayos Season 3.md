@@ -1173,7 +1173,8 @@ Sinco speeds out the HQ
 - He opens a hiding spot up and enters it
 - As it closes he looks at Soyak through a one-way window
 
-- Soyak (To himself): ""
+- Soyak: "ROBOT"
+- Soyak: "ROBOT"
 
 # Part 107
 
