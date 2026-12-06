@@ -1015,4 +1015,4 @@ Sinco speeds out the HQ
 
 - Soyak and Osin stare at each other
 
-- Osin 
+- Soyak telepor
