@@ -1698,6 +1698,8 @@ Sinco grabs the center figures hand
 - Sinco giggles
 
 - Sinco: "Yo T!"
-- Sinco: "How long it been since Kayos "
+- Sinco: "How long it been since Kayos turned giant?"
+- Tirok: "30 seconds"
+- Sinco: ""
 
 # Part 115
