@@ -1221,7 +1221,10 @@ Sinco speeds out the HQ
 - Osin tries to kick Soyak B
 - An energy blast gets fired at Osin from Soyak A
 
-- Vola speeds behind the Soyak clone that kicked Osin
+- Vola speeds behind Soyak A
+- Vola kicks Soyak A to Soyak B
+- Vola speeds behind Soyak B
+- Vola fires a ma
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
