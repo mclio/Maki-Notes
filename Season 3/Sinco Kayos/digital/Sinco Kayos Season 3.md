@@ -1170,7 +1170,7 @@ Sinco speeds out the HQ
 # Part 106
 
 - Tirok runs into the HQ
-- He opens a spot up and enters it
+- He opens 
 - As it closes he looks at Soyak through a one-way window
 
 - Soyak: "TIROK!!"
