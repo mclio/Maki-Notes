@@ -1554,4 +1554,4 @@ Sinco grabs the center figures hand
 - Soyak: "What are you doing"
 - Sinco: "Shhhhh"
 
-- Sinco transforms a
+- Sinco transforms again, more sparkles appear around him
