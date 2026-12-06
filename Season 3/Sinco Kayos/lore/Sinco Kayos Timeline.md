@@ -18,15 +18,9 @@ AKA - After Kayos Attack
 0 ASSC - Kayos Solar System created on accident
 4550 ASSC - Earth formed from an accident
 
-? ASSC - Kayos sealed in the Kayos Emeralds
+4028 BME - Kayos sealed in the Kayos Emeralds
 - Kayos was in a battle on Mars with his Krether brothers
 - Kayos lost and was trapped in the KE
 - Kayos' Shafen was buried on Mars
-
-4028 BME - Kayos
--4028 - 0 ME - 0 BME
-
--6001
--7974
 
 1973 ME / 0 ASG - The first Super-Human / sui generis was created
