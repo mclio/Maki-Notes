@@ -1722,6 +1722,9 @@ Sinco grabs the center figures hand
 - Vola (telepathically): "10 seconds"
 - Sinco (telepathically): "Bet"
 
-- Kayos lifts both his hands upward and SLAMS th
+- Kayos lifts both his hands upward and slams them down hard
+- A dent in the ocean floor now exists that is Sincos shape
+
+- Sinco flies straight up
 
 # Part 115
