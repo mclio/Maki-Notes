@@ -1196,4 +1196,6 @@ Sinco speeds out the HQ
 
 - Soyak charges straight at Tirok
 - They both hit the ground
-- Tiroks hands transform to
+- Tiroks hands transform into blasters
+- Tirok fires at Soyak rapidly
+- Soyak is barely affected
