@@ -1103,12 +1103,14 @@ Sinco speeds out the HQ
 - Tirok: "You do know this is slowing me down right?"
 - Vola: "Fine by me"
 - Vola: "I don't wanna rush into it"
-- Vola: "I dunno if I have enough energy to sustain my light form"
+- Vola: "I dunno if I have enough energy to sustain my Light Form"
 - Tirok: "Just use Kayos Spark"
 - Tirok: "It's not as powerful but it's still a 10x enhancement"
 - Tirok: "Hell, run into the HQ and get a bien pill"
 - Tirok: "Then you can get the full..."
-- Tirok: "Actually what is the multiplier for your"
+- Tirok: "Actually what is the multiplier for your Light Form?"
+- Tirok: "We never really figured it out"
+- Vola: "Put it on the todo for "
 
 # Part 106
 
