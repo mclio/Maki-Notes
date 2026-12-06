@@ -1048,7 +1048,10 @@ Sinco speeds out the HQ
 - Vola: "It's fine"
 - Tirok: "Meh"
 
-- Tirok finished up on som
+- Tirok finished up on something
+
+- Tirok: "In theory it should be up"
+- Tirok: "But we'll have no idea unless a message gets send through and receiv"
 
 # Part 105
 
