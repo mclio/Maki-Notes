@@ -1416,7 +1416,8 @@ Sinco speeds out the HQ
 - Vola (whispering): "You got a bien?"
 - Osin (whispering mostly in pain): "Yeah..."
 
-- Osin gives Vola his last bien pill
+- Osin gives Vola his last bien pill and the Shafen
+- Vola 
 
 - Sinco revived
 - Sinco vs Soyak
