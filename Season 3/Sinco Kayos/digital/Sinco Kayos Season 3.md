@@ -1295,7 +1295,7 @@ Sinco speeds out the HQ
 - Vola powers up to their max
 - The Soyaks are destroyed by the beam
 
-- Blue particles begin to fly in the direction of Tirok and 
+- Blue particles begin to fly in the direction of Tirok and the original 
 
 # Part 108 (WIP)
 
