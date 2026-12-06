@@ -1325,7 +1325,9 @@ Sinco speeds out the HQ
 - Soyak redirects it and Osin and Tirok
 - Soyak charges at Vola, grabbing their head
 - Soyak begins to squeeze it but Vola kicks him in the groin
-- Soyak kicks
+- Soyak kicks Vola in the groin
+- Osin tackles Soyak
+- Osin 
 
 # Part 109 (WIP)
 
