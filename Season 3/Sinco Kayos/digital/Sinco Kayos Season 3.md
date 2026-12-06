@@ -1319,7 +1319,9 @@ Sinco speeds out the HQ
 
 - Soyak grabs it and hurls it at Osin
 - Osin dodges and charges to Soyak
-- Soyak grabs him telek
+- Soyak grabs him telekinetically and hurls him at Tirok
+- Vola moved behind him and kicked him in the back
+- Vola fires an energy
 
 # Part 109 (WIP)
 
