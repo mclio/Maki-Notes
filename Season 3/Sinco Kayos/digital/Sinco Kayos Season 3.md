@@ -1207,4 +1207,5 @@ Sinco speeds out the HQ
 - Soyak: "The crunching of your metal"
 - Tirok: "Whatever"
 
-- Tirok lift
+- Tirok lifts his hands up and his hand blasters are revealed to have transformed into bigger blasters
+- Soyak gets blasted straight in the 
