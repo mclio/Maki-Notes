@@ -1145,7 +1145,10 @@ Sinco speeds out the HQ
 - Tirok: "I'll go get it"
 
 - Tirok begins to fly towards HQ
-- Tirok gets shock 
+- Tirok gets shot down
+
+- Soyak: "No"
+- Soyak: "You will no"
 
 # Part 107
 
