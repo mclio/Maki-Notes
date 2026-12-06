@@ -1536,4 +1536,4 @@ Sinco grabs the center figures hand
 - The ground around and below Sinco closes in on him
 - Sinco flies out of it effortlessly
 
-- Sinco: ""
+- Sinco: "I don't know "
