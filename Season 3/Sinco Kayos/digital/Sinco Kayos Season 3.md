@@ -1579,4 +1579,6 @@ Sinco grabs the center figures hand
 - Sinco: "Or unless your master can get his lazy ass into a physical form"
 - Sinco: "You can't"
 - Sinco: "Anyway"
-- Sinco: "Anyway"
+- Sinco: "Alongside healing me, this thingy has granted me more"
+
+- Sinco begins to transform once mor
