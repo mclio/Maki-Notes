@@ -1469,4 +1469,10 @@ The figures from last time appear (Part 87)
 
 
 
-"(Take the power granted to you)"
+"Accipe potestatem tibi datam (Take the power granted to you)"
+
+
+"Et ascende (And ascend)"
+
+
+The center figure sticks out their hand once more while the s
