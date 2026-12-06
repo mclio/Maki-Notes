@@ -1512,4 +1512,4 @@ Sinco grabs the center figures hand
 - Sinco senses something behind him
 - Soyak teleports behind Sinco
 - Sinco kicks Soyak in the head
-- Sinco grabs Soya
+- Sinco grabs Soyaks head and tosses him to the ground
