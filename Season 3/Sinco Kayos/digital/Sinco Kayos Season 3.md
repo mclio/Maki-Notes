@@ -1231,4 +1231,6 @@ Sinco speeds out the HQ
 
 - Sinco revived
 - Sinco vs Soyak
-- Sinco getting stronger as the fight goes on
+- Sinco getting stronger as the fight goes on (he's using his latent kayos energy)
+- Sinco ends up winning
+- But Kayos forces himsel
