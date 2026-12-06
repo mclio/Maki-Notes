@@ -874,6 +874,6 @@ Sinco speeds out the HQ
 
 
 
-"Find the "
+"Find the shape of the object "
 
 # Part 100
