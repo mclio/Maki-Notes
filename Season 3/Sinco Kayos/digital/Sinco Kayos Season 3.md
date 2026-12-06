@@ -1219,9 +1219,10 @@ Sinco speeds out the HQ
 - Osin charges at one of the Soyak clones
 - The other teleports behind him and kicks him in the groin
 - Osin tries to kick the clone behind him
-- Osin gets 
+- An energy blast gets fired at Osin from the clone in front of him
 
-- Osin + Vola vs Soyak clones
+- Vola 
+
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
 - Osin gets absolutely beat for a bit and needs to heal with a bien pill
