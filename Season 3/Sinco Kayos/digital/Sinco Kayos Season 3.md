@@ -1417,7 +1417,12 @@ Sinco speeds out the HQ
 - Osin (whispering mostly in pain): "Yeah..."
 
 - Osin gives Vola his last bien pill and the Shafen
-- Vola 
+- Vola charges for Sinco
+- Soyak appears in front of Vola
+- Vola rams right into Soyak
+- Soyak is forced to teleport away
+
+- Sinc
 
 - Sinco revived
 - Sinco vs Soyak
