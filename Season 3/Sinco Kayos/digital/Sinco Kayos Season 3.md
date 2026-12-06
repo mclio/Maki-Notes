@@ -1761,8 +1761,7 @@ Sinco grabs the center figures hand
 
 - Sinco: "Woah"
 - Sinco: "That's awesome"
-
 - Osin: "I'm jealous"
-- Osin: "..."
-- Osin: "I'm just jealous"
-- 
+- Tirok: "So was that a new Kayos form of sorts?"
+- Sinco: "Nah it's different"
+- Sinco: "Nah it's different"
