@@ -911,3 +911,4 @@ Sinco speeds out the HQ
 
 - Osin fires a blast into the ground
 
+- Osin takes our a 
