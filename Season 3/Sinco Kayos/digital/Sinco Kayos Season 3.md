@@ -1170,14 +1170,14 @@ Sinco speeds out the HQ
 # Part 106
 
 - Tirok runs into the HQ
-- He opens a hiding spot up and enters it
+- He opens a spot up and enters it
 - As it closes he looks at Soyak through a one-way window
 
 - Soyak: "TIROK!!"
 - Soyak: "WHERE ARE YOU!?"
 
 - Soyak begins to fire energy blasts at the tech in the HQ
-
+- Tirok 
 
 # Part 107
 
