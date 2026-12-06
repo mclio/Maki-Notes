@@ -1475,4 +1475,10 @@ The figures from last time appear (Part 87)
 "Et ascende (And ascend)"
 
 
-The center figure sticks out their hand once more while the s
+
+
+
+The center figure sticks out their hand once more while the surrounding figures put their right hand on their chest once more
+
+
+Sinco grabs the center fi
