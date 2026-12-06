@@ -914,6 +914,7 @@ Sinco speeds out the HQ
 - Osin fires a blast into the ground
 - From it Osin sees a diamond-shaped object that has a window into it's hollow inside which glows aqua-green
 
+
 - Osin grabs it and finds where Earth is relative to him in the sky
 - Osin transforms into his Kayos Spark form and flies off to Earth
 
