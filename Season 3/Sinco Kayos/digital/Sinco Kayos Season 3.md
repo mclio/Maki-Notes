@@ -1557,3 +1557,9 @@ Sinco grabs the center figures hand
 - Sinco transforms again, more sparkles appear around him, his eyes turn green, his hair sharpens, his bangs spike upward, and fluffy golden wings appear from his back
 
 - Sinco: "This is my Kayos Form"
+
+- Soyak looks shocked
+
+- Soyak: "Impossible"
+- Sinco: "Just watch me"
+- 
