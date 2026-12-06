@@ -1562,7 +1562,7 @@ Sinco grabs the center figures hand
 
 - Soyak looks shocked
 
-- Soyak: "That should have been impossible!"
+- Soyak: "That should be impossible!"
 - Soyak: "How!?"
 
 - Sinco reverts to base, although his eyes stay green
