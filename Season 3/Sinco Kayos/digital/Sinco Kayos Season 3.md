@@ -1116,7 +1116,10 @@ Sinco speeds out the HQ
 - Tirok: "I'm sure he is"
 - Tirok: "He has no reason to lie about it"
 - Tirok: "Unless he suddenly became schizophrenic somehow "
-- Tirok: "But even then, I feel he wouldn"
+- Tirok: "But even then, I feel he wouldn't have left without getting the thing"
+- Vola: "Who knows"
+
+- The Earth shakes
 
 # Part 106
 
