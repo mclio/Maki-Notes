@@ -1342,10 +1342,13 @@ Sinco speeds out the HQ
 - Vola gets flung into a wall
 - Osin gets dragged from the ground to a wall
 - Vola gets stabbed into the ground
+
 - Tirok fires a missile at Soyak again
 - Soyak teleports behind Tirok
 - Soyak grabs Tiroks missile launchers and rips them off
-- Soyak grabs 
+- Soyak grabs the missiles and is about to jab them into Tirok
+- Osin tackles Soyak
+- Vola gr
 
 # Part 109 (WIP)
 
