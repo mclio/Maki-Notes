@@ -1684,6 +1684,9 @@ Sinco grabs the center figures hand
 - Kayos gets split in half
 
 - Kayos reconstructs himself
-- Kayos kicks Sinco at the 
+- Kayos kicks Sinco at the Sun
+- Kayos teleports to the otherside
+- Sinco flies through the sun
+- Kayos kicks Sinco 
 
 # Part 115
