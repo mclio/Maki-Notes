@@ -1795,5 +1795,3 @@ Sinco grabs the center figures hand
 - Sinco: "How the fuck does that work?"
 - Vola: "It feels weird to understand it and then my stomach gets upset"
 - Osin: "Ew"
-
-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahnshdhdhdjdjdjdjdjdjdjdjdjdjdjdjdjdjdjdjdjuagsdbfuysuydfbuhwbdfjbwuedfbuywuef
