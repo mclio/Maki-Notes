@@ -1217,6 +1217,7 @@ Sinco speeds out the HQ
 - Osin + Vola vs Soyak clones
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
+- Osin gets absolutely 
 - Osin + Vola beat the Soyak clones
 - Osin improves Kayos Spark Form
 
