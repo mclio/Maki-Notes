@@ -1726,8 +1726,9 @@ Sinco grabs the center figures hand
 - A dent in the ocean floor now exists that is Sincos shape
 - Sinco grabs Kayos and flies straight up
 
-- Sinco: "Time's up!"
+- Sinco: "Your time is up!"
 - Kayos: "WHAT!?"
+- Sinco: "That was a minute!"
 
 - Sinco punches Kayos with all his strength
 - Kayos blows up
