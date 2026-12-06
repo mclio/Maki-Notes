@@ -1005,4 +1005,5 @@ Sinco speeds out the HQ
 - Soyak teleports behind Osin, livid
 
 - Soyak double-hammer fists Osin to the ground
-- Osin flies back 
+- Osin flies back to Soyak and phases through him to get behind him
+- Osin kicks Soyak in the back and 
