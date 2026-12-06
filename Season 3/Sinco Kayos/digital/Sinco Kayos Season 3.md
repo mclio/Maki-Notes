@@ -1589,3 +1589,7 @@ Sinco grabs the center figures hand
 - His eyes turn aqua-green
 
 - Sinco: "It has granted me power"
+
+
+
+- Sinco: "And not only can I handle the power I stole from Kayos"
