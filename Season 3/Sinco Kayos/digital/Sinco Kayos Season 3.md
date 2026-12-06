@@ -1348,7 +1348,10 @@ Sinco speeds out the HQ
 - Soyak grabs Tiroks missile launchers and rips them off
 - Soyak grabs the missiles and is about to jab them into Tirok
 - Osin tackles Soyak
-- Vola gr
+- Vola grabbed the missile Tirok fired
+- Vola runs up to Soyak and Osin
+- Osin gets out the way
+- Vola flies u
 
 # Part 109 (WIP)
 
