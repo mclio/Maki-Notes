@@ -26,3 +26,5 @@ AKA - After Kayos Attack
 2974 + 5000 BME - Kayos sealed
 -7974 ME - Kayos sealed
 -7921 ASG - Kayos sealed
+
+1973 ME
