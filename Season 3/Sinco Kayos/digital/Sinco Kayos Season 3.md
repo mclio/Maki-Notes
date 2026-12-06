@@ -1028,4 +1028,5 @@ Sinco speeds out the HQ
 - Soyak makes the ocean clear and Osin falls to the ocean floor
 - Osin gets up, the ice that stabbed him having been crushed
 - Osin has reverted to base form
-- 
+- Soyak smiles and lets the ocean fill once more
+- Osin 
