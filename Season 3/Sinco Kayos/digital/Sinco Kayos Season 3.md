@@ -1063,7 +1063,9 @@ Sinco speeds out the HQ
 - Vola: "If you didn't fit a criteria or seem worthwhile to them they treated you lesser"
 - Vola: "It sucked"
 - Vola: "I do miss some of my brothers and sisters from there"
-- Vola: "I think us originals, me, Sinco, Anger-Fuel,  need a unique label"
+- Vola: "I think us originals, me, Sinco, Anger-Fuel."
+- Vola: "We need a unique label, so people know we're the original super-humans"
+- 
 
 - Suddenly the machine screen display lights up as an audio plays
 
