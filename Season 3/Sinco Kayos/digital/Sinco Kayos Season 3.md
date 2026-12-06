@@ -1712,13 +1712,14 @@ Sinco grabs the center figures hand
 - Kayos punches Sinco several times into the ocean floor
 - As the ocean begins to engulf them Kayos slows
 
-- Sinco (internally & telepathically): "Vola!"
+- Sinco (telepathically): "Vola!"
 - Vola (telepathically): "What the fu-"
-- Sinco (internally & telepathically): "How long left?"
+- Sinco (telepathically): "How long left?"
 - Vola (telepathically): "Wha-"
 
 - A small pause
 
-- Vola (telepathically): "5 seconds"
+- Vola (telepathically): "10 seconds"
+- Sinco ()
 
 # Part 115
