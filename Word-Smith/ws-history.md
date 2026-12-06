@@ -23,13 +23,13 @@ like outside them.
 | Date | Note | Added | Deleted | Net |
 | --- | --- | ---: | ---: | ---: |
 | 2026-12-06 | Season 3/Sinco Kayos/Sinco Kayos.md | 15 | 0 | 15 |
-| 2026-12-06 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md | 3769 | 808 | 2961 |
-| 2026-12-05 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md | 5505 | 648 | 4857 |
-| 2026-12-05 | Season 3/Sinco Kayos/digital/Sinco Kayos.md | 6 | 0 | 6 |
+| 2026-12-06 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md | 3769 | 808 | 2961 |
+| 2026-12-05 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md | 5505 | 648 | 4857 |
+| 2026-12-05 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos.md | 6 | 0 | 6 |
 | 2026-12-04 | Season 3/Sinco Kayos/Sinco Kayos.md | 9 | 4 | 5 |
-| 2026-12-04 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 1.md | 3515 | 0 | 3515 |
-| 2026-12-04 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 2.md | 4463 | 0 | 4463 |
-| 2026-12-04 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md | 831 | 66 | 765 |
+| 2026-12-04 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 1.md | 3515 | 0 | 3515 |
+| 2026-12-04 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 2.md | 4463 | 0 | 4463 |
+| 2026-12-04 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md | 831 | 66 | 765 |
 | 2026-11-29 | README.md | 18 | 5 | 13 |
 | 2026-11-29 | Season 1/Granule/Granule.md | 3 | 0 | 3 |
 | 2026-11-29 | Season 1/Matty Season 1.md | 14 | 0 | 14 |

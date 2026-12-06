@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Sinco Kayos/Untitled.md",
+                "file": "Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,10 +28,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Sinco Kayos Seasons"
+            }
+          },
+          {
+            "id": "79e62a981ae205ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sinco Kayos Seasons"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,13 +238,14 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "8b3f79dd6f2aaa80",
+  "active": "79e62a981ae205ef",
   "lastOpenFiles": [
+    "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 1.md",
+    "Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
-    "Season 3/Sinco Kayos/Untitled.md",
+    "Season 3/Sinco Kayos/lore.md",
     "Season 3/Sinco Kayos/seasons",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos.md",
-    "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 1.md",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 2.md",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md",
     "Season 3/Sinco Kayos/seasons/physical/season 1/37.jpg",
@@ -260,7 +286,6 @@
     "Season 3/Sinco Kayos/img",
     "Season 3/The Galaxy/The Galaxy.md",
     "Season 3/Nitchi/Nitchi Part 1.md",
-    "Season 2/KesVerse/Stories/Season 1/Gego.md",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "Season 2/KesVerse/Untitled.canvas",
