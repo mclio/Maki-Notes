@@ -1067,6 +1067,8 @@ Sinco speeds out the HQ
 - Vola: "We need a unique label, so people know we're the original super-humans"
 - Tirok: "How about emerald-born?"
 - Vola: "Bit on the nose there"
+- Tirok: "Kayos-born"
+- Vola: "No"
 - Tirok: ""
 
 - Suddenly the machine screen display lights up as an audio plays
