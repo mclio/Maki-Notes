@@ -899,4 +899,6 @@ Sinco speeds out the HQ
 - Sinco tricked him into destroying one of Tiroks bases of operation
 - He ran and aligned himself with Anger-Fuel trying to get the emeralds
 - They ended up being ambushed by The Trump Card Duo
-- He worked with Anger-Fuel, Volatile, and Sinco
+- He worked with Anger-Fuel, Volatile, and Sinco to beat The Trump Card Duo
+- And in the end they were all about to die
+- But then Osin used the Kay
