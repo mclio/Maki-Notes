@@ -1122,7 +1122,7 @@ Sinco speeds out the HQ
 - Vola: "Who knows"
 
 - The Earth shakes
-- The river 
+- The river ripples with an impact coming from a far that slowly creates a mini tidal wave
 
 - Tirok: "We're close"
 - Vola: "I know
