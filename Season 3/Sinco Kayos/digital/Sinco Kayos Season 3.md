@@ -1069,7 +1069,7 @@ Sinco speeds out the HQ
 - Vola: "Bit on the nose there"
 - Tirok: "Kayos-born"
 - Vola: "No"
-- Tirok: ""
+- Tirok: "primo humans"
 
 - Suddenly the machine screen display lights up as an audio plays
 
