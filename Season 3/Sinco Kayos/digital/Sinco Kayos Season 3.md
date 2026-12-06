@@ -1425,6 +1425,8 @@ Sinco speeds out the HQ
 
 - Vola: "What the fuck am I supposed to do???"
 
+- Vola puts the Shafen inside the hole 
+
 # Part 110 (WIP)
 
 - Sinco vs Kayos
