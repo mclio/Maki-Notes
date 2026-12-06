@@ -1000,4 +1000,4 @@ Sinco speeds out the HQ
 - Seconds is enough
 
 - Osin got to charge a powerful energy attack within those seconds
-- Soyak isn't ready for it
+- Soyak isn't ready for it and gets blasted 
