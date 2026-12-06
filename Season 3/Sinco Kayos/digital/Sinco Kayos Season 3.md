@@ -958,4 +958,6 @@ Sinco speeds out the HQ
 - Osin flies downward once he sees the Order Bringers HQ
 - No one seems to be there
 - Osin enters the headquarters
-- 
+- It's a mess, a battle clearly went 
+
+- Sincos body is missing
