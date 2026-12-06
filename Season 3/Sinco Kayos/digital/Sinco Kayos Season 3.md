@@ -1357,7 +1357,9 @@ Sinco speeds out the HQ
 - Soyak appears behind Vola and kicks them straight to the ground
 - Soyak sees Tirok trying to go into the HQ again
 - Soyak grabs Tirok telekinetically and drags Tirok to him
-- 
+- Osin tackles Soyak
+- Tirok gets freed and tries flying to the HQ
+- Vola grabs Tirok and speed
 
 # Part 109 (WIP)
 
