@@ -1747,4 +1747,6 @@ Sinco grabs the center figures hand
 - Sinco: "I'm a Chaos God now"
 - Tirok: "What?"
 - Sinco: "Their words, not mine"
-- Vola: "What the fuck happen"
+- Vola: "What the fuck happened?"
+- Sinco: "It couldn't keep up"
+- Osin: ""
