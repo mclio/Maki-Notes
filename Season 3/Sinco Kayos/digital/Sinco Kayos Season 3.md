@@ -1485,6 +1485,9 @@ Sinco grabs the center figures hand
 
 # Part 111
 
-- Sinco gets up from the ground
+- Sinco wakes up
 - He's covered in dirt and grime
-- His wounds heal, though the Shafen is now embedded into h
+- His wounds heal, though the Shafen is now embedded into his chest
+
+- Sinco gets up, looking around
+- 
