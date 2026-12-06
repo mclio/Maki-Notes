@@ -1088,6 +1088,7 @@ Sinco speeds out the HQ
 - Tirok: "I win the bet"
 - Vola: "Fuck off"
 - Vola: "No ones been to space since before we both were born"
+- Vola: "I'm not just gonna casually assume that since we're special we can actually "
 
 # Part 105
 
