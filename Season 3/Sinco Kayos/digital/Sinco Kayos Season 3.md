@@ -1663,6 +1663,10 @@ Sinco grabs the center figures hand
 
 # Part 114
 
-- 
+- Sinco flies back up
+- Kayos tries to kick him
+- Kayos' foot explodes
+- Said foot reconstructs itself
+- Kayos attempt
 
 # Part 115
