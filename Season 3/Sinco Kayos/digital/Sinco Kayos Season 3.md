@@ -1314,7 +1314,9 @@ Sinco speeds out the HQ
 - Soyak (Frustrated Whisper): "Why am I not back at my full power?"
 
 - Osin and Vola fly in
-- Vola's eatting a bien pill
+- Vola's eating a bien pill
+
+- Tirok 
 
 # Part 109 (WIP)
 
