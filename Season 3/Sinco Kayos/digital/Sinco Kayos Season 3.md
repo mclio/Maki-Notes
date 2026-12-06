@@ -1182,4 +1182,4 @@ Sinco speeds out the HQ
 - Soyak sees Tirok and charges at him
 
 - Soyak and Tirok emerge from the ground outer-shell of the HQ
-- Tirok transforms 
+- Tirok transforms his hands into blades and 
