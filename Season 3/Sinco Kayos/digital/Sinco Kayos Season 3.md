@@ -874,6 +874,9 @@ Sinco speeds out the HQ
 
 
 
-"Find the shape of the objects that helped bring you to this point"
+"Inveni formam rerum quae te ad hunc punctum perduxerunt (Find the shape of the objects that helped bring you to this point)"
+
+
+
 
 # Part 100
