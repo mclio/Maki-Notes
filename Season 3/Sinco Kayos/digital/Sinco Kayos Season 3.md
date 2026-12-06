@@ -1213,4 +1213,9 @@ Sinco speeds out the HQ
 - Soyak throws Tirok away and begins to scream in agony
 
 # Part 107
+
+- Osin + Vola vs Soyak clones
+- Vola discovers they can sense energy
+- 
+
 # Part 108
