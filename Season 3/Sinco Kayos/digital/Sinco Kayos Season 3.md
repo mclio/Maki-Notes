@@ -1213,3 +1213,4 @@ Sinco speeds out the HQ
 - Soyak throws Tirok away and begins to scream in agony
 
 # Part 107
+# Part 108
