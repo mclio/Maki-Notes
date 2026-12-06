@@ -1784,4 +1784,5 @@ Sinco grabs the center figures hand
 - Sinco stops
 
 - Osin: "WHY DO YOU GET ALL THE COOL SHIT?"
-- 
+- Sinco: "Good Question"
+- Sinco: ""
