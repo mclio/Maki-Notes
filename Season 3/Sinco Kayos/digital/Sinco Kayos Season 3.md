@@ -1096,7 +1096,9 @@ Sinco speeds out the HQ
 # Part 105
 
 - Tirok grabs Sincos body and begins to fly out
-- Vola 
+- Vola holds on to Tirok
+
+
 
 # Part 106
 
