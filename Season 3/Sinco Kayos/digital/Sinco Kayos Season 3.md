@@ -1697,6 +1697,6 @@ Sinco grabs the center figures hand
 
 - Sinco giggles
 
-- 
+- O
 
 # Part 115
