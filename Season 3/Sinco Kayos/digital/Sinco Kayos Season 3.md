@@ -1129,11 +1129,11 @@ Sinco speeds out the HQ
 
 - Present Moment
 
-- Osin wakes up and swims out of the water
+- Osin wakes up and swims out of the river
 - Osin grabs a bien pill from his pocket and eats it
 - Osin lays on the ground panting
 
-- Tir
+- Tirok and Vola
 
 # Part 107
 
