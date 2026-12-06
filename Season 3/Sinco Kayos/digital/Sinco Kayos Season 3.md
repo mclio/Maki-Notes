@@ -1198,5 +1198,8 @@ Sinco speeds out the HQ
 - They both hit the ground
 - Tiroks hands transform into blasters
 - Tirok fires at Soyak rapidly
-- Soyak receives minimal hinderance and grabs Tirok by the head
+- Soyak receives minimal hinderance and grabs Tirok by the head, bringing him close
+
+- Tirok: "Aren't you supposed to have telekinesis?"
+- Tirok: "Y"
 - 
