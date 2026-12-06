@@ -1328,8 +1328,9 @@ Sinco speeds out the HQ
 - Soyak kicks Vola in the groin
 - Osin tackles Soyak
 - Osin rapidly attacks Soyak in super speed
-- Soyak grabs Osin
-- Vola jumps onto 
+- Soyak grabs Osin by the arms 
+- Vola runs behind Osin and Soyak and kicks Soyak in the head
+- Osin fires e
 
 # Part 109 (WIP)
 
