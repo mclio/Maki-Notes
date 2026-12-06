@@ -939,4 +939,5 @@ Sinco speeds out the HQ
 # Part 102
 
 - Osin eats his other bien pill
-- Osin, fully recharged
+- Osin, fully recharged, charges at Soyak
+- Soyak lifts a hand to 
