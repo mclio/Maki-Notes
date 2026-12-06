@@ -1057,7 +1057,9 @@ Sinco speeds out the HQ
 - Tirok and Vola sit down in the bunker
 - Just being as calm as they can be
 
-- Vola: ""
+- Tirok: "What was it like being a KSF subject?"
+- Tirok: "I've heard some rumors about it"
+- Vola: "They'r"
 
 - Suddenly the machine screen display lights up as an audio plays
 
