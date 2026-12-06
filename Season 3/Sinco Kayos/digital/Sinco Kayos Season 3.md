@@ -1716,6 +1716,9 @@ Sinco grabs the center figures hand
 - Vola (telepathically): "What the fu-"
 - Sinco (internally & telepathically): "How long left?"
 - Vola (telepathically): "Wha-"
-- Vola (telepathically): "Wha-"
+
+- A small pause
+
+- Vola (telepathically): "5 seconds"
 
 # Part 115
