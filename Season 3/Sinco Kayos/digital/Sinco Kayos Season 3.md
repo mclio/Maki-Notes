@@ -1753,8 +1753,8 @@ Sinco grabs the center figures hand
 - Sinco reverts to base form
 - Something's off though, the sparkles disappear, his hair, eyes and wings turn green, but that's it
 
-- Everyone stares at Sinco 
+- Everyone stares at Sinco in pure confusion
 
 - Sinco: "What?"
 
-- Tirok
+- Tirok lifts an arm and a holographic display of Sinco 
