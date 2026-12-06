@@ -1494,4 +1494,10 @@ Sinco grabs the center figures hand
 - The sun is beginning to set
 
 - Sinco senses something
+- Something familiar
 - Something bad
+- It's rising behind him
+- He looks behind him
+- It's Soyak
+
+
