@@ -1571,7 +1571,7 @@ Sinco grabs the center figures hand
 - Sinco points to the Shafen in his chest
 
 - Sinco: "This little thingy"
-- Sinco: "Your masters brothers have brought this to me"
+- Sinco: "Your masters Krether brothers have brought this to me"
 - Sinco: "To label me as one of them"
 - Sinco: "To label me as a Chaos God"
 - Soyak: "And I'm here to stop that"
@@ -1581,7 +1581,7 @@ Sinco grabs the center figures hand
 - Sinco: "Anyway"
 - Sinco: "Alongside healing me, this thingy has granted me more"
 
-- Sinco begins to transform once more
+- Sinco transforms once more
 - A golden glow surrounds him
 - His Kayos Form wings return, more fluffy, more long, and more spikey
 - His hair spikes up once more excluding his bangs
