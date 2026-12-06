@@ -1112,7 +1112,8 @@ Sinco speeds out the HQ
 - Tirok: "Actually what is the multiplier for your Light Form?"
 - Tirok: "We never really figured it out"
 - Vola: "Put it on the todo for after all this"
-- Vola: "Lets hope whatever Osin saw and heard was right and that we can bring Sinco b"
+- Vola: "Lets hope Osin was right and that we can bring Sinco back with this mars thing"
+- Vola:
 
 # Part 106
 
