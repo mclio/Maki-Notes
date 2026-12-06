@@ -1231,4 +1231,4 @@ Sinco speeds out the HQ
 
 - Sinco revived
 - Sinco vs Soyak
-- Sinco getting stronger as th
+- Sinco getting stronger as the fight goes on
