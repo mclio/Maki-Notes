@@ -937,3 +937,5 @@ Sinco speeds out the HQ
 - Osin: "Try it"
 
 # Part 102
+
+- Osin eats his other bien pill and 
