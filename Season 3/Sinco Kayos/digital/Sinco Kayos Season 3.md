@@ -1524,4 +1524,8 @@ Sinco grabs the center figures hand
 
 - Sinco: "Strange"
 
-- Sinco teleports behind Soyak ad kick
+- Sinco teleports behind Soyak and kicks him to the ground
+- Sinco teleports in front of Soyak
+
+- Sinco: "You've gotten more powerful"
+- Sinco: "And yet"
