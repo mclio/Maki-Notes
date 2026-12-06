@@ -1046,7 +1046,7 @@ Sinco speeds out the HQ
 - Tirok: "I should've grabbed some bien for you"
 - Vola: "We were in a rush"
 - Vola: "It's fine"
-- Tirok: "M"
+- Tirok: "Meh"
 
 # Part 105
 
