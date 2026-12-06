@@ -1271,7 +1271,7 @@ Sinco speeds out the HQ
 - Vola: "Just say you're weaker"
 - Soyak A & B: "No"
 
-- The Soyaks begin to charge an energy attack
+- The Soyaks begin to charge an energy beam
 - Vola does the same
 
 - They charge
@@ -1285,7 +1285,9 @@ Sinco speeds out the HQ
 - Vola fires their attack
 - The Soyaks do the same
 - The beams clash
-- Vola powers up as much as they can to give eve
+- Vola powers up as much as they can to give it their all
+- The Soyaks do the same
+- The beams of the Soyaks 
 
 # Part 108 (WIP)
 
