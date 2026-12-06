@@ -1517,4 +1517,6 @@ Sinco grabs the center figures hand
 - Soyak teleports into the sky
 - Sinco flies upward
 - They stare at each other
-- Sinco senses 
+
+- Sinco senses something
+- Soyak 
