@@ -1490,4 +1490,5 @@ Sinco grabs the center figures hand
 - His wounds heal, though the Shafen is now embedded into his chest
 
 - Sinco gets up, looking around
-- 
+- It is mid day
+- The sun is beginning to set
