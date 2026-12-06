@@ -963,4 +963,7 @@ Sinco speeds out the HQ
 
 - Osin runs to the Messerec and tries to activate it
 - It's still operational
-- Os
+
+- Osin: "I've returned"
+
+- Osin marks the recording complete and sends it
