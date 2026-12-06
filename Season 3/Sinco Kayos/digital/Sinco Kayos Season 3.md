@@ -1363,7 +1363,10 @@ Sinco speeds out the HQ
 
 - The top of the HQ gets split and flies upward
 - Osin gets thrown inside at Tirok
-- 
+- Tirok grabs Osin
+- Osin eats a bien pill
+- Osin throws a bien pill at Vola
+- Vola eats it
 
 # Part 109 (WIP)
 
