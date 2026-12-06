@@ -1519,4 +1519,4 @@ Sinco grabs the center figures hand
 - They stare at each other
 
 - Sinco senses something
-- Soyak 
+- Soyak appears in
