@@ -1036,3 +1036,27 @@ Sinco speeds out the HQ
 # Part 104
 
 - 
+
+# Part 105
+
+
+
+# Part 106
+
+
+
+# Part 107
+
+
+
+# Part 108
+
+
+
+# Part 109
+
+
+
+# Part 105
+
+
