@@ -1784,9 +1784,10 @@ Sinco grabs the center figures hand
 
 - Sinco stops
 
-- Tirok: "Can you materialize anything"
+- Tirok: "Can you materialize anything?"
+- Vola: "What can't you do?"
 - Osin: "WHY DO YOU GET ALL THE COOL SHIT?"
-- Sinco: "Good Question"
+- Sinco: "Good Questions"
 - Sinco: "Nescio (I have no idea)"
 - Vola: "Oh god please don't start switching between Latin and English randomly"
 - Vola: "It makes me sick"
