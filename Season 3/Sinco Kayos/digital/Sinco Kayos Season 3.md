@@ -894,3 +894,5 @@ Sinco speeds out the HQ
 - He keeps thinking about what he was told
 - What's it talking about?
 - He cannot figure it out
+
+- When he was born
