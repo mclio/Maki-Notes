@@ -1272,7 +1272,11 @@ Sinco speeds out the HQ
 - Soyak A & B: "No"
 
 - The Soyaks begin to charge an energy attack
-- Vola does the same, 
+- Vola does the same
+
+- They charge
+- and charge
+- and cha
 
 # Part 108 (WIP)
 
