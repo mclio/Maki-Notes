@@ -1689,6 +1689,9 @@ Sinco grabs the center figures hand
 - Sinco flies through the sun
 - Kayos kicks Sinco upward
 - Kayos teleports to somewhere in Sincos path
-- Kayos kicks Sinco to 
+- Kayos kicks Sinco straight to Earth
+
+- Sinco crashes into Earth right in front of Osin, Vola, and Tirok
+
 
 # Part 115
