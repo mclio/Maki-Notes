@@ -868,6 +868,6 @@ Sinco speeds out the HQ
 
 - Osin sees Mars
 
-- 
+- Osin moves 
 
 # Part 100
