@@ -1370,7 +1370,8 @@ Sinco speeds out the HQ
 
 - Osin charges at Soyak
 - Tirok joins
-- 
+- Vola runs to Osins room
+- Vola grabs the Shafen from under his bed
 
 # Part 109 (WIP)
 
