@@ -968,4 +968,4 @@ Sinco speeds out the HQ
 
 - Osin marks the recording complete and sends it
 - Osin runs into the lab and finds the bien pill container
-- Osin grabs 3
+- Osin grabs 10, he's probably going to need every bit of health and energy he can get
