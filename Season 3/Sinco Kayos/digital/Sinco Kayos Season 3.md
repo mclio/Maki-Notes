@@ -1070,8 +1070,9 @@ Sinco speeds out the HQ
 - Tirok: "Kayos-born"
 - Vola: "No"
 - Tirok: "polleo super humans"
-- Vola: "What about Alpha Humans"
-- Tirok: ""
+- Vola: "What about Alpha Supers"
+- Tirok: "If you wanted to stroke whatever ego you have then sure"
+- Vola: ""
 
 - Suddenly the machine screen display lights up as an audio plays
 
