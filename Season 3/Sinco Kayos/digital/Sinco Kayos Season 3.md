@@ -971,11 +971,11 @@ Sinco speeds out the HQ
 - Osin grabs 10 and pockets them
 	- He's going to need every bit of health and energy he can get
 
-- Osin runs to his room and hides the Shafer under his bed
+- Osin runs to his room and hides the Shafen under his bed
 - Osin flies outside and floats upward right above the HQ
 - Soyak is waiting for him
 
-- Soyak: "Where's the Shafer?"
+- Soyak: "Where's the Shafen?"
 
 - Osin just smiles at him
 
