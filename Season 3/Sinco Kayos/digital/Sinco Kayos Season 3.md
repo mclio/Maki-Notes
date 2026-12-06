@@ -1413,7 +1413,8 @@ Sinco speeds out the HQ
 - Soyak kicks Osin in the groin and throws him where Tirok and Vola are
 - Osin crashes right besides Vola
 
-- Vola: "You still got any"
+- Vola (whispering): "You got a bien"
+- Osin (whispering mostly in pai): "Yeah..."
 
 - Sinco revived
 - Sinco vs Soyak
