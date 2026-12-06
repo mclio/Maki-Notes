@@ -879,6 +879,6 @@ Sinco speeds out the HQ
 
 
 - Osins vision is restored
-- Osins 
+- Osins about to crash into Mars
 
 # Part 100
