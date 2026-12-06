@@ -1138,7 +1138,12 @@ Sinco speeds out the HQ
 - Tirok: "Where's this Mars thingy?"
 - Osin: "...HQ"
 - Osin: "...Under my bed"
-- 
+
+- Vola giggles at this
+
+- Tirok: "I'll go get it"
+
+- Tirok begins
 
 # Part 107
 
