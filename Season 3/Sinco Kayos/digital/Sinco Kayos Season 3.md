@@ -1100,7 +1100,9 @@ Sinco speeds out the HQ
 - Tirok grabs Sincos body and begins to fly out
 - Vola holds on to Tirok
 
-
+- Tirok: "You do know this is slowing me down right?"
+- Vola: "Fine by me"
+- Vola: "I don't wanna rush into it"
 
 # Part 106
 
