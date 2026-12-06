@@ -13,5 +13,5 @@ AKA - After Kayos Attack
 
 54113 BSSC - Birth of Kayos
 0 ASSC - Kayos Solar System Created
-4550 ASSC - Earth formed
- 
+4550 ASSC - Earth formed from an accident
+
