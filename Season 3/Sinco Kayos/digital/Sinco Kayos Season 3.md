@@ -911,3 +911,5 @@ Sinco speeds out the HQ
 
 - Osin fires a blast into the ground
 - From it Osin sees a diamond-shaped object that has a window into it's hollow inside which glows aqua-green
+
+
