@@ -1261,8 +1261,9 @@ Sinco speeds out the HQ
 - Soyak B: "You figured out a minor detail that doesn't matter in the end..."
 - Soyak A: "We're both still stronger than you"
 - Vola: "Are you?"
-- Vola: "Cause you keep dodging my attacks"
-- Vola: "That seems like something a weaker fighter"
+- Vola: "Cause you both keep dodging my attacks"
+- Vola: "That seems like something a weaker fighter would do"
+- Soya
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
