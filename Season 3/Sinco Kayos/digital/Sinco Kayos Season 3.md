@@ -1090,7 +1090,8 @@ Sinco speeds out the HQ
 - Vola: "No ones been to space since before we both were born"
 - Vola: "I'm not just gonna casually assume that since we're special we can actually navigate in space and live without more advanced tech and shit"
 - Tirok: "Just cough up the change when ya can"
-- Tirok: "I'll use it to get you a present after all this"
+- Tirok: "I'll use it to get you a birthday present after all this"
+- Vola: "Bleh"
 
 # Part 105
 
