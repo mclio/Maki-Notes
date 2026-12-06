@@ -1235,8 +1235,7 @@ Sinco speeds out the HQ
 - Osin's falling to the ground
 - Vola catches him
 
-- Soyak B teleports behind them
-- Soyak B tases Vola
+- Soyak B teleports behind them and tases Vola
 - Osin gets dropped
 - Soyak A grabs Osin on the way down
 - Soyak A spins around and high speeds and throws Osin to the ground
@@ -1266,12 +1265,9 @@ Sinco speeds out the HQ
 - Vola: "That seems like something a weaker fighter would do"
 - Soyak B: "..."
 - Soyak A: "..."
+- Soyak
 
-- Vola discovers they can sense energy
-- Soyak cloning results in split power
-- Osin gets absolutely beat for a bit and needs to heal with a bien pill
 - Osin + Vola beat the Soyak clones
-- Osin improves Kayos Spark Form
 
 # Part 108 (WIP)
 
