@@ -1214,7 +1214,7 @@ Sinco speeds out the HQ
 
 # Part 107 (WIP)
 
-- Osin and Vola are currently losing against the Soyak clones
+- Happening during Part 10
 
 - Osin + Vola vs Soyak clones
 - Vola discovers they can sense energy
