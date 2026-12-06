@@ -1378,7 +1378,7 @@ Sinco speeds out the HQ
 
 - Vola: "Oh god"
 
-# Part 109 (WIP)
+# Part 109
 
 - Vola flies out of the HQ straight for Sincos body
 
@@ -1435,10 +1435,10 @@ Sinco speeds out the HQ
 - His hand morphs into a blade
 
 - Sincos body begins to glow
-- Vola kicks Soyak in the groin and tosses him into the sea
+- Vola kicks Soyak in the groin and tosses him into the river
 - Vola flies straight to HQ
 
--
+- Vola: "Ohh this is gonna be good"
 
 # Part 110 (WIP)
 
