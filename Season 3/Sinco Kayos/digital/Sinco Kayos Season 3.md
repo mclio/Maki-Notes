@@ -1651,4 +1651,7 @@ Sinco grabs the center figures hand
 - Soyak explodes
 
 - Blue sparkles fly around the explosion and then all fly straight into the center
-- Kayos emerges from the smoke, slowly gr
+- Kayos emerges from the smoke, slowly growing into a giant
+- Sinco yawns
+
+- Sinco: "I kinda hoped "
