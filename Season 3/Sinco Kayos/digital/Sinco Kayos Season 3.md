@@ -1443,4 +1443,6 @@ Sinco speeds out the HQ
 # Part 110 
 
 - Vola has grabbed a bien pill for Osin and Sinco
-- Vola and Osin
+- Vola and Osin fly and run over to Sincos body
+
+- Sinco has gotten up
