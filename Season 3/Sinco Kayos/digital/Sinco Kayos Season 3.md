@@ -1043,7 +1043,7 @@ Sinco speeds out the HQ
 
 - Tirok is working to get the communication systems of this bunker working
 
-- Tirok: "I should've grabbed some bien"
+- Tirok: "I should've grabbed some bien for you"
 - Vola: "We were in a rush"
 - Vola: "It's fine"
 
