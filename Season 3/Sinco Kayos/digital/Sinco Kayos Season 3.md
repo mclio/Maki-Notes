@@ -1737,4 +1737,8 @@ Sinco grabs the center figures hand
 
 # Part 115
 
-- Sinco teleports in front of 
+- Sinco teleports in front of Osin
+
+- Sinco: "Hey!"
+
+- Tirok, Vola, and Osin
