@@ -1532,4 +1532,6 @@ Sinco grabs the center figures hand
 - Soyak: "Shut up"
 
 - Soyak jumps upward
-- The ground around and below Sinco begins to close in on him, 
+- Sinco senses something
+- The ground around and below Sinco closes in on him
+- Sinco 
