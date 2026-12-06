@@ -1521,4 +1521,5 @@ Sinco grabs the center figures hand
 - Sinco senses something
 - Soyak teleports behind Sinco for a second and then in front
 - Sinco punches Soyak in the jaw, HARD
-- 
+
+- Sinco: ""
