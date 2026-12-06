@@ -1041,7 +1041,8 @@ Sinco speeds out the HQ
 - Sincos body was brought with them, though outside the tube
 - They're both hurt, Vola especially
 
-- Tirok is working to get the communication systems of this bunker working
+- Tirok is working to get a communication system working
+- Their comms devices were either water-damaged or just ended up g
 
 - Tirok: "I should've grabbed some bien for you"
 - Vola: "We were in a rush"
