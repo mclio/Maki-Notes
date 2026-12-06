@@ -1707,7 +1707,8 @@ Sinco grabs the center figures hand
 
 - Sinco teleports in front of Kayos
 - Kayos just entered Earths atmosphere
-- Si
+
+
 
 
 # Part 115
