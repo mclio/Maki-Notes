@@ -896,4 +896,4 @@ Sinco speeds out the HQ
 - He cannot figure it out
 
 - When he was born he had one goal, "Kill Sinco"
-- Sinco tricked him into destroying one of Tiroks 
+- Sinco tricked him into destroying one of Tiroks labs
