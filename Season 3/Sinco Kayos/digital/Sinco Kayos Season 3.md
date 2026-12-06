@@ -1190,4 +1190,8 @@ Sinco speeds out the HQ
 - Soyak: "Now you know how I feel with those damn missiles"
 - Tirok: "Oh do you miss them?"
 
-- A compartment in Tiroks armo
+- A compartment in Tiroks armor pops out and fires missiles at Soyak
+
+- Soyak: "NO!!"
+
+- Soyak charges straight for Tirok
