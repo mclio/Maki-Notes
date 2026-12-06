@@ -1500,4 +1500,8 @@ Sinco grabs the center figures hand
 - He looks behind him
 - It's Soyak
 
+- Soyak (furious): "Welcome back"
+- Soyak (furious): "Ready to die?"
 
+- Sinco: "Are you?"
+- Sinco: "Li?"
