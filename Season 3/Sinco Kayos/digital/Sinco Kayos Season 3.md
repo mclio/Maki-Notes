@@ -1522,4 +1522,6 @@ Sinco grabs the center figures hand
 - Soyak teleports behind Sinco for a second and then in front
 - Sinco punches Soyak in the jaw, HARD
 
-- Sinco: ""
+- Sinco: "Strange"
+
+- Sinco teleports behind Soyak ad kick
