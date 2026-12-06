@@ -1099,6 +1099,7 @@ Sinco speeds out the HQ
 
 - Tirok grabs Sincos body and begins to fly out
 - Vola holds on to Tirok
+- They'r
 
 - Tirok: "You do know this is slowing me down right?"
 - Vola: "Fine by me"
@@ -1110,7 +1111,8 @@ Sinco speeds out the HQ
 - Tirok: "Then you can get the full..."
 - Tirok: "Actually what is the multiplier for your Light Form?"
 - Tirok: "We never really figured it out"
-- Vola: "Put it on the todo for "
+- Vola: "Put it on the todo for after all this"
+- Vola: ""
 
 # Part 106
 
