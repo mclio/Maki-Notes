@@ -959,4 +959,5 @@ Sinco speeds out the HQ
 - No one seems to be there
 - Osin enters the headquarters
 - It's a mess, a battle clearly went down
-- Sincos body is missing
+- The impetum tube with Sincos body is missing
+- 
