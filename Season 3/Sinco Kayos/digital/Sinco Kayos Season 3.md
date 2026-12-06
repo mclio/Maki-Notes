@@ -1666,10 +1666,13 @@ Sinco grabs the center figures hand
 - Sinco flies back up
 - Kayos kicks Sinco backward
 - Kayos teleports behind Sinco and stomps him into the ground
-- Sinco teleports in front of Kayos
+
+- Sinco teleports in front of Kayos before collision
 - Kayos slaps Sinco away
 - Kayos grabs Sinco before he goes too far
 - Kayos slams Sinco into the river
-- Sinco telepo
+
+- Sinco teleports behind Kayos before collision
+- 
 
 # Part 115
