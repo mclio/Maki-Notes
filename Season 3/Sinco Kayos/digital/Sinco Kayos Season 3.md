@@ -1330,7 +1330,11 @@ Sinco speeds out the HQ
 - Osin rapidly attacks Soyak in super speed
 - Soyak grabs Osin by the arms 
 - Vola runs behind Osin and Soyak and kicks Soyak in the head
-- Osin fires e
+- Osin fires energy beams straight at Soyak
+- Soyak teleports upward
+
+- Tirok's trying to run into HQ
+- Soyak 
 
 # Part 109 (WIP)
 
