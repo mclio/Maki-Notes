@@ -907,4 +907,7 @@ Sinco speeds out the HQ
 - That's it
 
 - Osin looks around for a shape similar to the Kayos Emeralds
-- He finds it almost immediately 
+- He finds it almost immediately
+
+- Osin fires a blast into the ground
+
