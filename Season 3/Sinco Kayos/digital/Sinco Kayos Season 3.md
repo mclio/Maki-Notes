@@ -927,4 +927,4 @@ Sinco speeds out the HQ
 - It fades right back in as Soyak is right in front of him
 - Osin stops and backs up
 
-- Soyak: ""
+- Soyak: "You're"
