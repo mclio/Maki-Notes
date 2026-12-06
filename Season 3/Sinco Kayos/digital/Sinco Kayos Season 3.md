@@ -1675,8 +1675,14 @@ Sinco grabs the center figures hand
 - Sinco teleports behind Kayos before collision
 - Kayos attempts several swings on Sinco
 - Sinco evades each one while performing dramatic poses
+- Kayos kicks Sinco into space
 
-- Kayos kicks Sinco into spaces
-- Sinco 
+- Sinco (internally): "I guess I can breathe in space now"
 
-# Part 115
+- Kayos flies straight into Sinco
+- Sinco stays still
+- Kayos gets split in half
+
+- Kayos reconstructs his for
+
+# P
