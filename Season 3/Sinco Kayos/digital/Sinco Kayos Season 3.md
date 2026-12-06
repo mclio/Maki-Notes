@@ -1025,4 +1025,5 @@ Sinco speeds out the HQ
 - Soyak fires ice once more and Osin gets hit
 
 - Osin falls into the ocean
-- The ice 
+- Soyak makes the ocean clear and Osin falls to the ocean floor
+- Osin gets up
