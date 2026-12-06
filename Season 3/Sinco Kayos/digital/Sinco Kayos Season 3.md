@@ -1617,4 +1617,9 @@ Sinco grabs the center figures hand
 
 - Sinco: "How's this"
 
-- Sinco 
+- Sinco teleports away and back
+- Sinco tosses a bien pill at Soyak
+- Soyak catches it
+
+- Sinco: "Eat that"
+- Sinco: "Fight me at 100%"
