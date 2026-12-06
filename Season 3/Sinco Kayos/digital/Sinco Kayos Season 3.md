@@ -1680,8 +1680,7 @@ Sinco grabs the center figures hand
 - Sinco (internally): "I guess I can breathe in space now"
 
 - Kayos flies straight into Sinco
-- Sinco stays still
-	- Well not really
+- Sinco is unmoved by Kayos
 - Kayos gets split in half
 - Kayos reconstructs himself
 
