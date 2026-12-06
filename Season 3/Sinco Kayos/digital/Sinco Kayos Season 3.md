@@ -1087,7 +1087,7 @@ Sinco speeds out the HQ
 - Tirok: "Welp"
 - Tirok: "I win the bet"
 - Vola: "Fuck off"
-- Vola: "No ones been to space in 39 "
+- Vola: "No ones been to space since before we both were born"
 
 # Part 105
 
