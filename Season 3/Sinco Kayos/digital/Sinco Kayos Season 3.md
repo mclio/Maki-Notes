@@ -1214,7 +1214,10 @@ Sinco speeds out the HQ
 
 # Part 107 (WIP)
 
-- Happening during Part 10
+- Happening during Part 106
+
+- Osin charges at one of the Soyak clones
+- The other teleports behind him and 
 
 - Osin + Vola vs Soyak clones
 - Vola discovers they can sense energy
