@@ -1038,7 +1038,7 @@ Sinco speeds out the HQ
 - Takes place during Part 102
 
 - In Murefu, Tirok and Vola are hiding in an underground bunker
-- Sinco 
+- Sincos impetum tube 
 
 # Part 105
 
