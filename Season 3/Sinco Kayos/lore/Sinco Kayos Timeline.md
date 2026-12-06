@@ -17,4 +17,4 @@ AKA - After Kayos Attack
 0 ASSC - Kayos Solar System created on accident
 4550 ASSC - Earth formed from an accident
 
-5020 ASSC - 
+16030 ASSC - Kayos sealed in the Kayos Emeralds
