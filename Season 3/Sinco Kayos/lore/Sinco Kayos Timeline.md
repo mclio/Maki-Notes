@@ -12,7 +12,7 @@ AKA - After Kayos Attack
 ## Timeline
 
 54113 BSSC - Birth of Kayos
-
+5875 BSSC - Kayos is officially a Chaos Brother
 555 BSSC - Kayos forms Estur and leaves the Krethers
 
 0 ASSC - Kayos Solar System created on accident
