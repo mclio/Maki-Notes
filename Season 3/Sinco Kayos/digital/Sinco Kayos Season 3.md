@@ -1181,7 +1181,7 @@ Sinco speeds out the HQ
 - Soyak ends up firing at the entrance to the compartment
 - Soyak sees Tirok and charges at him
 
-- Soyak and Tirok emr
+- Soyak and Tirok emerge from the ground outer-shell of the HQ
 
 # Part 107
 
