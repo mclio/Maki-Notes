@@ -1290,7 +1290,10 @@ Sinco speeds out the HQ
 - The beams of the Soyaks begins to overwhelm Vola
 
 - Osin flies behind the Soyaks in his Kayos Spark Form
-- Osin kicks them both 
+- Osin kicks them both, HARD
+- The Soyaks beams stop
+- Vola powers up to their max
+- The Soyaks a
 
 # Part 108 (WIP)
 
