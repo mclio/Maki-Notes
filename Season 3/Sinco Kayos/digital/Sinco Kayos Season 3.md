@@ -1135,7 +1135,7 @@ Sinco speeds out the HQ
 
 - Tirok and Vola arrive shortly after
 
-- Tirok: "Where's this "
+- Tirok: "Where's this Mars thingy"
 
 # Part 107
 
