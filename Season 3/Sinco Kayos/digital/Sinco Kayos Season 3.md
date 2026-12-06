@@ -890,4 +890,4 @@ Sinco speeds out the HQ
 
 # Part 100
 
-- Osin walks on Mars 
+- Osin walks on Mars for a while
