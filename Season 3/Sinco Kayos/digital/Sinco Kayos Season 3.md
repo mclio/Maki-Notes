@@ -1177,7 +1177,7 @@ Sinco speeds out the HQ
 - Soyak: "WHERE ARE YOU!?"
 
 - Soyak begins to fire energy blasts at the tech in the HQ
-- Tirok begins to move toward Osins room as quie
+- Tirok begins to move toward Osins room as quiet as he can be
 - 
 
 # Part 107
