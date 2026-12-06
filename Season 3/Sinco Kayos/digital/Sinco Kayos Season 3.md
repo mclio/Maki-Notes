@@ -979,4 +979,6 @@ Sinco speeds out the HQ
 
 - Osin just smiles at him
 
-- Soyak: "Don't test me "
+- Soyak: "Don't test me"
+- Soyak: "You're just a copycat of the real deal"
+- Soyak: 
