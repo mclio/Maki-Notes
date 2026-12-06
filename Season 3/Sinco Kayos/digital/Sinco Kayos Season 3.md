@@ -1442,6 +1442,8 @@ Sinco speeds out the HQ
 
 # Part 110 
 
+Within Sincos mind it goes from black toi
+
 "Expergiscere Sinco (Awaken Sinco)"
 
 
@@ -1456,4 +1458,4 @@ Sinco speeds out the HQ
 
 
 
-
+"Ut primus Deus Chaos mortalis (As the first mortal Chaos God)"
