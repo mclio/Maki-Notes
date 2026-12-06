@@ -1623,3 +1623,5 @@ Sinco grabs the center figures hand
 
 - Sinco: "Eat that"
 - Sinco: "Fight me at 100%"
+- Soyak: "Okay...?"
+- Sinco: "I'll give you"
