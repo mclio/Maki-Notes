@@ -1234,6 +1234,7 @@ Sinco speeds out the HQ
 - Osin charges at Soyak B and gets hit with a massive blob of water
 - Osin's falling to the ground
 - Vola catches him
+
 - Soyak B teleports behind them
 - Soyak B tases Vola
 - Osin gets dropped
