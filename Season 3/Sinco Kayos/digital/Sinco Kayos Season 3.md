@@ -1133,7 +1133,9 @@ Sinco speeds out the HQ
 - Osin grabs a bien pill from his pocket and eats it
 - Osin lays on the ground panting
 
-- Tirok and Vola arrives
+- Tirok and Vola arrive shortly after
+
+- Tirok: "Where's this "
 
 # Part 107
 
