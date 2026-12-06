@@ -864,6 +864,10 @@ Sinco speeds out the HQ
 - Osin forces himself to go the opposite direction, thus cancelling out the orbit
 - Now he's still
 - And he needs to find mars
-- He performs a small acceleration to orbit the sun
+- He performs a small acceleration to orbit the sun again
+
+- Osin sees mars
+
+- 
 
 # Part 100
