@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 8 days, +20,322 net
+### 2026 — 8 days, +20,324 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-06 | 3896 | 891 | 3005 |
+| 2026-12-06 | 3898 | 891 | 3007 |
 | 2026-12-05 | 5511 | 648 | 4863 |
 | 2026-12-04 | 8818 | 70 | 8748 |
 | 2026-11-29 | 933 | 866 | 67 |
@@ -24,7 +24,7 @@ like outside them.
 | --- | --- | ---: | ---: | ---: |
 | 2026-12-06 | Season 3/Sinco Kayos/Sinco Kayos.md | 18 | 29 | -11 |
 | 2026-12-06 | Season 3/Sinco Kayos/lore/Sinco Kayos Lore.md | 3 | 30 | -27 |
-| 2026-12-06 | Season 3/Sinco Kayos/lore/Sinco Kayos Timeline.md | 104 | 21 | 83 |
+| 2026-12-06 | Season 3/Sinco Kayos/lore/Sinco Kayos Timeline.md | 106 | 21 | 85 |
 | 2026-12-06 | Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md | 2 | 3 | -1 |
 | 2026-12-06 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md | 3769 | 808 | 2961 |
 | 2026-12-05 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md | 5505 | 648 | 4857 |
