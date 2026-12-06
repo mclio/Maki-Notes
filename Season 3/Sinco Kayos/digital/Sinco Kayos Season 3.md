@@ -1606,4 +1606,7 @@ Sinco grabs the center figures hand
 
 - Soyak: "You're awfully overconfident"
 - Soyak: "What's stopping me from just killing everyone on the Earth"
-- 
+- Soyak: "Harvesting their energy"
+- Soyak: "And then my master takes this power and vessel"
+- Soyak: "Enhances it"
+- Soyak: "Enhances it"
