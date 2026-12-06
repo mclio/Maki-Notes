@@ -1727,5 +1727,9 @@ Sinco grabs the center figures hand
 - Sinco grabs Kayos and flies straight up
 
 - Sinco: "Time's up!"
+- Kayos: "WHAT!?"
+
+- Sinco punches Kayos with all his strength
+- Kayos blows u
 
 # Part 115
