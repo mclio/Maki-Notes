@@ -1509,5 +1509,7 @@ Sinco grabs the center figures hand
 - Sinco: "You get nothing"
 - Soyak: "Fine by me"
 
-- Sinco senses something about to 
+- Sinco senses something behind him
 - Soyak teleports behind Sinco
+- Sinco kicks Soyak in the head
+- Sinco grabs Soya
