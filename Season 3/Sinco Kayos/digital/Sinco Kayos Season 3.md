@@ -1250,7 +1250,11 @@ Sinco speeds out the HQ
 
 - Vola: "You're both not as strong as Soyak wasn't cloned"
 - Vola: "You're not clones..."
-- Vola: "You're a multiform"
+- Vola: "You're both just split from him"
+
+- 
+
+- Soyak A: "Good job..."
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
