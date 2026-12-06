@@ -27,4 +27,4 @@ AKA - After Kayos Attack
 -7974 ME - Kayos sealed
 -7921 ASG - Kayos sealed
 
-1973 ME
+1973 ME / 0 ASG - The first Super-Human / sui generis was created
