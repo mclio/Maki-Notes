@@ -988,3 +988,6 @@ Sinco speeds out the HQ
 - Osin ignores Soyak and just smiles wider
 - He wishes to erupt in a fit of rage, but that's not what he needs right now
 - Osin needs to hold out in case Vola and Tirok are alive and have Sinco
+- He cannot waste this
+
+# Part 103
