@@ -1695,4 +1695,8 @@ Sinco grabs the center figures hand
 - Sinco: "Sup"
 - Osin: "THE FUCK?"
 
+- Sinco giggles
+
+- 
+
 # Part 115
