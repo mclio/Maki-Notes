@@ -1269,9 +1269,10 @@ Sinco speeds out the HQ
 - Soyak A: "The funny part is"
 - Soyak B: "We know you're playing us"
 - Vola: "Just say you're weaker"
-- Soyak A & B: "NO!"
+- Soyak A & B: "No"
 
-- Osin + Vola beat the Soyak clones
+- The Soyaks begin to charge an energy attack
+- Vola does the same, 
 
 # Part 108 (WIP)
 
@@ -1293,4 +1294,4 @@ Sinco speeds out the HQ
 - Sinco transforms into Kayos Spark
 - Sinco turns into his Kayos Form but with a higher multiplier (100x total) : Angel Form (Cause of the wings and because it's different enough)
 - Sinco wins
-- Kayo
+- Kayos is dead
