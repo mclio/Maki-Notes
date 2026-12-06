@@ -1308,6 +1308,9 @@ Sinco speeds out the HQ
 
 - Blue particles fly into Soyak
 
+- Soyak (Frustrated and Surprised): "They beat them?"
+- Soyak (Frustrated and Surprised): "They beat them?"
+
 # Part 109 (WIP)
 
 - Sinco revived
