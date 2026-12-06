@@ -20,4 +20,4 @@ AKA - After Kayos Attack
 16030 ASSC - Kayos sealed in the Kayos Emeralds
 - Kayos was in a battle on Mars with his Krether brothers
 
-10000
+16030 + 10000 = 53 ASG
