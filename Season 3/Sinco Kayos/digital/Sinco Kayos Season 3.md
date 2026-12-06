@@ -891,4 +891,6 @@ Sinco speeds out the HQ
 # Part 100
 
 - Osin walks on Mars for a while
-- He keeps thinking about t
+- He keeps thinking about what he was told
+- What's it talking about?
+- He cannot figure it out
