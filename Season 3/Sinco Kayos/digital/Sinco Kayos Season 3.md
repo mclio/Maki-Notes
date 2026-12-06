@@ -861,6 +861,7 @@ Sinco speeds out the HQ
 
 - Osin begins to orbit the sun rapidly
 
-- Osin forces himself to go the opposite direction, thus cancelling out the speed
+- Osin forces himself to go the opposite direction, thus cancelling out the orbit
+- Now he's 
 
 # Part 100
