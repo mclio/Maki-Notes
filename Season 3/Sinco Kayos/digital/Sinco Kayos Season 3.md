@@ -910,5 +910,4 @@ Sinco speeds out the HQ
 - He finds it almost immediately
 
 - Osin fires a blast into the ground
-
-- Osin takes our a 
+- From it Osin sees a 
