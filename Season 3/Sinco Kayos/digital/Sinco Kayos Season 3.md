@@ -1026,4 +1026,4 @@ Sinco speeds out the HQ
 
 - Osin falls into the ocean
 - Soyak makes the ocean clear and Osin falls to the ocean floor
-- Osin gets up
+- Osin gets up, the ice that stabbed him having been crushed
