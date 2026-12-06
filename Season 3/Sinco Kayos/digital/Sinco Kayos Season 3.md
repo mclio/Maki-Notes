@@ -686,7 +686,7 @@ Sinco speeds out the HQ
 
 "Krether sum (I am a Krether)"
 
-"Et hic sum ut Sinco ascendere adiuvem. (And I am here to help Sinco ascend)"
+"Et hic sum ut Sinco ascendere adiuvem (And I am here to help Sinco ascend)"
 
 
 
@@ -878,5 +878,7 @@ Sinco speeds out the HQ
 
 
 
+- Osins vision is restored
+- Osins 
 
 # Part 100
