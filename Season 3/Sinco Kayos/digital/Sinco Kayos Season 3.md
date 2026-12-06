@@ -1751,4 +1751,6 @@ Sinco grabs the center figures hand
 - Sinco: "It couldn't keep up"
 
 - Sinco reverts to base form
-- Something's off though, the sparkles disappear, his hair turns green, 
+- Something's off though, the sparkles disappear, his hair, eyes and wings turn green, but that's it
+
+- Osin: ""
