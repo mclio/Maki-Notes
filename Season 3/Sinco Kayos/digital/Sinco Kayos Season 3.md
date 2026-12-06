@@ -1465,6 +1465,8 @@ The figures from last time appear (Part 87)
 
 
 
-
-
 "Ut primus Deus Chaos mortalis (As the first mortal Chaos God)"
+
+
+
+"(Take the power granted to you)"
