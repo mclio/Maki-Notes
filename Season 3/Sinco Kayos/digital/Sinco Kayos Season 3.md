@@ -1035,7 +1035,7 @@ Sinco speeds out the HQ
 
 # Part 104
 
-- Takes place during Late Part 102 and Early Part 103
+- Takes place during Late Part 102
 
 - In Murefu, Tirok and Vola are hiding in an underground bunker
 - Sincos body was brought with them, though outside the tube
@@ -1095,7 +1095,9 @@ Sinco speeds out the HQ
 
 # Part 105
 
-- 
+- Takes place during Early Part 103
+
+- Tirok 
 
 # Part 106
 
