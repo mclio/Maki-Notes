@@ -1428,7 +1428,11 @@ Sinco speeds out the HQ
 - Vola puts the Shafen inside the hole in Sincos chest
 - Soyak appears behind Vola
 
-- Vola (grumbling): "Should've fucking asked the stupid thing how th"
+- Vola (grumbling): "Should've fucking asked the stupid thing how this works"
+- Soyak: "I guess I won after all"
+
+- Soyak lifts a hand
+- 
 
 # Part 110 (WIP)
 
