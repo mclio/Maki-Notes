@@ -1629,7 +1629,7 @@ Sinco grabs the center figures hand
 - Sinco: "1 minute to try and beat me"
 - Sinco: "And nothing else"
 - Sinco: "While I 'attempt' to dodge you"
-- Soyak (nettled): "And whathe catch?"
+- Soyak (nettled): "And what's the catch?"
 - Sinco: "If you fail you die"
 - Sinco: "Aren't you supposed to be smart enough to figure that out?"
 - Soyak: "..."
@@ -1795,3 +1795,5 @@ Sinco grabs the center figures hand
 - Sinco: "How the fuck does that work?"
 - Vola: "It feels weird to understand it and then my stomach gets upset"
 - Osin: "Ew"
+
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahnshdhdhdjdjdjdjdjdjdjdjdjdjdjdjdjdjdjdjdjuagsdbfuysuydfbuhwbdfjbwuedfbuywuef
