@@ -1229,4 +1229,6 @@ Sinco speeds out the HQ
 
 # Part 109
 
-- Sinco 
+- Sinco revived
+- Sinco vs Soyak
+- Sinco getting stronger as th
