@@ -870,6 +870,10 @@ Sinco speeds out the HQ
 
 - Osin moves towards it
 - Osin accelerates and accelerates
-- 
+- Osins vision is suddenly taken over by a bright light
+
+
+
+"Find the "
 
 # Part 100
