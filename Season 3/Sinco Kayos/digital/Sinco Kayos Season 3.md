@@ -1372,6 +1372,11 @@ Sinco speeds out the HQ
 - Tirok joins
 - Vola runs to Osins room
 - Vola grabs the Shafen from under his bed
+- Volas vision fades to white
+
+"Festina (Hurry)"
+
+
 
 # Part 109 (WIP)
 
