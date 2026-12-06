@@ -1442,7 +1442,15 @@ Sinco speeds out the HQ
 
 # Part 110 
 
-Within Sincos mind it goes from black to white
+Within Sincos mind
+
+
+
+It goes from black to white
+
+
+The fi
+
 
 "Expergiscere Sinco (Awaken Sinco)"
 
