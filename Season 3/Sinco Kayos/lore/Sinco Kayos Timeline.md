@@ -1,6 +1,6 @@
 #season3 #sinco #sincoau #kayos
 
-## Dating 
+## Timeline Labels
 
 BSSC - Before Solar System Creation
 BCE - Before Common Era
@@ -8,4 +8,6 @@ CE - Common Era
 ASG - After Sui Generis
 AKA - After Kayos Attack
 
-## 
+## Timeline
+
+
