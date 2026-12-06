@@ -1737,8 +1737,11 @@ Sinco grabs the center figures hand
 
 # Part 115
 
-- Sinco teleports in front of Osin
+- Sinco teleports behind Tirok
 
 - Sinco: "Hey!"
 
-- Tirok, Vola, and Osin
+- Tirok, Vola, and Osin look at him in pure shock
+
+- Osin: "WHAT THE FUCK WAS THAT??"
+- Sinco: ""
