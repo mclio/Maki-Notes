@@ -1182,19 +1182,4 @@ Sinco speeds out the HQ
 - Soyak sees Tirok and charges at him
 
 - Soyak and Tirok emerge from the ground outer-shell of the HQ
-
-# Part 107
-
-- 
-
-# Part 108
-
-- 
-
-# Part 109
-
-- 
-
-# Part 110
-
-- 
+- Tirok transforms 
