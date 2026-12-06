@@ -1789,4 +1789,5 @@ Sinco grabs the center figures hand
 - Vola: "Oh god please don't start switching between Latin and English randomly"
 - Vola: "It makes me sick"
 - Sinco: "How the fuck does that work?"
-- Vola: "I'"
+- Vola: "It feels weird to understand it and then my stomach gets upset"
+- Osin: "Ew"
