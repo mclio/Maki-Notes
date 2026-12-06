@@ -1550,8 +1550,10 @@ Sinco grabs the center figures hand
 
 - Sinco transforms into his Kayos Spark Form
 
-- Sinco: "As you know, this is our Kayos Spark Form"
+- Sinco: "As you know, this is my Kayos Spark Form"
 - Soyak: "What are you doing"
 - Sinco: "Shhhhh"
 
-- Sinco transforms again, more sparkles appear around him, his hair sharpens, his bangs spike upward, and fluffy golden wings appear from his back
+- Sinco transforms again, more sparkles appear around him, his eyes turn green, his hair sharpens, his bangs spike upward, and fluffy golden wings appear from his back
+
+- Sinco: "This is my Kayos Form"
