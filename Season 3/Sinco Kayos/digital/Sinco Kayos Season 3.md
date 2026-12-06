@@ -929,4 +929,4 @@ Sinco speeds out the HQ
 
 - Soyak: "I've been too relaxed"
 - Soyak: "I should've killed you all right away"
-- 
+- Soyak: "I should've killed you all right away"
