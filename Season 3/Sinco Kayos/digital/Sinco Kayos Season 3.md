@@ -1021,4 +1021,7 @@ Sinco speeds out the HQ
 - Osin uncurls from his spin ball and flies around Soyak
 - Soyak fires ice at Osin
 - Osin phases through it while approaching Soyak
-- Soyak teleports beh
+- Soyak teleports behind Osin to avoid his blow
+- Soyak fires ice once more and Osin gets hit
+- Osin falls into the ocean
+- 
