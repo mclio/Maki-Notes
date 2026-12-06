@@ -958,3 +958,5 @@ Sinco speeds out the HQ
 - Osin flies downward
 
 - Vola is near death on the floor
+- Tirok is nowhere to be seen
+- Osin enters the headqua
