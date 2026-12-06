@@ -1059,7 +1059,8 @@ Sinco speeds out the HQ
 - Osin: "I've returned"
 
 - The machine turns off
-- 
+- Something inside begins to smoke
+- One of Tiroks hands 
 
 # Part 105
 
