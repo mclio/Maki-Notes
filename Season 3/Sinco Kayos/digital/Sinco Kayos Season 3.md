@@ -983,4 +983,6 @@ Sinco speeds out the HQ
 - Soyak: "You're just a copycat of the real deal"
 - Soyak: "You'll never match Sinco"
 - Soyak: "If Sinco couldn't best me"
-- Soyak: "You can't either"
+- Soyak: "You definitely can't"
+
+- Osin ignores 
