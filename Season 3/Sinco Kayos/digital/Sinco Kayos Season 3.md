@@ -1073,7 +1073,7 @@ Sinco speeds out the HQ
 - Vola: "What about Alpha Supers"
 - Tirok: "If you wanted to stroke whatever ego you have then sure"
 
-- Vola was about to give a rebuttle
+- Vola was about to give a rebuttal
 - Suddenly the machine screen display lights up as an audio plays
 
 - Osin: "I've returned"
@@ -1085,7 +1085,7 @@ Sinco speeds out the HQ
 - Tiroks hand transforms back into a hand
 
 - Tirok: "Welp"
-- Tirok: "That was worth it"
+- Tirok: "I told you setting it up would b"
 
 # Part 105
 
