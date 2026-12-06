@@ -1761,4 +1761,8 @@ Sinco grabs the center figures hand
 
 - Sinco: "Woah"
 - Sinco: "That's awesome"
+
 - Osin: "I'm jealous"
+- Osin: "..."
+- Osin: "I'm just jealous"
+- 
