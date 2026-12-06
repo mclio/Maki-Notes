@@ -1731,6 +1731,7 @@ Sinco grabs the center figures hand
 
 - Sinco punches Kayos with all his strength
 - Kayos blows up
-- An explosion of energy
+- A wave of energy flies throughout the entire Earth tw
+- 
 
 # Part 115
