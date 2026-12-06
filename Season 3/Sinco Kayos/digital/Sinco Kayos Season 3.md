@@ -1167,11 +1167,10 @@ Sinco speeds out the HQ
 - Soyak creates 2 other clones of himself that battle Vola and Osin
 - Soyak goes after Tirok
 
-- 
-
 # Part 106
 
-- 
+- Tirok runs into the HQ
+- He opens a hiding spot 
 
 # Part 107
 
