@@ -1440,10 +1440,6 @@ Sinco speeds out the HQ
 
 - Vola: "Ohh this is gonna be good"
 
-# Part 110 (WIP)
+# Part 110 
 
-- Sinco vs Kayos
-- Sinco transforms into Kayos Spark
-- Sinco turns into his Kayos Form but with a higher multiplier (100x total) : Angel Form (Cause of the wings and because it's different enough)
-- Sinco wins
-- Kayos is dead
+
