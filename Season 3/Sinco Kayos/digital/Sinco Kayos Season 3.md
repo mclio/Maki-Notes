@@ -1017,4 +1017,4 @@ Sinco speeds out the HQ
 
 - Soyak teleports in front of Osin and performs a feint
 - Osin spins upward
-- Soy
+- Soyak opens his mouth and out comes flam
