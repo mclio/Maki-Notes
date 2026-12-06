@@ -955,7 +955,7 @@ Sinco speeds out the HQ
 
 
 - His vision restores and he's at New Nation
-- The seeming time travel of these whiteouts ma
+- The seeming time skip of these whiteouts make Osin a little uneasy
 - Osin flies downward once he sees the Order Bringers HQ
 - No one seems to be there
 - Osin enters the headquarters
