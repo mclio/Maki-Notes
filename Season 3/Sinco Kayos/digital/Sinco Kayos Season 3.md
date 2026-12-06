@@ -897,4 +897,5 @@ Sinco speeds out the HQ
 
 - When he was born he had one goal, "Kill Sinco"
 - Sinco tricked him into destroying one of Tiroks bases of operation
-- He ran and aligned himself w
+- He ran and aligned himself with Anger-Fuel
+- They ended up being ambushed by The Trump Card Duo
