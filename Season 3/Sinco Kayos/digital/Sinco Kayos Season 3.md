@@ -1150,7 +1150,7 @@ Sinco speeds out the HQ
 - Soyak: "No"
 - Soyak: "You will not"
 - Soyak: "I will kill each and every one of you now"
-- Soyak: "You will be feasts to grow me in strength and grant my master power for when I am"
+- Soyak: "You will be feasts to grow me in strength and grant my master power for when it chooses to "
 
 # Part 107
 
