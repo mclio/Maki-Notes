@@ -1054,7 +1054,12 @@ Sinco speeds out the HQ
 - Tirok: "In theory it should be up"
 - Tirok: "But we'll have no idea unless a message gets received"
 
-- Suddenly the machine screen display lights up
+- Suddenly the machine screen display lights up as an audio plays
+
+- Osin: "I've returned"
+
+- The machine turns off
+- 
 
 # Part 105
 
