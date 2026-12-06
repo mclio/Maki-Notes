@@ -1351,7 +1351,8 @@ Sinco speeds out the HQ
 - Vola grabbed the missile Tirok fired
 - Vola runs up to Soyak and Osin
 - Osin gets out the way
-- Vola flies u
+- Vola flies up and hurls the missile downward, firing an energy blast right after it
+- Soyak 
 
 # Part 109 (WIP)
 
