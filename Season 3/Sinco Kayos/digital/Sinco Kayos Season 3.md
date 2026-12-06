@@ -1054,6 +1054,8 @@ Sinco speeds out the HQ
 - Tirok: "In theory it should be up"
 - Tirok: "But we'll have no idea unless a message gets received"
 
+- Tirok and Vola sit down in the buk
+
 - Suddenly the machine screen display lights up as an audio plays
 
 - Osin: "I've returned"
@@ -1062,7 +1064,10 @@ Sinco speeds out the HQ
 - Something inside begins to smoke
 - One of Tiroks hands transforms into a hose
 - Tirok extinguishes the flames with extinguishing agents
-- Tiroks h
+- Tiroks hand transforms back into a hand
+
+- Tirok: "Welp"
+- Tirok: "That was worth it"
 
 # Part 105
 
