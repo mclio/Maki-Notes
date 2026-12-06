@@ -1037,7 +1037,7 @@ Sinco speeds out the HQ
 
 # Part 104
 
-- Takes place during Mid to Late Part 102
+- Takes place during Mid to Late Part 102 to Part 103
 
 - In Murefu, Tirok and Vola are hiding in an underground bunker
 - Sincos body was brought with them, though outside the tube
@@ -1118,13 +1118,12 @@ Sinco speeds out the HQ
 - Vola: "Who knows"
 
 - The Earth shakes
-- I
-
-- The Earth shakes
+- It appears to be an earthquake
+- The Earth shakes again
 - The river ripples with an impact coming from a far that slowly creates a mini tidal wave
 
 - Tirok: "We're close"
-- Vola: "I know
+- Vola: "I know"
 
 # Part 106
 
