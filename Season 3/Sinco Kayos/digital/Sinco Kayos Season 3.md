@@ -972,4 +972,6 @@ Sinco speeds out the HQ
 	- He's going to need every bit of health and energy he can get
 
 - Osin runs to his room and hides the Shafer under his bed
-- Osin flies outside and floats upward right above the
+- Osin flies outside and floats upward right above the HQ
+
+- Soyak 
