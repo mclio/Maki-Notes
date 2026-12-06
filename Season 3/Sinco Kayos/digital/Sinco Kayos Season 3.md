@@ -1001,3 +1001,7 @@ Sinco speeds out the HQ
 
 - Osin got to charge a powerful energy attack within those seconds
 - Soyak isn't ready for it and gets blasted into the ground below
+
+- Soyak teleports behind Osin, livid
+
+- Soyak double-hammer fists
