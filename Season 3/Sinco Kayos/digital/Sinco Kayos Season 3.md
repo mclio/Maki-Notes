@@ -1361,7 +1361,9 @@ Sinco speeds out the HQ
 - Tirok gets freed and tries flying to the HQ
 - Vola grabs Tirok and speeds him into the HQ
 
-- The top of the HQ 
+- The top of the HQ gets split and flies upward
+- Osin gets thrown inside at Tirok
+- 
 
 # Part 109 (WIP)
 
