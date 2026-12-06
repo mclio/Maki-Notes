@@ -1059,7 +1059,8 @@ Sinco speeds out the HQ
 
 - Tirok: "What was it like being a KSF subject?"
 - Tirok: "I've heard some rumors about it"
-- Vola: "They'r"
+- Vola: "The rumors are true"
+- Vola: "If you didn't fit a criteria or seem worthwhile to them"
 
 - Suddenly the machine screen display lights up as an audio plays
 
