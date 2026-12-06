@@ -890,7 +890,7 @@ Sinco speeds out the HQ
 
 # Part 100
 
-- Osin walks on Mars for a while
+- Osin walks on Mars for a while, in base form to conserve energy
 - He keeps thinking about what he was told
 - What's it talking about?
 - He cannot figure it out
@@ -907,4 +907,4 @@ Sinco speeds out the HQ
 - That's it
 
 - Osin looks around for a shape similar to the Kayos Emeralds
-- He finds it am
+- He finds it almost immediately 
