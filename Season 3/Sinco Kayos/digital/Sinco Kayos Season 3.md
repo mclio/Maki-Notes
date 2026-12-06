@@ -1771,8 +1771,9 @@ Sinco grabs the center figures hand
 - Vola: "Can you still do the 'whatever you want thingy'?"
 - Sinco: "No it's mostly just..."
 - Sinco: "It just felt like a massive boost"
-
-- Sinco lifts a hand up
-
 - Sinco: "I still have all that power"
+- Sinco: "..."
+- Sinco: "Look at this"
 
+- Sinco lifts a hand and out comes fire
+- Then w
