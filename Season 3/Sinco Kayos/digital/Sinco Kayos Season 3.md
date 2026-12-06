@@ -1788,4 +1788,5 @@ Sinco grabs the center figures hand
 - Sinco: "Nescio (I have no idea)"
 - Vola: "Oh god please don't start switching between Latin and English randomly"
 - Vola: "It makes me sick"
-- Sinco: "How the fuck does that w?"
+- Sinco: "How the fuck does that work?"
+- Vola: "I'"
