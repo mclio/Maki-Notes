@@ -1654,4 +1654,5 @@ Sinco grabs the center figures hand
 - Kayos emerges from the smoke, slowly growing into a giant
 - Sinco yawns
 
-- Sinco: "I kinda hoped "
+- Sinco: "I kinda hoped you'd wait dude"
+- Kayos: "And I hoped that I could prevent you"
