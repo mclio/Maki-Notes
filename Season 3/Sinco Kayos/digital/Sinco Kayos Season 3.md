@@ -1504,4 +1504,5 @@ Sinco grabs the center figures hand
 - Soyak (furious): "Ready to die?"
 - Sinco: "Are you?"
 - Sinco: "Like your enslaver before you?"
-- Sinco: "What will yo"
+- Sinco: "What will you get out of this?"
+- Sinco: "Kayos will just destroy the entire solar "
