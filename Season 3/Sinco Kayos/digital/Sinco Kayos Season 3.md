@@ -1279,7 +1279,7 @@ Sinco speeds out the HQ
 - and charge
 - and charge
 
-- Vola notices that Osin's up again
+- Vola notices that Osin's up again in his base
 	- Osin was badly beat and needed to eat a bien pill
 
 - Vola fires their attack
@@ -1289,7 +1289,7 @@ Sinco speeds out the HQ
 - The Soyaks do the same
 - The beams of the Soyaks begins to overwhelm Vola
 
-- Osin fl
+- Osin flies behind the Soyaks in his Kayos Spark Form
 
 # Part 108 (WIP)
 
