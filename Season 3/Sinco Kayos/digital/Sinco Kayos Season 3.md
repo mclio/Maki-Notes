@@ -1340,7 +1340,9 @@ Sinco speeds out the HQ
 - Soyak telekinetically grabs them both and throws them around
 - Osin gets flung to the ground
 - Vola gets flung into a wall
-- Osin ge
+- Osin gets dragged from the ground to a wall
+- Vola gets stabbed into the ground
+- Tirok fires a missile at 
 
 # Part 109 (WIP)
 
