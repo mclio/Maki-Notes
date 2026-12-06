@@ -1184,4 +1184,6 @@ Sinco speeds out the HQ
 - Soyak and Tirok emerge from the ground outer-shell of the HQ
 - Tirok transforms his hands into blades and slices Soyaks arm off that's holding him
 - Tirok begins to fall but recomposes and flies up
-- So
+- Soyak regenerates the sliced arm
+
+- Tirok: ""
