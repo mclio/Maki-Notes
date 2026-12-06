@@ -1730,6 +1730,7 @@ Sinco grabs the center figures hand
 - Kayos: "WHAT!?"
 
 - Sinco punches Kayos with all his strength
-- Kayos blows u
+- Kayos blows up
+- An explosion of energy
 
 # Part 115
