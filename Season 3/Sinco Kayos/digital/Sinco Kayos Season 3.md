@@ -1421,14 +1421,9 @@ Sinco speeds out the HQ
 - Soyak appears in front of Vola
 - Vola rams right into Soyak
 - Soyak is forced to teleport away
+- Vola arrives at Sincos body
 
-- Sinc
-
-- Sinco revived
-- Sinco vs Soyak
-- Sinco getting stronger as the fight goes on (he's using his latent kayos energy)
-- Sinco ends up winning
-- But Kayos forces himself to manifest from Soyak and transform, giving a big power multiplier thanks to Soyak being a hungry bish
+- Vola: "What the fuck am I supposed to do???"
 
 # Part 110 (WIP)
 
