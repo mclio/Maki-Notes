@@ -1786,4 +1786,6 @@ Sinco grabs the center figures hand
 - Osin: "WHY DO YOU GET ALL THE COOL SHIT?"
 - Sinco: "Good Question"
 - Sinco: "Nescio (I have no idea)"
-- Vola: "Oh god please don't start switching between Latin and En"
+- Vola: "Oh god please don't start switching between Latin and English randomly"
+- Vola: "It makes me sick"
+- Sinco: "How the fuck does that w?"
