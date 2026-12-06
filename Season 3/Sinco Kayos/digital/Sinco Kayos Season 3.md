@@ -1625,3 +1625,6 @@ Sinco grabs the center figures hand
 - Sinco: "Fight me at 100%"
 - Soyak: "Okay...?"
 - Sinco: "I'll give you"
+- Sinco: "1 minute to try and beat me"
+- Sinco: "And nothing else"
+- Sinco: "And nothing else"
