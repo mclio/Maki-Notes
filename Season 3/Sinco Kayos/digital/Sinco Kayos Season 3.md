@@ -950,6 +950,11 @@ Sinco speeds out the HQ
 - Osin flies as fast as he can to New Nation to the best of his ability
 - His vision begins to fade to white again
 
+
 "Festina (Hurry)"
 
+
 - His vision restores and he's at New Nation
+- Osin flies downward
+
+- Vola is near death on the floor
