@@ -1065,7 +1065,7 @@ Sinco speeds out the HQ
 - Vola: "I do miss some of my brothers and sisters from there"
 - Vola: "I think us originals, me, Sinco, Anger-Fuel."
 - Vola: "We need a unique label, so people know we're the original super-humans"
-- 
+- Tirok: "How about emerald-borne?"
 
 - Suddenly the machine screen display lights up as an audio plays
 
