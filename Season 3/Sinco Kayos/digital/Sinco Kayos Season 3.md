@@ -1307,9 +1307,11 @@ Sinco speeds out the HQ
 - He threw Tirok away and screamed in agony
 
 - Blue particles fly into Soyak
+- Soyak begins to heal
 
 - Soyak (Frustrated and Surprised): "They beat them?"
-- Soyak (Frustrated and Surprised): "They beat them?"
+- Soyak (Frustrated): "Dammit!"
+- Soyak (Frustrated): "Dammit!"
 
 # Part 109 (WIP)
 
