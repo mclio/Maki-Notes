@@ -960,4 +960,7 @@ Sinco speeds out the HQ
 - Osin enters the headquarters
 - It's a mess, a battle clearly went down
 - The impetum tube with Sincos body is missing
-- 
+
+- Osin runs to the Messerec and tries to activate it
+- It's still operational
+- Os
