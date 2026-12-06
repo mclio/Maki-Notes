@@ -1630,3 +1630,9 @@ Sinco grabs the center figures hand
 - Sinco: "While I 'attempt' to dodge you"
 - Soyak (nettled): "The catch?"
 - Sinco: "If you fail you die"
+- Sinco: "Aren't you supposed to be smart enough to figure that out?"
+- Soyak: "..."
+
+- Sinco: "..."
+
+- Soyak: "..."
