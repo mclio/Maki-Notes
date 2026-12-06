@@ -1528,4 +1528,8 @@ Sinco grabs the center figures hand
 - Sinco teleports in front of Soyak
 
 - Sinco: "You've gotten more powerful"
-- Sinco: "And yet"
+- Sinco: "And yet you're weaker at the same time"
+- Soyak: "Shut up"
+
+- Soyak jumps upward
+- 
