@@ -1659,4 +1659,8 @@ Sinco grabs the center figures hand
 - Sinco: "Uhhhh"
 - Sinco: "Actually I got nothing for that"
 
-- Kayos 
+- Kayos slaps Sinco to the ground
+
+# Part 114
+
+# Part 115
