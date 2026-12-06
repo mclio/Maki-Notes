@@ -1265,7 +1265,10 @@ Sinco speeds out the HQ
 - Vola: "That seems like something a weaker fighter would do"
 - Soyak B: "..."
 - Soyak A: "..."
-- Soyak
+- Soyak B: "You know..."
+- Soyak A: "The funny part is"
+- Soyak B: "We know your playing us"
+- 
 
 - Osin + Vola beat the Soyak clones
 
