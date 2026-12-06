@@ -1,4 +1,5 @@
 #season3 #sinco #sincoau #kayos
 
 BSSC
-BC
+BCE - Before Common Era
+CE - Common
