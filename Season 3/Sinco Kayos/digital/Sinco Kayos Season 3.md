@@ -1571,4 +1571,6 @@ Sinco grabs the center figures hand
 - Sinco points to the Shafen in his chest
 
 - Sinco: "This little thingy"
-- Sinco: "Your masters brothers"
+- Sinco: "Your masters brothers have brought this to me"
+- Sinco: "To label me as one of them"
+- Sinco: "To label m
