@@ -993,3 +993,6 @@ Sinco speeds out the HQ
 - He cannot waste this
 
 # Part 103
+
+- Osin charges at Soyak
+- Osin performs a feint on Soyak
