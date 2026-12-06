@@ -1544,4 +1544,8 @@ Sinco grabs the center figures hand
 - Soyaks face scrunches
 
 - Sinco: "I'm going to assume he refers to the power I stole from him"
-- Sinco: "If he"
+- Sinco: "If he wants it back I do have to say that's too bad"
+- Sinco: "But I'll let him see it"
+- Soyak: "What?"
+
+- Sinco 
