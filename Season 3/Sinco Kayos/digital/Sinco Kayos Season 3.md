@@ -1239,6 +1239,8 @@ Sinco speeds out the HQ
 - Soyak A grabs Osin on the way down
 - Soyak A spins around and high speeds and throws Osin to the ground
 
+- The impact shak
+
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
 - Osin gets absolutely beat for a bit and needs to heal with a bien pill
