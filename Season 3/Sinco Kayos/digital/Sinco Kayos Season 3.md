@@ -1217,9 +1217,9 @@ Sinco speeds out the HQ
 - Happening during Part 106
 
 - Osin charges at one of the Soyak clones (Soyak A)
-- The other teleports behind him and kicks him in the groin
-- Osin tries to kick the clone behind him
-- An energy blast gets fired at Osin from the clone in front of him
+- The other (Soyak B) teleports behind him and kicks him in the groin
+- Osin tries to kick Soyak B
+- An energy blast gets fired at Osin from Soyak A
 
 - Vola speeds behind the Soyak clone that kicked Osin
 
