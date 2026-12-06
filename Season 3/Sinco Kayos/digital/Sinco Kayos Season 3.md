@@ -1217,7 +1217,9 @@ Sinco speeds out the HQ
 - Happening during Part 106
 
 - Osin charges at one of the Soyak clones
-- The other teleports behind him and 
+- The other teleports behind him and kicks him in the groin
+- Osin tries to kick the clone behind him
+- Osin gets 
 
 - Osin + Vola vs Soyak clones
 - Vola discovers they can sense energy
