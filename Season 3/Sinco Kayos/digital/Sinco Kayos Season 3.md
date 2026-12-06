@@ -1650,4 +1650,5 @@ Sinco grabs the center figures hand
 - Soyak finishes
 - Soyak explodes
 
-- Blue sparkles fly around the explosion and then 
+- Blue sparkles fly around the explosion and then all fly straight into the center
+- Kayos emerges from the smoke, slowly gr
