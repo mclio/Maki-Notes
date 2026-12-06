@@ -1720,6 +1720,8 @@ Sinco grabs the center figures hand
 - A small pause
 
 - Vola (telepathically): "10 seconds"
-- Sinco ()
+- Sinco (telepathically): "Bet"
+
+- Kayos lifts both his hands upward and SLAMS th
 
 # Part 115
