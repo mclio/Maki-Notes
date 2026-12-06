@@ -1103,6 +1103,8 @@ Sinco speeds out the HQ
 - Tirok: "You do know this is slowing me down right?"
 - Vola: "Fine by me"
 - Vola: "I don't wanna rush into it"
+- Vola: "I dunno if I have enough energy to sustain my light form"
+- Tirok: "Just use Kayos Spark"
 
 # Part 106
 
