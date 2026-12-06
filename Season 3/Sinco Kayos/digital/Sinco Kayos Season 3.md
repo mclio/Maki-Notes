@@ -1536,4 +1536,9 @@ Sinco grabs the center figures hand
 - The ground around and below Sinco closes in on him
 - Sinco flies out of it effortlessly
 
-- Sinco: "I don't know "
+- Sinco: "I don't know how long I've been out"
+- Sinco: "But if I remember"
+- Sinco: "You said I had something that belongs to Kayos"
+- Sinco: "Yes?"
+
+- Sa
