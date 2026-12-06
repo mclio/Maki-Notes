@@ -1233,7 +1233,8 @@ Sinco speeds out the HQ
 - Osin charges at Soyak B and gets hit with a massive blob of water
 - Osin's falling to the ground
 - Vola catches him
-- Soyak B teleports be
+- Soyak B teleports behind them
+- Soyak B
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
