@@ -1122,7 +1122,10 @@ Sinco speeds out the HQ
 - Vola: "Who knows"
 
 - The Earth shakes
-- 
+- The river 
+
+- Tirok: "We're close"
+- Vola: "I know
 
 # Part 106
 
