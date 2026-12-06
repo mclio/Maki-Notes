@@ -906,8 +906,6 @@ Sinco speeds out the HQ
 - The emeralds
 - That's it
 
-# Part 101
-
 - Osin looks around for a shape similar to the Kayos Emeralds
 - He finds it almost immediately
 
@@ -917,7 +915,9 @@ Sinco speeds out the HQ
 - Osin grabs it and finds where Earth is relative to him in the sky
 - Osin transforms into his Kayos Spark form and flies off to Earth
 
-- He flies straight to the planet
+# Part 101
+
+- He flies straight onto Earth
 - He enters the atmosphere quickly
 - He tries to fly himself to The Order Bringers HQ
 - His vision begins to fade to white again
