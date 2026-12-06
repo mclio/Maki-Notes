@@ -1442,4 +1442,5 @@ Sinco speeds out the HQ
 
 # Part 110 
 
-- Vola has grabbed a bien
+- Vola has grabbed a bien pill for Osin and Sinco
+- Vola and Osin
