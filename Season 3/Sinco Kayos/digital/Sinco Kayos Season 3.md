@@ -1148,7 +1148,9 @@ Sinco speeds out the HQ
 - Tirok gets shot down
 
 - Soyak: "No"
-- Soyak: "You will no"
+- Soyak: "You will not"
+- Soyak: "I will kill each and every one of you now"
+- Soyak: "You will be feasts to grow "
 
 # Part 107
 
