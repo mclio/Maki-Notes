@@ -1041,6 +1041,8 @@ Sinco speeds out the HQ
 - Sincos body was brought with them, though outside the tube
 - They're both hurt, Vola especially
 
+- Tirok is working on
+
 - Tirok: "I should've grabbed some bien"
 - Vola: "We were in a rush"
 - Vola: "It's fine"
