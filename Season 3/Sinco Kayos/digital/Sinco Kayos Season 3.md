@@ -1239,4 +1239,4 @@ Sinco speeds out the HQ
 
 - Sinco vs Kayos
 - Sinco transforms into Kayos Spark
-- Sinco ascends the Kayos Spark form at the end
+- Sinco ascends the Kayos Spark form at the end and re-activating his original Kayos Form but now with a high
