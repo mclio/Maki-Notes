@@ -12,4 +12,4 @@ AKA - After Kayos Attack
 ## Timeline
 
 54113 BSSC - Birth of Kayos
-4550000000 BCE
+0 ASSC - Kayos Solar System Created
