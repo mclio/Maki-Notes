@@ -1757,4 +1757,8 @@ Sinco grabs the center figures hand
 
 - Sinco: "What?"
 
-- Tirok lifts an arm and a holographic display of Sinco 
+- Tirok lifts an arm and a holographic display of Sinco in his new base form appears
+
+- Sinco: "Woah"
+- Sinco: "That's awesome"
+- Osin: "I'm jealous"
