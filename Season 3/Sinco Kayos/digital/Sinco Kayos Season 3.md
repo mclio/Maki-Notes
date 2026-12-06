@@ -1248,8 +1248,9 @@ Sinco speeds out the HQ
 - Both Soyaks fire their beams at each other and cannot teleport away
 - Vola fires their own energy beam and both of them
 
-- Vola: "You're both not as strong as Soyak was when uncloned"
+- Vola: "You're both not as strong as Soyak wasn't cloned"
 - Vola: "You're not clones..."
+- Vola: "You're a multiform"
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
