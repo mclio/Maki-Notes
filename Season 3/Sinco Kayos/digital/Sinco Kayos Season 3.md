@@ -1013,4 +1013,6 @@ Sinco speeds out the HQ
 - Soyak tries to stab his rock pole into Osin
 - Osin phases through it and flies upward
 
-- Soyak and Osin stare 
+- Soyak and Osin stare at each other
+
+- Osin 
