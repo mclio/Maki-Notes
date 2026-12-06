@@ -1612,3 +1612,9 @@ Sinco grabs the center figures hand
 - Soyak: "And battles you?"
 
 - Sinco: "I'm stopping you"
+
+- Soyak growls
+
+- Sinco: "How's this"
+
+- Sinco 
