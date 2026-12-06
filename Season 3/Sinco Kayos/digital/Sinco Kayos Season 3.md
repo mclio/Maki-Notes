@@ -1548,6 +1548,8 @@ Sinco grabs the center figures hand
 - Sinco: "But I'll let him see it"
 - Soyak: "What?"
 
+# Part 112
+
 - Sinco transforms into his Kayos Spark Form
 
 - Sinco: "As you know, this is my Kayos Spark Form"
