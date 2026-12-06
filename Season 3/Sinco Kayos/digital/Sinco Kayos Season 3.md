@@ -1060,7 +1060,8 @@ Sinco speeds out the HQ
 
 - The machine turns off
 - Something inside begins to smoke
-- One of Tiroks hands 
+- One of Tiroks hands transforms into a hose
+- Tirok extinguishes the f
 
 # Part 105
 
