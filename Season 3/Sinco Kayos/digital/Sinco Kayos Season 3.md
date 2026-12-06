@@ -1368,6 +1368,10 @@ Sinco speeds out the HQ
 - Osin throws a bien pill at Vola
 - Vola eats it
 
+- Osin charges at Soyak
+- Tirok joins
+- 
+
 # Part 109 (WIP)
 
 - Sinco revived
