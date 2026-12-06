@@ -885,6 +885,7 @@ Sinco speeds out the HQ
 
 - And now Osin is on Mars
 
-- Osin (internally) : "The shape of the objects that helped bring you to this point"
+- Osin (internally): "The shape of the objects that helped bring you to this point"
+- Osin (internally): "The fuck is that?"
 
 # Part 100
