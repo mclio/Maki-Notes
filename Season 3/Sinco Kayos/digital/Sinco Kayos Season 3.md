@@ -1042,6 +1042,8 @@ Sinco speeds out the HQ
 - They're both hurt, Vola especially
 
 - Tirok: "I should've grabbed some bien"
+- Vola: "We were in a rush"
+- Vola: "It's fine"
 
 # Part 105
 
