@@ -1681,6 +1681,7 @@ Sinco grabs the center figures hand
 
 - Kayos flies straight into Sinco
 - Sinco stays still
+	- Well not really
 - Kayos gets split in half
 - Kayos reconstructs himself
 
