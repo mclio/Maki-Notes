@@ -1407,7 +1407,7 @@ Sinco speeds out the HQ
 
 - Osin flies high in the sky
 - Soyak follows
-- 
+- Osin 
 
 - Sinco revived
 - Sinco vs Soyak
