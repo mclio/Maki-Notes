@@ -1443,3 +1443,5 @@ Sinco speeds out the HQ
 # Part 110 
 
 "Expergiscere Sinco (Awaken Sinco)"
+
+"Tempus est hoc finire (It is time to end this)"
