@@ -859,6 +859,7 @@ Sinco speeds out the HQ
 - No air means no friction so nothing to slow him down
 - But no slowing down means no stopping
 
-- Osin 
+- Osin begins to orbit the sun rapidly
+- 
 
 # Part 100
