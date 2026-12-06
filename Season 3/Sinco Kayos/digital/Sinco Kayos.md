@@ -1789,7 +1789,6 @@ And nothing else
 - Sinco: "Yeah"  
 - Sinco: "We won"
 
-#season3 #sinco #sincoau #kayos
 # Part 78
 
 - May 8th, 1 AKA (After Kayos Attack)
