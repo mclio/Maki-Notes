@@ -1276,7 +1276,10 @@ Sinco speeds out the HQ
 
 - They charge
 - and charge
-- and cha
+- and charge
+- and charge
+
+- Vola notices that Osin's
 
 # Part 108 (WIP)
 
