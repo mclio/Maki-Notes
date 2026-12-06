@@ -1303,8 +1303,10 @@ Sinco speeds out the HQ
 
 - Right after Part 106, present moment
 
-- Soyak gets blasted straight in the face
-- Soyak throws Tirok away and begins to scream in agony
+- Soyak got blasted straight in the face
+- He threw Tirok away and screamed in agony
+
+- Blue particles fly into Soyak
 
 # Part 109 (WIP)
 
