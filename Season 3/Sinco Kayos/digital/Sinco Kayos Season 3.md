@@ -1749,4 +1749,5 @@ Sinco grabs the center figures hand
 - Sinco: "Their words, not mine"
 - Vola: "What the fuck happened?"
 - Sinco: "It couldn't keep up"
-- Osin: ""
+
+- Sinco reverts to base form, the sp
