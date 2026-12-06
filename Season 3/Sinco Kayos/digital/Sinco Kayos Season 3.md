@@ -1186,4 +1186,5 @@ Sinco speeds out the HQ
 - Tirok begins to fall but recomposes and flies up
 - Soyak regenerates the sliced arm
 
-- Tirok: ""
+- Tirok: "Oh come on"
+- Soyak: "Now you know how I feel with those damn missikes"
