@@ -1428,6 +1428,8 @@ Sinco speeds out the HQ
 - Vola puts the Shafen inside the hole in Sincos chest
 - Soyak appears behind Vola
 
+- Vola (grumbling): "Should've fucking asked the stupid thing how th"
+
 # Part 110 (WIP)
 
 - Sinco vs Kayos
