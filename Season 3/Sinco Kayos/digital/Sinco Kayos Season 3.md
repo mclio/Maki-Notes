@@ -1707,8 +1707,8 @@ Sinco grabs the center figures hand
 
 - Sinco teleports in front of Kayos
 - Kayos just entered Earths atmosphere
-
-
+- Kayos punches Sinco into the ocean
+- Kayos flies straight i
 
 
 # Part 115
