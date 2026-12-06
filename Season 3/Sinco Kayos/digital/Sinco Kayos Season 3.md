@@ -1217,7 +1217,7 @@ Sinco speeds out the HQ
 - Osin + Vola vs Soyak clones
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
-- Osin gets absolutely 
+- Osin gets absolutely beat for a bit and needs to heal with a bien pill
 - Osin + Vola beat the Soyak clones
 - Osin improves Kayos Spark Form
 
@@ -1226,3 +1226,7 @@ Sinco speeds out the HQ
 - Osin + Vola + Tirok vs Soyak
 - Tirok keeps trying to get the Shafen and bring it to Sinco
 - Vola ends up getting the Shafen into Sincos chest at the end via the Light Form
+
+# Part 109
+
+- Sinco 
