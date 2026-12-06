@@ -1573,4 +1573,7 @@ Sinco grabs the center figures hand
 - Sinco: "This little thingy"
 - Sinco: "Your masters brothers have brought this to me"
 - Sinco: "To label me as one of them"
-- Sinco: "To label m
+- Sinco: "To label me as a Chaos God"
+- Soyak: "And I'm here to stop that"
+- Sinco: "Unless you have transformations"
+- Sinco: "Or unless yo"
