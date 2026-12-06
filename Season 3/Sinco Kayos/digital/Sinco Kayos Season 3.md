@@ -1054,7 +1054,10 @@ Sinco speeds out the HQ
 - Tirok: "In theory it should be up"
 - Tirok: "But we'll have no idea unless a message gets received"
 
-- Tirok and Vola sit down in the buk
+- Tirok and Vola sit down in the bunker
+- Just being as calm as they can be
+
+- Vola: ""
 
 - Suddenly the machine screen display lights up as an audio plays
 
