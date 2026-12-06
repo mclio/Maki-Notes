@@ -1155,6 +1155,8 @@ Sinco speeds out the HQ
 - Osin hands Vola a bien pill
 
 - Osin: "Lets end this"
+- Soyak: "You may try"
+- Soyak: "And you will die trying"
 
 # Part 107
 
