@@ -1674,6 +1674,9 @@ Sinco grabs the center figures hand
 
 - Sinco teleports behind Kayos before collision
 - Kayos attempts several swings on Sinco
-- Sinco evades each one while 
+- Sinco evades each one while performing dramatic poses
+
+- Kayos kicks Sinco into spaces
+- Sinco 
 
 # Part 115
