@@ -1656,4 +1656,7 @@ Sinco grabs the center figures hand
 
 - Sinco: "I kinda hoped you'd wait dude"
 - Kayos: "And I hoped you'd died"
-- Sinco: ""
+- Sinco: "Uhhhh"
+- Sinco: "Actually I got nothing for that"
+
+- Kayos 
