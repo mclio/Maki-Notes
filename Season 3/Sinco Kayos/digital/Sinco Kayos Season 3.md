@@ -1598,3 +1598,4 @@ Sinco grabs the center figures hand
 - Sinco: "I can do so much more"
 - Sinco: "It's practically a freshened up Kayos Form I'm in now!"
 - Sinco: "Except more powerful"
+- Sinco: "If I had to give an estim"

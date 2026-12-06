@@ -9,7 +9,7 @@ like outside them.
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-06 | 2887 | 680 | 2207 |
+| 2026-12-06 | 2888 | 681 | 2207 |
 | 2026-12-05 | 5511 | 648 | 4863 |
 | 2026-12-04 | 8818 | 70 | 8748 |
 | 2026-11-29 | 933 | 866 | 67 |
@@ -22,7 +22,7 @@ like outside them.
 
 | Date | Note | Added | Deleted | Net |
 | --- | --- | ---: | ---: | ---: |
-| 2026-12-06 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md | 2887 | 680 | 2207 |
+| 2026-12-06 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md | 2888 | 681 | 2207 |
 | 2026-12-05 | Season 3/Sinco Kayos/digital/Sinco Kayos Season 3.md | 5505 | 648 | 4857 |
 | 2026-12-05 | Season 3/Sinco Kayos/digital/Sinco Kayos.md | 6 | 0 | 6 |
 | 2026-12-04 | Season 3/Sinco Kayos/Sinco Kayos.md | 9 | 4 | 5 |
