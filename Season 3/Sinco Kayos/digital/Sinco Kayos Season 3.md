@@ -858,6 +858,7 @@ Sinco speeds out the HQ
 - If anything he's faster then on Earth
 - No air means no friction so nothing to slow him down
 - But no slowing down means no stopping
-- Osin 
+
+- 
 
 # Part 100
