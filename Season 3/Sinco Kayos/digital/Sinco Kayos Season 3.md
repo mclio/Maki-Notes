@@ -1407,11 +1407,14 @@ Sinco speeds out the HQ
 
 - Osin flies high in the sky
 - Soyak follows
+
 - Osin hides in the clouds
 - Soyak flies slowly through the sky destroying cloud after cloud without lifting anything
 - Osin flies back down toward Sincos body
+- Soyak teleports in front of him
+- Soyak kicks Osin in the groin and throws him where Tirok and Vola are
 
-- 
+-
 
 - Sinco revived
 - Sinco vs Soyak
