@@ -1295,7 +1295,7 @@ Sinco speeds out the HQ
 - Vola powers up to their max
 - The Soyaks are destroyed by the beam
 
-- Blue p
+- Blue particles begin to fly in the direction of Tirok and 
 
 # Part 108 (WIP)
 
@@ -1317,4 +1317,4 @@ Sinco speeds out the HQ
 - Sinco transforms into Kayos Spark
 - Sinco turns into his Kayos Form but with a higher multiplier (100x total) : Angel Form (Cause of the wings and because it's different enough)
 - Sinco wins
-- Kayos is
+- Kayos is dead
