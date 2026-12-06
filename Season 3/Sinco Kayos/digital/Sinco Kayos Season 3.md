@@ -1134,6 +1134,7 @@ Sinco speeds out the HQ
 - Osin lays on the ground panting
 
 - Tirok and Vola arrive shortly after
+- Tirok places Sincos body on the floor
 
 - Tirok: "Where's this Mars thingy?"
 - Osin: "...HQ"
@@ -1143,7 +1144,8 @@ Sinco speeds out the HQ
 
 - Tirok: "I'll go get it"
 
-- Tirok begins
+- Tirok begins to fly towards HQ
+- Tirok gets shock 
 
 # Part 107
 
