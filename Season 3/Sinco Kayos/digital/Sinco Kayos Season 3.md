@@ -1039,8 +1039,9 @@ Sinco speeds out the HQ
 
 - In Murefu, Tirok and Vola are hiding in an underground bunker
 - Sincos body was brought with them, though outside the tube
+- They're both hurt, Vola especally
 
-- 
+- Tirok: ""
 
 # Part 105
 
