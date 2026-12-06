@@ -889,3 +889,5 @@ Sinco speeds out the HQ
 - Osin (internally): "The fuck is that?"
 
 # Part 100
+
+- Osin walks on Mars 
