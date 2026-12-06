@@ -1239,4 +1239,4 @@ Sinco speeds out the HQ
 
 - Sinco vs Kayos
 - Sinco transforms into Kayos Spark
-- Sinco turns into his Kayos Form but with a 
+- Sinco turns into his Kayos Form but with a (100x)
