@@ -1085,7 +1085,9 @@ Sinco speeds out the HQ
 - Tiroks hand transforms back into a hand
 
 - Tirok: "Welp"
-- Tirok: "I told you setting it up would b"
+- Tirok: "I win the bet"
+- Vola: "Fuck off"
+- Vola: "No ones been to space in 39 "
 
 # Part 105
 
