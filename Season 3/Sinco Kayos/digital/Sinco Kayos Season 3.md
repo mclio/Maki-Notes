@@ -1311,7 +1311,7 @@ Sinco speeds out the HQ
 
 - Soyak (Frustrated and Surprised): "They beat them?"
 - Soyak (Frustrated): "Dammit!"
-- Soyak (Frustrated): "Dammit!"
+- Soyak (Frustrated Whisper): "Why am I not back at my full power?"
 
 # Part 109 (WIP)
 
