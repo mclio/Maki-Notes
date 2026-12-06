@@ -1648,4 +1648,6 @@ Sinco grabs the center figures hand
 - Sinco: "?"
 
 - Soyak finishes
-- 
+- Soyak explodes
+
+- Blue sparkles fly around the explosion and then 
