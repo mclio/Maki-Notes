@@ -1228,7 +1228,7 @@ Sinco speeds out the HQ
 - The Soyaks teleported behind Vola
 
 - Osin tackles Soyak B
-- Osin headb
+- Osin headbutts him and tossed him u
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
