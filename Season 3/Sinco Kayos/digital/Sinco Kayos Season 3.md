@@ -1731,7 +1731,10 @@ Sinco grabs the center figures hand
 
 - Sinco punches Kayos with all his strength
 - Kayos blows up
-- A wave of energy flies throughout the entire Earth tw
-- 
+- A wave of energy flies throughout the entire Earth twice before it dissipates
+
+- Sinco: "Nice"
 
 # Part 115
+
+- Sinco teleports in front of 
