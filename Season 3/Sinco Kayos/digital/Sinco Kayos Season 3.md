@@ -1009,4 +1009,4 @@ Sinco speeds out the HQ
 - Osin kicks Soyak in the back and flies into the way of Soyak flying down
 - Osin grabs Soyak and kicks him in the groin HARD, 3 times
 - Soyak teleports behind Osin
-- Soyak 
+- A chunk of ground flies to Soyak that forms into a spe
