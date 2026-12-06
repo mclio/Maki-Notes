@@ -955,8 +955,6 @@ Sinco speeds out the HQ
 
 
 - His vision restores and he's at New Nation
-- Osin flies downward
-
-- Vola is near death on the floor
-- Tirok is nowhere to be seen
-- Osin enters the headqua
+- Osin flies downward once he sees the Order Bringers HQ
+- No one seems
+- Osin enters the headquarters
