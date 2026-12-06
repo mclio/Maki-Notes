@@ -968,4 +968,7 @@ Sinco speeds out the HQ
 
 - Osin marks the recording complete and sends it
 - Osin runs into the lab and finds the bien pill container
-- Osin grabs 10, he's probably going to need every bit of health and energy he can get
+- Osin grabs 10 and pockets them
+	- He's going to need every bit of health and energy he can get
+
+- Osin runs to his room and hides the Shaber
