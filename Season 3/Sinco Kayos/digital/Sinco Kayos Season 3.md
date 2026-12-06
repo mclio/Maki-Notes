@@ -1505,4 +1505,6 @@ Sinco grabs the center figures hand
 - Sinco: "Are you?"
 - Sinco: "Like your enslaver before you?"
 - Sinco: "What will you get out of this?"
-- Sinco: "Kayos will just destroy the entire solar "
+- Sinco: "Kayos will just destroy the entire solar system we live in"
+- Sinco: "You get nothing"
+- Soyak: "Fine by me"
