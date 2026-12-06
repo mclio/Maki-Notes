@@ -23,6 +23,7 @@ AKA - After Kayos Attack
 - Kayos lost and was trapped in the KE
 - Kayos' Shafen was buried on Mars
 
+-6001
 -7974
 
 1973 ME / 0 ASG - The first Super-Human / sui generis was created
