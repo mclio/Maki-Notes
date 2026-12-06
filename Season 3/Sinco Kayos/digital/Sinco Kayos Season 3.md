@@ -1685,9 +1685,10 @@ Sinco grabs the center figures hand
 
 - Kayos reconstructs himself
 - Kayos kicks Sinco at the Sun
-- Kayos teleports to the otherside
+- Kayos teleports to the other side of the Sun
 - Sinco flies through the sun
 - Kayos kicks Sinco upward
 - Kayos teleports to somewhere in Sincos path
+- Kayos kicks Sinco to 
 
 # Part 115
