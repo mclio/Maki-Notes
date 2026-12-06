@@ -1004,4 +1004,5 @@ Sinco speeds out the HQ
 
 - Soyak teleports behind Osin, livid
 
-- Soyak double-hammer fists
+- Soyak double-hammer fists Osin to the ground
+- Osin flies back 
