@@ -1194,4 +1194,6 @@ Sinco speeds out the HQ
 
 - Soyak: "NO!!"
 
-- Soyak charges straight for Tirok
+- Soyak charges straight at Tirok
+- They both hit the ground
+- Tiroks hands transform to
