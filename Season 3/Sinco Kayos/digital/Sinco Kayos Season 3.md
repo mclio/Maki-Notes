@@ -1279,7 +1279,12 @@ Sinco speeds out the HQ
 - and charge
 - and charge
 
-- Vola notices that Osin's
+- Vola notices that Osin's up again
+	- Osin was badly beat and needed to eat a bien pill
+
+- Vola fires their attack
+- The Soyaks do the same
+
 
 # Part 108 (WIP)
 
