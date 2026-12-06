@@ -1176,7 +1176,8 @@ Sinco speeds out the HQ
 - Soyak: "TIROK!!"
 - Soyak: "WHERE ARE YOU!?"
 
-- 
+- Soyak begins to fire energy blasts at the tech in the HQ
+
 
 # Part 107
 
