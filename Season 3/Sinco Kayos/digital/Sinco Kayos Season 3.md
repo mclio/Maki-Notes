@@ -945,4 +945,6 @@ Sinco speeds out the HQ
 
 - Osin reappears behind Soyak
 - Osin kicks Soyak in the groin, HARD
-- Osin fires an energy blast straight 
+- Osin fires an energy blast straight at Soyak
+
+- Osin flies as fast as he can to New Nation to the best of his ability
