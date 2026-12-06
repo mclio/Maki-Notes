@@ -1699,9 +1699,11 @@ Sinco grabs the center figures hand
 
 - Sinco: "Yo T!"
 - Sinco: "How long it been since Kayos turned giant?"
-- Tirok: "30 seconds"
+- Tirok: "...30... 30 seconds"
 - Sinco: "Could ya tell me when 30 more pass?"
 - Tirok: "I can..."
-- Tirok: "I can t"
+- Tirok: "I can try?"
+- Sinco: "Thanks bud!"
+
 
 # Part 115
