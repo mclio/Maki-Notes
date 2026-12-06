@@ -1035,7 +1035,7 @@ Sinco speeds out the HQ
 
 # Part 104
 
-- Takes place during Part 102
+- Takes place during Late Part 102 and Early Part 103
 
 - In Murefu, Tirok and Vola are hiding in an underground bunker
 - Sincos body was brought with them, though outside the tube
@@ -1048,9 +1048,9 @@ Sinco speeds out the HQ
 - Vola: "It's fine"
 - Tirok: "Meh"
 
-# Part 105
+- Tirok finished up on som
 
-- Takes place during Part 103
+# Part 105
 
 - 
 
