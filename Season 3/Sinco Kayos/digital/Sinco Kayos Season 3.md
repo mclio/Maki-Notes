@@ -1542,3 +1542,6 @@ Sinco grabs the center figures hand
 - Sinco: "Yes?"
 
 - Soyaks face scrunches
+
+- Sinco: "I'm going to assume he refers to the power I stole from him"
+- Sinco: "If he"
