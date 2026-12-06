@@ -1643,4 +1643,5 @@ Sinco grabs the center figures hand
 
 - Soyak: "Watch this"
 
-- Soyak 
+- Soyak performs the Kayos Emerald Ritual
+- Instead of firing an energy blast at the emeralds however
