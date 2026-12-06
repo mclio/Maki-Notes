@@ -1017,6 +1017,6 @@ Sinco speeds out the HQ
 
 - Soyak teleports in front of Osin and performs a feint
 - Osin spins upward
-- Soyak opens his mouth and out comes flame
+- Soyak opens his mouth and out comes a massive fire that approached Osin rapidly
 - Osin uncurls from his spin ball and flies around Soyak
 - Soyak fires ice 
