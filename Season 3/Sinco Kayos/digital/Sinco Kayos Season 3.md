@@ -1228,7 +1228,7 @@ Sinco speeds out the HQ
 - The Soyaks teleported behind Vola
 
 - Osin tackles Soyak B
-- Vola and Soyak A engage in hand-to-hand (Vola)
+- Vola and Soyak A engage in partial hand-to-hand (Vola's winning)
 - Osin headbutts Soyak B and tosses him up
 - Osin charges at Soyak B and gets hit with a massive blob of water
 - Osin's falling to the ground
