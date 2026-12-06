@@ -1581,4 +1581,6 @@ Sinco grabs the center figures hand
 - Sinco: "Anyway"
 - Sinco: "Alongside healing me, this thingy has granted me more"
 
-- Sinco begins to transform once mor
+- Sinco begins to transform once more
+- A golden glow surrounds him
+- His Kayos Form wings return, more fluffy, more long, and more sp
