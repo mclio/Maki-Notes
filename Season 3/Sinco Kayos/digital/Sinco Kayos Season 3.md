@@ -944,4 +944,5 @@ Sinco speeds out the HQ
 - Osin disappears from Soyaks sight
 
 - Osin reappears behind Soyak
-- Osin kicks Soyak in the gr
+- Osin kicks Soyak in the groin, HARD
+- Osin fires an energy blast straight 
