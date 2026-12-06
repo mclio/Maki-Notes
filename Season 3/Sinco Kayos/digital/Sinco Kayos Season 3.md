@@ -1072,8 +1072,8 @@ Sinco speeds out the HQ
 - Tirok: "polleo super humans"
 - Vola: "What about Alpha Supers"
 - Tirok: "If you wanted to stroke whatever ego you have then sure"
-- Vola: ""
 
+- Vola was about to give a rebuttle
 - Suddenly the machine screen display lights up as an audio plays
 
 - Osin: "I've returned"
