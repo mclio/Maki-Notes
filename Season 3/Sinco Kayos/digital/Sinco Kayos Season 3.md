@@ -1568,4 +1568,7 @@ Sinco grabs the center figures hand
 - Soyak: "!?"
 - Sinco: "You wanna know how?"
 
-- Sinco points
+- Sinco points to the Shafen in his chest
+
+- Sinco: "This little thingy"
+- Sinco: "Your masters brothers"
