@@ -1224,4 +1224,4 @@ Sinco speeds out the HQ
 
 - Osin + Vola + Tirok vs Soyak
 - Tirok keeps trying to get the Shafen and bring it to Sinco
-- Vola ends up getting the Shafen into Sincos chest at the end
+- Vola ends up getting the Shafen into Sincos chest at the end via the Light Form
