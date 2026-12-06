@@ -901,4 +901,9 @@ Sinco speeds out the HQ
 - They ended up being ambushed by The Trump Card Duo
 - He worked with Anger-Fuel, Volatile, and Sinco to beat The Trump Card Duo
 - And in the end they were all about to die
-- But then Osin used the Kay
+- But then Osin used the Kayos Emerald Ritual on the emeralds
+
+- The emeralds
+- That's it
+
+- 
