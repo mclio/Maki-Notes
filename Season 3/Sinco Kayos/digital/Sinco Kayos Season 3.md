@@ -1152,7 +1152,9 @@ Sinco speeds out the HQ
 - Soyak: "I will kill each and every one of you now"
 - Soyak: "You will be feasts to grow me in strength and grant my master power"
 
-- Osin 
+- Osin hands Vola a bien pill
+
+- Osin: "Lets end this"
 
 # Part 107
 
