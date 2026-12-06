@@ -1393,7 +1393,9 @@ Sinco speeds out the HQ
 - Soyak sees Vola flying away
 - Soyak telekinetically grabs both Osin and Tirok and tosses them at Vola
 
-- Vola sees Osin and Tirok flying at hi
+- Vola sees Osin and Tirok get thrown at them
+- Vola grabs Osin
+- Tirok recomposed and is flying 
 
 - Sinco revived
 - Sinco vs Soyak
