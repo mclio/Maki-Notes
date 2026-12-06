@@ -1,6 +1,6 @@
 #season3 #sinco #sincoau #kayos
 
-## 
+## Dating 
 
 BSSC - Before Solar System Creation
 BCE - Before Common Era
