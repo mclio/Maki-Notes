@@ -11,4 +11,5 @@
 ## Google Docs
 
 [Sinco Kayos Season 1](https://docs.google.com/document/d/1nmGSEILC_XFxRIdMsLdz5wqkCV_imWRFblbLGmUDDSQ/edit?usp=sharing)
+[Sinco Kayos Season 2](https://docs.google.com/document/d/1DORr8W740_gEtn1ADaLYzX6ROLgTN2JxYSiL2cKoAHk/edit?usp=sharing)
 
