@@ -3,6 +3,7 @@
 ## Timeline Labels
 
 BSSC - Before Solar System Creation
+ASSC - After Solar System Creation
 BCE - Before Common Era
 CE - Common Era
 ASG - After Sui Generis
