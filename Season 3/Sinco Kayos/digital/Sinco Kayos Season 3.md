@@ -1401,6 +1401,7 @@ Sinco speeds out the HQ
 - Vola charges at Soyak
 - Vola gets thrown to the ground
 - Tirok fires a laser at Soyak
+- It's 
 
 - Sinco revived
 - Sinco vs Soyak
