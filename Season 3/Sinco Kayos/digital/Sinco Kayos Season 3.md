@@ -1062,7 +1062,8 @@ Sinco speeds out the HQ
 - Vola: "The rumors are true"
 - Vola: "If you didn't fit a criteria or seem worthwhile to them they treated you lesser"
 - Vola: "It sucked"
-- Vola: "I do miss some of my brothers and sisters from"
+- Vola: "I do miss some of my brothers and sisters from there"
+- Vola: ""
 
 - Suddenly the machine screen display lights up as an audio plays
 
