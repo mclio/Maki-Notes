@@ -1035,7 +1035,7 @@ Sinco speeds out the HQ
 
 # Part 104
 
-- In Murefu
+- In Murefu, Tirok and Vola are hiding
 
 # Part 105
 
