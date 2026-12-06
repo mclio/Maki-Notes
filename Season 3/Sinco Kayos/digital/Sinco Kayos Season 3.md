@@ -1633,6 +1633,9 @@ Sinco grabs the center figures hand
 - Sinco: "Aren't you supposed to be smart enough to figure that out?"
 - Soyak: "..."
 
-- Sinco: "..."
+- Sinco smiles wide
 
 - Soyak: "..."
+- Soyak: "I've got an idea"
+
+- Soyak eat
