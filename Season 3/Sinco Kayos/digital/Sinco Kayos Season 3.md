@@ -1251,11 +1251,14 @@ Sinco speeds out the HQ
 - Vola: "You're both not as strong as Soyak wasn't cloned"
 - Vola: "You're not clones..."
 - Vola: "You're both just split from him"
+- Vola: "I can sense it"
 
 - The Soyaks teleport in front of Vola at a distance
+- They're a bit ticked off and burnt
 
 - Soyak A: "Good job..."
-- Soyak B: "You figured out a minor detail that doesn't matter in the end"
+- Soyak B: "You figured out a minor detail that doesn't matter in the end..."
+- Soyak A: "We're both "
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
