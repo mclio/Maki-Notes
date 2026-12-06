@@ -1099,7 +1099,7 @@ Sinco speeds out the HQ
 
 - Tirok grabs Sincos body and begins to fly out
 - Vola holds on to Tirok
-- They'r
+- They're all moving slowly to New Nation
 
 - Tirok: "You do know this is slowing me down right?"
 - Vola: "Fine by me"
@@ -1112,7 +1112,7 @@ Sinco speeds out the HQ
 - Tirok: "Actually what is the multiplier for your Light Form?"
 - Tirok: "We never really figured it out"
 - Vola: "Put it on the todo for after all this"
-- Vola: ""
+- Vola: "Lets hope whatever Osin saw and heard was right and that we can bring Sinco b"
 
 # Part 106
 
