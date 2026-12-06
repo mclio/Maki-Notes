@@ -1284,7 +1284,8 @@ Sinco speeds out the HQ
 
 - Vola fires their attack
 - The Soyaks do the same
-
+- The beams clash
+- Vola powers up as much as they can to give eve
 
 # Part 108 (WIP)
 
