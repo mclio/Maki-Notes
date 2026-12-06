@@ -931,3 +931,5 @@ Sinco speeds out the HQ
 - Soyak: "I should've killed you all right away"
 - Soyak: "Oh well,"
 - Soyak: "I'll rectify my mistakes here and now"
+
+- Osin takes of his space suit in a quick blitz of speed
