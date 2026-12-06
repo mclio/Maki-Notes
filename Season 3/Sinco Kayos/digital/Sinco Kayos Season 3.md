@@ -938,4 +938,5 @@ Sinco speeds out the HQ
 
 # Part 102
 
-- Osin eats his other bien pill and 
+- Osin eats his other bien pill
+- Osin, fully recharged
