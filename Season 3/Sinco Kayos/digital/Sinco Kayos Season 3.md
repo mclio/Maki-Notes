@@ -1115,7 +1115,8 @@ Sinco speeds out the HQ
 - Vola: "Lets hope Osin was right and that we can bring Sinco back with this Mars thing"
 - Tirok: "I'm sure he is"
 - Tirok: "He has no reason to lie about it"
-- Tirok: "Unless he suddenly became scitzofrenic "
+- Tirok: "Unless he suddenly became schizophrenic somehow "
+- Tirok: "But even then, why would he come back"
 
 # Part 106
 
