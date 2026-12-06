@@ -906,4 +906,5 @@ Sinco speeds out the HQ
 - The emeralds
 - That's it
 
-- 
+- Osin looks around for a shape similar to the Kayos Emeralds
+- He finds it am
