@@ -933,3 +933,5 @@ Sinco speeds out the HQ
 - Soyak: "I'll rectify my mistakes here and now"
 
 - Osin takes of his space suit in a quick blitz of speed
+
+- Osin: ""
