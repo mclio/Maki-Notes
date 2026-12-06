@@ -1171,7 +1171,9 @@ Sinco speeds out the HQ
 
 - Tirok runs into the HQ
 - He opens a hiding spot up and enters it
-- As it closes he looks at Soyak through a 
+- As it closes he looks at Soyak through a one-way window
+
+- Soyak (To himself): ""
 
 # Part 107
 
