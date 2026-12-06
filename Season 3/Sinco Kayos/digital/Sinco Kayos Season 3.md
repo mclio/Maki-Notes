@@ -1583,4 +1583,7 @@ Sinco grabs the center figures hand
 
 - Sinco begins to transform once more
 - A golden glow surrounds him
-- His Kayos Form wings return, more fluffy, more long, and more sp
+- His Kayos Form wings return, more fluffy, more long, and more spikey
+- His hair spikes up once more excluding his bangs
+- His hair turns golden
+- His eyes
