@@ -1042,7 +1042,7 @@ Sinco speeds out the HQ
 - They're both hurt, Vola especially
 
 - Tirok is working to get a communication system working
-- Their comms devices were either water-damaged or just ended up g
+- Their comms devices were either water-damaged or just ended up getting broken by Sayok
 
 - Tirok: "I should've grabbed some bien for you"
 - Vola: "We were in a rush"
@@ -1053,6 +1053,8 @@ Sinco speeds out the HQ
 
 - Tirok: "In theory it should be up"
 - Tirok: "But we'll have no idea unless a message gets received"
+
+- Suddenly the machine screen display lights up
 
 # Part 105
 
