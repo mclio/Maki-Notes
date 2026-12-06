@@ -1576,4 +1576,7 @@ Sinco grabs the center figures hand
 - Sinco: "To label me as a Chaos God"
 - Soyak: "And I'm here to stop that"
 - Sinco: "Unless you have transformations"
-- Sinco: "Or unless yo"
+- Sinco: "Or unless your master can get his lazy ass into a physical form"
+- Sinco: "You can't"
+- Sinco: "Anyway"
+- Sinco: "Anyway"
