@@ -1164,7 +1164,10 @@ Sinco speeds out the HQ
 - Osin transforms into his Kayos Spark Form
 
 - Osin and Vola charge at Soyak at the same time
-- Soyak creates 2 other clones of himself, 
+- Soyak creates 2 other clones of himself that battle Vola and Osin
+- Soyak goes after Tirok
+
+- 
 
 # Part 106
 
