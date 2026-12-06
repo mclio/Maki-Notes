@@ -21,7 +21,7 @@ AKA - After Kayos Attack
 16030 ASSC - Kayos sealed in the Kayos Emeralds
 - Kayos was in a battle on Mars with his Krether brothers
 - Kayos lost and was trapped in the KE
-- The Shafen was Kayos'
+- Kayos' S
 
 -2974 BME - Kayos sealed
 -7974 ME - Kayos sealed
