@@ -940,4 +940,8 @@ Sinco speeds out the HQ
 
 - Osin eats his other bien pill
 - Osin, fully recharged, charges at Soyak
-- Soyak lifts a hand to 
+- Soyak lifts a hand in reaction
+- Osin disappears from Soyaks sight
+
+- Osin reappears behind Soyak
+- Osin kicks Soyak in the gr
