@@ -999,4 +999,4 @@ Sinco speeds out the HQ
 - Osin releases his rage in a blow to the head that knocks Soyak down for seconds
 - Seconds is enough
 
-- Osin got to charge a powerful energy att
+- Osin got to charge a powerful energy attack 
