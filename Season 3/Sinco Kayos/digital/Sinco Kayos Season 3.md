@@ -1603,3 +1603,6 @@ Sinco grabs the center figures hand
 - Soyak growls
 
 # Part 113
+
+- Soyak: "You're awfully overconfident"
+- Soyak: "Wh"
