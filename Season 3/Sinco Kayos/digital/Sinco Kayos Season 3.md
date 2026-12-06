@@ -1776,4 +1776,12 @@ Sinco grabs the center figures hand
 - Sinco: "Look at this"
 
 - Sinco lifts a hand and out comes fire
-- Then w
+- Then water
+- Then ice
+- Then rocks
+- Then a gust of wind
+
+- Sinco stops
+
+- Osin: "WHY DO YOU GET ALL THE COOL SHIT?"
+- 
