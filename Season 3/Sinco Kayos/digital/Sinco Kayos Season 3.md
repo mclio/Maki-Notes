@@ -1012,3 +1012,5 @@ Sinco speeds out the HQ
 - A chunk of rock from the ground flies to Soyak that forms into a pole
 - Soyak tries to stab his rock pole into Osin
 - Osin phases through it and flies upward
+
+- Soyak and Osin stare 
