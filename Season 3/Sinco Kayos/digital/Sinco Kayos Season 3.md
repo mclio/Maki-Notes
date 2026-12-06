@@ -1513,4 +1513,8 @@ Sinco grabs the center figures hand
 - Soyak teleports behind Sinco
 - Sinco kicks Soyak in the head
 - Sinco grabs Soyaks head and tosses him to the ground
-- Soyak teleports upward
+
+- Soyak teleports into the sky
+- Sinco flies upward
+- They stare at each other
+- Sinco senses 
