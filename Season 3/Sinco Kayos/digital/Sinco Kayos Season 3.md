@@ -995,4 +995,5 @@ Sinco speeds out the HQ
 # Part 103
 
 - Osin charges at Soyak
-- Osin performs a feint on Soyak
+- Osin performs a feint on Soyak pretending to go for the groin again
+- Osin releases his rage in a blow to the head 
