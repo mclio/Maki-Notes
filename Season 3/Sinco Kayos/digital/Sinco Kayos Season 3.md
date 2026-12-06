@@ -1710,7 +1710,8 @@ Sinco grabs the center figures hand
 - Kayos punches Sinco into the ocean
 - Kayos flies straight into it and a the water splits for seconds
 - Kayos punches Sinco several times into the ocean floor
-- As the 
+- As the ocean begins to engulf them Kayos slows
 
+- Sinco (internally & telepathically): 
 
 # Part 115
