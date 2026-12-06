@@ -1684,6 +1684,6 @@ Sinco grabs the center figures hand
 - Kayos gets split in half
 
 - Kayos reconstructs himself
-- 
+- Kayos kicks Sinco at the 
 
 # Part 115
