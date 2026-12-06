@@ -1354,7 +1354,8 @@ Sinco speeds out the HQ
 - Osin gets out the way
 - Soyak gets hit with the missile and the energy blast + the explosion blows up the others
 
-- 
+- Soyak appears behind Vola and kicks them straight to the ground
+- Soyak 
 
 # Part 109 (WIP)
 
