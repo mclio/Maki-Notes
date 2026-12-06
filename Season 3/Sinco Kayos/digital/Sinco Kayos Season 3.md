@@ -1157,8 +1157,9 @@ Sinco speeds out the HQ
 - Osin: "Lets end this"
 - Soyak: "You may try"
 - Soyak: "And you will die trying"
-- Vola: "Fuck off!"
-- Vola: "Just shu"
+- Vola: "Just shut up already!"
+
+- Vola eats the bien pill
 
 # Part 107
 
