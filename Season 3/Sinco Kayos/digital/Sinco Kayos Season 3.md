@@ -1178,7 +1178,8 @@ Sinco speeds out the HQ
 
 - Soyak begins to fire energy blasts randomly in the HQ
 - Tirok begins to move toward Osins room as quiet as he can be
-- 
+- Soyak ends up firing at the entrance to the compartment
+-
 
 # Part 107
 
