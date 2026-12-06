@@ -1315,8 +1315,8 @@ Sinco speeds out the HQ
 
 - Osin and Vola fly in
 - Vola's eating a bien pill
-
-- Tirok 
+- Tirok fires a missile at Soyak again
+- Soyak grabs it a
 
 # Part 109 (WIP)
 
