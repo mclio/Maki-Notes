@@ -1201,5 +1201,7 @@ Sinco speeds out the HQ
 - Soyak receives minimal hinderance and grabs Tirok by the head, bringing him close
 
 - Tirok: "Aren't you supposed to have telekinesis?"
-- Tirok: "You're getting awfully close to another man"
+- Tirok: "You're getting awfully close to another man for a seemingly straight guy"
 - Soyak: "I want to feel the crushing of each and every one of your heads"
+- Soyak: "The cracking of your "
+- Tirok: ""
