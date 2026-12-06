@@ -2,8 +2,6 @@
 
 ## Obsidian
 
-[Sinco Kayos (Full)](seasons/digital/Sinco%20Kayos.md)
-
 [Sinco Kayos Season 1](seasons/digital/Sinco%20Kayos%20Season%201.md)
 [Sinco Kayos Season 2](seasons/digital/Sinco%20Kayos%20Season%202.md)
 [Sinco Kayos Season 3](seasons/digital/Sinco%20Kayos%20Season%203.md)
