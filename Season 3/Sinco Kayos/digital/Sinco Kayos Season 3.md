@@ -1597,4 +1597,4 @@ Sinco grabs the center figures hand
 - Sinco: "And not only can I handle the power I stole from Kayos"
 - Sinco: "I can do so much more"
 - Sinco: "It's practically a freshened up Kayos Form I'm in now!"
-- Sinco: "Except more power"
+- Sinco: "Except more powerful"
