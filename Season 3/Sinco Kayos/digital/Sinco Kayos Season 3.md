@@ -1768,4 +1768,6 @@ Sinco grabs the center figures hand
 - Sinco: "I like being a golden god"
 - Sinco: "Although I guess now I'm a green god that can turn gold?"
 - Sinco: "I dunno"
-- Vola: "Can you still do the 'whateve"
+- Vola: "Can you still do the 'whatever you want thingy'?"
+- Sinco: "No it's mostly just..."
+- Sinco: "It just felt like a massive enhancement of my power and abilities"
