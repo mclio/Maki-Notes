@@ -1442,4 +1442,4 @@ Sinco speeds out the HQ
 
 # Part 110 
 
-Expergiscere
+"Expergiscere Sinco (Awaken Sinco)"
