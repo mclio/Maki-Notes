@@ -1766,4 +1766,6 @@ Sinco grabs the center figures hand
 - Sinco: "Nah it's different"
 - Sinco: "I just choose a similar appearance"
 - Sinco: "I like being a golden god"
-- Sinco: "Although I guess now I'm a green god?"
+- Sinco: "Although I guess now I'm a green god that can turn gold?"
+- Sinco: "I dunno"
+- Vola: "Can you still do the 'whateve"
