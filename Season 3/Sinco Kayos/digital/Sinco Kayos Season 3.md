@@ -1432,7 +1432,7 @@ Sinco speeds out the HQ
 - Soyak: "I guess I won after all"
 
 - Soyak lifts a hand
-- 
+- His hand 
 
 # Part 110 (WIP)
 
