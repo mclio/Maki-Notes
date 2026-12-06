@@ -1750,4 +1750,5 @@ Sinco grabs the center figures hand
 - Vola: "What the fuck happened?"
 - Sinco: "It couldn't keep up"
 
-- Sinco reverts to base form, the sp
+- Sinco reverts to base form
+- Something's off though, the sparkles disappear, his hair turns green, 
