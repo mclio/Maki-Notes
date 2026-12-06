@@ -1563,6 +1563,9 @@ Sinco grabs the center figures hand
 - Soyak: "That should have been impossible!"
 - Soyak: "How!?"
 
-- Sinco reverts to base
+- Sinco reverts to base, although his eyes stay green
 
-- 
+- Soyak: "!?"
+- Sinco: "You wanna know how?"
+
+- Sinco points
