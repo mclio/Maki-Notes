@@ -1006,4 +1006,4 @@ Sinco speeds out the HQ
 
 - Soyak double-hammer fists Osin to the ground
 - Osin flies back to Soyak and phases through him to get behind him
-- Osin kicks Soyak in the back and 
+- Osin kicks Soyak in the back and flies into the way of Soyak flying down
