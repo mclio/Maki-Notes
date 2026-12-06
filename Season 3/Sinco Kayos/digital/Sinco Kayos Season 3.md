@@ -1724,7 +1724,8 @@ Sinco grabs the center figures hand
 
 - Kayos lifts both his hands upward and slams them down hard
 - A dent in the ocean floor now exists that is Sincos shape
+- Sinco grabs Kayos and flies straight up
 
-- Sinco flies straight up
+- Sinco: "Time's up!"
 
 # Part 115
