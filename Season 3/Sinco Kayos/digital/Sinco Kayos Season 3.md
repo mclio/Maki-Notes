@@ -1554,4 +1554,4 @@ Sinco grabs the center figures hand
 - Soyak: "What are you doing"
 - Sinco: "Shhhhh"
 
-- Sinco transforms again, more sparkles appear around him, his hair sharpens and his bangs spike upward
+- Sinco transforms again, more sparkles appear around him, his hair sharpens, his bangs spike upward, and fluffy golden wings appear from his back
