@@ -1502,6 +1502,6 @@ Sinco grabs the center figures hand
 
 - Soyak (furious): "Welcome back"
 - Soyak (furious): "Ready to die?"
-
 - Sinco: "Are you?"
-- Sinco: "Li?"
+- Sinco: "Like your enslaver before you?"
+- Sinco: "What will yo"
