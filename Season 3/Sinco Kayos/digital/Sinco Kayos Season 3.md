@@ -1697,6 +1697,7 @@ Sinco grabs the center figures hand
 
 - Sinco giggles
 
-- O
+- Sinco: "Yo T!"
+- Sinco: "How long it been since Kayos "
 
 # Part 115
