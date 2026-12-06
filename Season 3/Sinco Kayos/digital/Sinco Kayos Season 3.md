@@ -1673,6 +1673,7 @@ Sinco grabs the center figures hand
 - Kayos slams Sinco into the river
 
 - Sinco teleports behind Kayos before collision
-- 
+- Kayos attempts several swings on Sinco
+- Sinco evades each one while 
 
 # Part 115
