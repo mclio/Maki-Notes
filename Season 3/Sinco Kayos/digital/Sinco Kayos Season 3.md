@@ -918,4 +918,5 @@ Sinco speeds out the HQ
 - Osin transforms into his Kayos Spark form and flies off to Earth
 
 - He flies straight to the planet
+- He enters the atmosphere quickly and tries to fly himself to The Order Bringers HQ
 - 
