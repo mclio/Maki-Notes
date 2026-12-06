@@ -928,3 +928,5 @@ Sinco speeds out the HQ
 - Osin stops and backs up
 
 - Soyak: "I've been too relaxed"
+- Soyak: "I should've killed you all right away"
+- 
