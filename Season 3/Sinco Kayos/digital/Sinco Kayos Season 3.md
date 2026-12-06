@@ -895,4 +895,5 @@ Sinco speeds out the HQ
 - What's it talking about?
 - He cannot figure it out
 
-- When he was born
+- When he was born he had one goal, "Kill Sinco"
+- Sinco t
