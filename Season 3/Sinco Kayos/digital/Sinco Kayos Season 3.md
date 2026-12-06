@@ -1534,4 +1534,6 @@ Sinco grabs the center figures hand
 - Soyak jumps upward
 - Sinco senses something
 - The ground around and below Sinco closes in on him
-- Sinco 
+- Sinco flies out of it effortlessly
+
+- Sinco: ""
