@@ -1313,6 +1313,9 @@ Sinco speeds out the HQ
 - Soyak (Frustrated): "Dammit!"
 - Soyak (Frustrated Whisper): "Why am I not back at my full power?"
 
+- Osin and Vola fly in
+- Vola's eatting a bien pill
+
 # Part 109 (WIP)
 
 - Sinco revived
