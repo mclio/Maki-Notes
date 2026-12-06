@@ -1784,6 +1784,7 @@ Sinco grabs the center figures hand
 
 - Sinco stops
 
+- Tirok: "Can you materialize anything"
 - Osin: "WHY DO YOU GET ALL THE COOL SHIT?"
 - Sinco: "Good Question"
 - Sinco: "Nescio (I have no idea)"
