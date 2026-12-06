@@ -915,3 +915,4 @@ Sinco speeds out the HQ
 - From it Osin sees a diamond-shaped object that has a window into it's hollow inside which glows aqua-green
 
 - Osin grabs it and finds where Earth is relative to him
+
