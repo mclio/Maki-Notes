@@ -859,6 +859,6 @@ Sinco speeds out the HQ
 - No air means no friction so nothing to slow him down
 - But no slowing down means no stopping
 
-- 
+- Osin 
 
 # Part 100
