@@ -1683,6 +1683,7 @@ Sinco grabs the center figures hand
 - Sinco stays still
 - Kayos gets split in half
 
-- Kayos reconstructs his for
+- Kayos reconstructs himself
+- 
 
-# P
+# Part 115
