@@ -1214,6 +1214,8 @@ Sinco speeds out the HQ
 
 # Part 107 (WIP)
 
+- 
+
 - Osin + Vola vs Soyak clones
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
