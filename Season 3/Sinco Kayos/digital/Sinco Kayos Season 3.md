@@ -924,4 +924,4 @@ Sinco speeds out the HQ
 
 
 
-- It fades right back in
+- It fades right back in as S
