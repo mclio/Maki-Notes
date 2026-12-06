@@ -923,3 +923,5 @@ Sinco speeds out the HQ
 - His vision begins to fade to white again
 
 
+
+- It fades right back in
