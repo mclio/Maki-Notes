@@ -1637,5 +1637,10 @@ Sinco grabs the center figures hand
 
 - Soyak: "..."
 - Soyak: "I've got an idea"
+- Sinco: "?"
 
-- Soyak eat
+- Soyak eats the bien pill
+
+- Soyak: "Watch this"
+
+- Soyak 
