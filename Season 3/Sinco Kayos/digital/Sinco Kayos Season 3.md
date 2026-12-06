@@ -1015,4 +1015,6 @@ Sinco speeds out the HQ
 
 - Soyak and Osin stare at each other
 
-- Soyak telepor
+- Soyak teleports in front of Osin and performs a feint
+- Osin spins upward
+- Soy
