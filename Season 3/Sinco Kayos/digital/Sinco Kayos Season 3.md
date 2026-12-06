@@ -1409,6 +1409,8 @@ Sinco speeds out the HQ
 - Soyak follows
 - Osin hides in the clouds
 - Soyak flies slowly through the sky destroying cloud after cloud without lifting anything
+- Osin flies back down toward Sincos body
+
 - 
 
 - Sinco revived
