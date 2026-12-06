@@ -1382,6 +1382,9 @@ Sinco speeds out the HQ
 
 # Part 109 (WIP)
 
+- Vola flies out of the HQ
+- 
+
 - Sinco revived
 - Sinco vs Soyak
 - Sinco getting stronger as the fight goes on (he's using his latent kayos energy)
