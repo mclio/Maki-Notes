@@ -1025,12 +1025,12 @@ Sinco speeds out the HQ
 - Soyak teleports behind Osin to avoid his blow
 - Soyak fires ice once more and Osin gets hit
 
-- Soyak kicks Osin into the ocean
+- Soyak kicks Osin into the river
 - The Earth shakes from the impact
-- Soyak makes the ocean clear and Osin falls to the ocean floor
+- Soyak makes the river clear and Osin falls to the river floor
 - Osin gets up, the ice that stabbed him having been crushed
 - Osin has reverted to base form and passed
-- Soyak smiles and lets the ocean fill once more
+- Soyak smiles and lets the river fill once more
 - Osin becomes engulfed in the sea
 
 - Soyak: "Now to look for the other 2"
