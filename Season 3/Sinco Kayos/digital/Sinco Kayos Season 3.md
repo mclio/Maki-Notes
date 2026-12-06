@@ -1764,4 +1764,6 @@ Sinco grabs the center figures hand
 - Osin: "I'm jealous"
 - Tirok: "So was that a new Kayos form of sorts?"
 - Sinco: "Nah it's different"
-- Sinco: "Nah it's different"
+- Sinco: "I just choose a similar appearance"
+- Sinco: "I like being a golden god"
+- Sinco: "Although I guess now I'm a green god?"
