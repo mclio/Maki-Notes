@@ -1770,4 +1770,5 @@ Sinco grabs the center figures hand
 - Sinco: "I dunno"
 - Vola: "Can you still do the 'whatever you want thingy'?"
 - Sinco: "No it's mostly just..."
-- Sinco: "It just felt like a massive enhancement of my power and abilities"
+- Sinco: "It just felt like a massive enhancement"
+- Sinco: "I still have all that power"
