@@ -1249,7 +1249,7 @@ Sinco speeds out the HQ
 - Both Soyaks fire their beams at each other and cannot teleport away
 - Vola fires their own energy beam and both of them
 
-- Vola: "You're both not as strong as Soyak wasn't cloned"
+- Vola: "You're both not as strong as Soyak wasn't 'cloned'"
 - Vola: "You're not clones..."
 - Vola: "You're both just split from him"
 - Vola: "I can sense it"
@@ -1290,6 +1290,7 @@ Sinco speeds out the HQ
 - The beams of the Soyaks begins to overwhelm Vola
 
 - Osin flies behind the Soyaks in his Kayos Spark Form
+- Osin kicks them both 
 
 # Part 108 (WIP)
 
