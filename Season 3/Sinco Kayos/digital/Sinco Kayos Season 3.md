@@ -860,6 +860,7 @@ Sinco speeds out the HQ
 - But no slowing down means no stopping
 
 - Osin begins to orbit the sun rapidly
-- 
+
+- O
 
 # Part 100
