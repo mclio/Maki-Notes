@@ -1221,13 +1221,13 @@ Sinco speeds out the HQ
 - Osin + Vola beat the Soyak clones
 - Osin improves Kayos Spark Form
 
-# Part 108
+# Part 108 (WIP)
 
 - Osin + Vola + Tirok vs Soyak
 - Tirok keeps trying to get the Shafen and bring it to Sinco
 - Vola ends up getting the Shafen into Sincos chest at the end via the Light Form
 
-# Part 109
+# Part 109 (WIP)
 
 - Sinco revived
 - Sinco vs Soyak
@@ -1235,7 +1235,7 @@ Sinco speeds out the HQ
 - Sinco ends up winning
 - But Kayos forces himself to manifest from Soyak and transform, giving a big power multiplier thanks to Soyak being a hungry bish
 
-# Part 110
+# Part 110 (WIP)
 
 - Sinco vs Kayos
 - Sinco transforms into Kayos Spark
