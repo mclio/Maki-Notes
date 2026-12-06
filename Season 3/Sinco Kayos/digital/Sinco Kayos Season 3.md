@@ -967,3 +967,5 @@ Sinco speeds out the HQ
 - Osin: "I've returned"
 
 - Osin marks the recording complete and sends it
+- Osin runs into the lab and finds the bien pill container
+- Osin grabs 3
