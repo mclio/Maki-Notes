@@ -1386,7 +1386,11 @@ Sinco speeds out the HQ
 
 - Osin and Tirok are fighting Soyak
 - Osin keeps trying to attack
-- Soyak grabs Tirok 
+- Soyak grabs Tirok for protection
+- Tirok tries to attack
+- But Soyak telekinetically throws him away
+
+- 
 
 - Sinco revived
 - Sinco vs Soyak
