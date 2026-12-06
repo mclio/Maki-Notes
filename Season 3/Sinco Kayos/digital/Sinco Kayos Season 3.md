@@ -1398,10 +1398,16 @@ Sinco speeds out the HQ
 - Tirok recomposed and is flying right above the ground
 - Soyak lands ahead of them
 - Vola hands the Shafen to Osin
+
 - Vola charges at Soyak
 - Vola gets thrown to the ground
+
 - Tirok fires a laser at Soyak
-- It's 
+- It's ineffective
+
+- Osin flies high in the sky
+- Soyak follows
+- 
 
 - Sinco revived
 - Sinco vs Soyak
