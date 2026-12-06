@@ -1407,7 +1407,8 @@ Sinco speeds out the HQ
 
 - Osin flies high in the sky
 - Soyak follows
-- Osin 
+- Osin hides in the clouds
+- Soyak flies slowly through the sky destroying cloud after cloud without li
 
 - Sinco revived
 - Sinco vs Soyak
