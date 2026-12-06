@@ -1384,6 +1384,9 @@ Sinco speeds out the HQ
 
 - Vola flies out of the HQ straight for Sincos body
 
+- Osin and Tirok are fighting Soyak
+- Osin keeps trying to attack
+- Soyak grabs Tirok 
 
 - Sinco revived
 - Sinco vs Soyak
