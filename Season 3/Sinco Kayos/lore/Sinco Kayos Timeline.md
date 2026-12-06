@@ -2,8 +2,8 @@
 
 ## Timeline Labels
 
-BSSC - Before Solar System Creation
-ASSC - After Solar System Creation
+BSSC - Before (Kayos) Solar System Creation
+ASSC - After (Kayos) Solar System Creation
 BCE - Before Common Era
 CE - Common Era
 ASG - After Sui Generis
@@ -13,3 +13,4 @@ AKA - After Kayos Attack
 
 54113 BSSC - Birth of Kayos
 0 ASSC - Kayos Solar System Created
+45500 - Earth formed
