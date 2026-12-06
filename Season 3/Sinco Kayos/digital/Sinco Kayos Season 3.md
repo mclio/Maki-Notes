@@ -948,3 +948,6 @@ Sinco speeds out the HQ
 - Osin fires an energy blast straight at Soyak
 
 - Osin flies as fast as he can to New Nation to the best of his ability
+- His vision begins to fade to white again
+
+""
