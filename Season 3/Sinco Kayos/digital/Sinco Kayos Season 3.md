@@ -956,5 +956,6 @@ Sinco speeds out the HQ
 
 - His vision restores and he's at New Nation
 - Osin flies downward once he sees the Order Bringers HQ
-- No one seems
+- No one seems to be there
 - Osin enters the headquarters
+- 
