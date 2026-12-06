@@ -1604,9 +1604,11 @@ Sinco grabs the center figures hand
 
 # Part 113
 
-- Soyak: "You're awfully overconfident"
+- Soyak: "You're awfully confident"
 - Soyak: "What's stopping me from just killing everyone on the Earth"
 - Soyak: "Harvesting their energy"
 - Soyak: "And then my master takes this power and vessel"
 - Soyak: "Enhances it"
-- Soyak: "Enhances it"
+- Soyak: "And battles you?"
+
+- Sinco: "I'm stopping you"
