@@ -1288,7 +1288,8 @@ Sinco speeds out the HQ
 - Vola powers up as much as they can to give it their all
 - The Soyaks do the same
 - The beams of the Soyaks begins to overwhelm Vola
-- Vola powers up to their 
+
+- Osin fl
 
 # Part 108 (WIP)
 
