@@ -1334,7 +1334,9 @@ Sinco speeds out the HQ
 - Soyak teleports upward
 
 - Tirok's trying to run into HQ
-- Soyak 
+- Soyak teleports in front of him and kicks him in the stomach
+- Osin and Vola both charge at Soyak
+- Soyak telekinetic
 
 # Part 109 (WIP)
 
