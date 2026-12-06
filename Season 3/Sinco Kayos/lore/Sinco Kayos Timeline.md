@@ -1,5 +1,7 @@
 #season3 #sinco #sincoau #kayos
 
-BSSC
+BSSC - Before Solar System Creation
 BCE - Before Common Era
-CE - Common
+CE - Common Era
+ASG - After Sui Generis
+AKA - After Kayos Atta
