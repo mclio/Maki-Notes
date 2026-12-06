@@ -1449,7 +1449,8 @@ Within Sincos mind
 It goes from black to white
 
 
-The fi
+The figures from last time appear (Part 87)
+
 
 
 "Expergiscere Sinco (Awaken Sinco)"
