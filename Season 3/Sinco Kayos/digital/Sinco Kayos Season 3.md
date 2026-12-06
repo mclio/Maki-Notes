@@ -1238,4 +1238,5 @@ Sinco speeds out the HQ
 # Part 110
 
 - Sinco vs Kayos
-- Sinco transforms into K
+- Sinco has t otransforms into Kayos Spark
+- Sinco 
