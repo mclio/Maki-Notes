@@ -1508,3 +1508,6 @@ Sinco grabs the center figures hand
 - Sinco: "Kayos will just destroy the entire solar system we live in"
 - Sinco: "You get nothing"
 - Soyak: "Fine by me"
+
+- Sinco senses something about to 
+- Soyak teleports behind Sinco
