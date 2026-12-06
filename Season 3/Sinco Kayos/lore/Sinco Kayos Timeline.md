@@ -12,6 +12,7 @@ AKA - After Kayos Attack
 ## Timeline
 
 54113 BSSC - Birth of Kayos
+
 555 BSSC - Kayos forms Estur and leaves the Krethers
 
 0 ASSC - Kayos Solar System created on accident
@@ -20,7 +21,7 @@ AKA - After Kayos Attack
 16030 ASSC - Kayos sealed in the Kayos Emeralds
 - Kayos was in a battle on Mars with his Krether brothers
 - Kayos lost and was trapped in the KE
-- The Shefan was Kayos' 
+- The Shefan was Kayos'
 
 -2974 BME - Kayos sealed
 -7974 ME - Kayos sealed
