@@ -1376,7 +1376,9 @@ Sinco speeds out the HQ
 
 "Festina (Hurry)"
 
+- Volas vision fades to normal
 
+- Vola: "Oh god"
 
 # Part 109 (WIP)
 
