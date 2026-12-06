@@ -1210,4 +1210,6 @@ Sinco speeds out the HQ
 - Tirok lifts his hands up quickly 
 - His hand blasters are revealed to have transformed into bigger blasters
 - Soyak gets blasted straight in the face
-- So
+- Soyak throws Tirok away and begins to scream in agony
+
+# Part 107
