@@ -1233,10 +1233,10 @@ Sinco speeds out the HQ
 - Sinco vs Soyak
 - Sinco getting stronger as the fight goes on (he's using his latent kayos energy)
 - Sinco ends up winning
-- But Kayos forces himself to manifest from Soyak and transform, giving a pow
+- But Kayos forces himself to manifest from Soyak and transform, giving a big power multiplier thanks to Soyak being a hungry bish
 
 # Part 110
 
 - Sinco vs Kayos
 - Sinco transforms into Kayos Spark
-- Sinco ascends the
+- Sinco ascends the Kayos Spark form at the end
