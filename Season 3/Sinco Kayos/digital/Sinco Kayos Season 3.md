@@ -1432,7 +1432,9 @@ Sinco speeds out the HQ
 - Soyak: "I guess I won after all"
 
 - Soyak lifts a hand
-- His hand 
+- His hand morphs into a blade
+
+- Sincos body begins to glow
 
 # Part 110 (WIP)
 
