@@ -975,4 +975,8 @@ Sinco speeds out the HQ
 - Osin flies outside and floats upward right above the HQ
 - Soyak is waiting for him
 
-- Soyak: "Where's the Shafer"
+- Soyak: "Where's the Shafer?"
+
+- Osin just smiles at him
+
+- Soyak: "Don't test me "
