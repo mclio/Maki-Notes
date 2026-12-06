@@ -1105,6 +1105,7 @@ Sinco speeds out the HQ
 - Vola: "I don't wanna rush into it"
 - Vola: "I dunno if I have enough energy to sustain my light form"
 - Tirok: "Just use Kayos Spark"
+- Tirok: "It's not as powerful but it's still a 10x enhancement"
 
 # Part 106
 
