@@ -1355,7 +1355,9 @@ Sinco speeds out the HQ
 - Soyak gets hit with the missile and the energy blast + the explosion blows up the others
 
 - Soyak appears behind Vola and kicks them straight to the ground
-- Soyak 
+- Soyak sees Tirok trying to go into the HQ again
+- Soyak grabs Tirok telekinetically and drags Tirok to him
+- 
 
 # Part 109 (WIP)
 
