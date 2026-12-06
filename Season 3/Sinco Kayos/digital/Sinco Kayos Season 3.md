@@ -1444,4 +1444,16 @@ Sinco speeds out the HQ
 
 "Expergiscere Sinco (Awaken Sinco)"
 
+
+
 "Tempus est hoc finire (It is time to end this)"
+
+
+
+"Expergiscere et locum tuum occupa (Awaken and take your place)"
+
+
+
+
+
+
