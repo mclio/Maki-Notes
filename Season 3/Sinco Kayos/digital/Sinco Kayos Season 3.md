@@ -1116,7 +1116,7 @@ Sinco speeds out the HQ
 - Tirok: "I'm sure he is"
 - Tirok: "He has no reason to lie about it"
 - Tirok: "Unless he suddenly became schizophrenic somehow "
-- Tirok: "But even then, why would he come back"
+- Tirok: "But even then, I feel he wouldn"
 
 # Part 106
 
