@@ -1705,5 +1705,9 @@ Sinco grabs the center figures hand
 - Tirok: "I can try?"
 - Sinco: "Thanks bud!"
 
+- Sinco teleports in front of Kayos
+- Kayos just entered Earths atmosphere
+- Si
+
 
 # Part 115
