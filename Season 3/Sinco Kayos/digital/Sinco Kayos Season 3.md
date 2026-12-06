@@ -1212,7 +1212,7 @@ Sinco speeds out the HQ
 - Soyak gets blasted straight in the face
 - Soyak throws Tirok away and begins to scream in agony
 
-# Part 107 (WIP)
+# Part 107
 
 - Happening during Part 106
 
