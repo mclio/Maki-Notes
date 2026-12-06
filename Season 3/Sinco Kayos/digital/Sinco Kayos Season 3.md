@@ -1605,4 +1605,5 @@ Sinco grabs the center figures hand
 # Part 113
 
 - Soyak: "You're awfully overconfident"
-- Soyak: "Wh"
+- Soyak: "What's stopping me from just killing everyone on the Earth"
+- 
