@@ -13,6 +13,7 @@ AKA - After Kayos Attack
 
 54113 BSSC - Birth of Kayos
 555 BSSC - Kayos forms Estur and leaves the Krethers
-0 ASSC - Kayos Solar System created (accidentally)
+0 ASSC - Kayos Solar System created on accident
 4550 ASSC - Earth formed from an accident
+
 
