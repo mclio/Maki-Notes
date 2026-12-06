@@ -1414,7 +1414,7 @@ Sinco speeds out the HQ
 - Soyak teleports in front of him
 - Soyak kicks Osin in the groin and throws him where Tirok and Vola are
 
-- 
+-  
 
 - Sinco revived
 - Sinco vs Soyak
