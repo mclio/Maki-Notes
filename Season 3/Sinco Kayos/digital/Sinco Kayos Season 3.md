@@ -1585,5 +1585,7 @@ Sinco grabs the center figures hand
 - A golden glow surrounds him
 - His Kayos Form wings return, more fluffy, more long, and more spikey
 - His hair spikes up once more excluding his bangs
-- His hair turns into a shiny golden
-- His eyes turn blue
+- His hair turns into a bright golden yellow
+- His eyes turn aqua-green
+
+- Sinco: "It has granted me power"
