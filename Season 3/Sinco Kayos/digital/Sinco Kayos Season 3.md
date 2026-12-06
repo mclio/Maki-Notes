@@ -1589,7 +1589,7 @@ Sinco grabs the center figures hand
 - His hair spikes up once more excluding his bangs
 - His hair turns into a bright golden yellow
 - His eyes turn aqua-green
-- Blue and green sparkles surround him
+- Blue and green sparkles appear around him
 
 - Sinco: "It has granted me power"
 
