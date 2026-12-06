@@ -985,4 +985,6 @@ Sinco speeds out the HQ
 - Soyak: "If Sinco couldn't best me"
 - Soyak: "You definitely can't"
 
-- Osin ignores 
+- Osin ignores Soyak and just smiles wider
+- He wishes to erupt in a fit of rage, but that's not what he needs right now
+- Osin needs
