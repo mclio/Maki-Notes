@@ -1163,6 +1163,10 @@ Sinco speeds out the HQ
 - Vola transforms into his Kayos Spark Form and then his Light Form
 - Osin transforms into his Kayos Spark Form
 
+# Part 106
+
+- 
+
 # Part 107
 
 - 
