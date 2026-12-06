@@ -1171,13 +1171,13 @@ Sinco speeds out the HQ
 
 - Tirok runs into the HQ
 - He opens a compartment for hiding and moving around and enters
-- As it closes he looks at Soyak through the one-way window
+- As he closes it he looks at Soyak through the one-way window
 
 - Soyak: "TIROK!!"
 - Soyak: "WHERE ARE YOU!?"
 
 - Soyak begins to fire energy blasts at the tech in the HQ
-- Tirok begins to move toward Osins room
+- Tirok begins to move toward Osins room as quie
 - 
 
 # Part 107
