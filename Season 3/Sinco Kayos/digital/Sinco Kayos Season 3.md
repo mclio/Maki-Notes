@@ -1560,6 +1560,9 @@ Sinco grabs the center figures hand
 
 - Soyak looks shocked
 
-- Soyak: "Impossible"
-- Sinco: "Just watch me"
+- Soyak: "That should have been impossible!"
+- Soyak: "How!?"
+
+- Sinco reverts to base
+
 - 
