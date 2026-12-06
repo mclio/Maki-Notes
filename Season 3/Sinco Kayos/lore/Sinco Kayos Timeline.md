@@ -18,4 +18,4 @@ AKA - After Kayos Attack
 4550 ASSC - Earth formed from an accident
 
 16030 ASSC - Kayos sealed in the Kayos Emeralds
--
+- Kayos was in a battle on Mars with his Krether brothers
