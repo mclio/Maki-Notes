@@ -1382,8 +1382,8 @@ Sinco speeds out the HQ
 
 # Part 109 (WIP)
 
-- Vola flies out of the HQ
-- 
+- Vola flies out of the HQ straight for Sincos body
+
 
 - Sinco revived
 - Sinco vs Soyak
