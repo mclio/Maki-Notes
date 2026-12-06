@@ -1224,7 +1224,9 @@ Sinco speeds out the HQ
 - Vola speeds behind Soyak A
 - Vola kicks Soyak A to Soyak B
 - Vola speeds behind Soyak B
-- Vola fires a ma
+- Vola fires a massive energy beam that engulfs both Soyak clones
+- They Soyaks teleported behind Vola
+- 
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
