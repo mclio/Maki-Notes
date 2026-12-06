@@ -1125,7 +1125,7 @@ Sinco speeds out the HQ
 - Tirok: "We're close"
 - Vola: "I know"
 
-# Part 106
+# Part 105
 
 - Present Moment
 
