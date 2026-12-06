@@ -1425,7 +1425,8 @@ Sinco speeds out the HQ
 
 - Vola: "What the fuck am I supposed to do???"
 
-- Vola puts the Shafen inside the hole 
+- Vola puts the Shafen inside the hole in Sincos chest
+- Soyak appears behind Vola
 
 # Part 110 (WIP)
 
