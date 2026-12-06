@@ -1051,7 +1051,7 @@ Sinco speeds out the HQ
 - Tirok finished up on something
 
 - Tirok: "In theory it should be up"
-- Tirok: "But we'll have no idea unless a message gets send through and receiv"
+- Tirok: "But we'll have no idea unless a message gets received"
 
 # Part 105
 
