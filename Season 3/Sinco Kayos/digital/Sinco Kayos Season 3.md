@@ -973,5 +973,6 @@ Sinco speeds out the HQ
 
 - Osin runs to his room and hides the Shafer under his bed
 - Osin flies outside and floats upward right above the HQ
+- Soyak is waiting for him
 
-- Soyak 
+- Soyak: "Where's the Shafer"
