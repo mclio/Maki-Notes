@@ -437,7 +437,7 @@
 
 - Tirok searches up "KAYOS"
 
-- Kayos (54113 BSSC (Before Solar System Creation) \- Now)  
+- Kayos (54113 BSSC (Before Solar System Creation) - Now)  
   - Creator of the Kayos Solar System  
   - Chaos God  
   - Formerly a Creation Brother / Krether  
