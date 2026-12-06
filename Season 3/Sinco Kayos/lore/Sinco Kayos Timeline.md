@@ -23,6 +23,6 @@ AKA - After Kayos Attack
 - Kayos lost and was trapped in the KE
 - Kayos' Shafen was buried on Mars
 
--2974 BME - Kayos sealed
+2974 + 5000 BME - Kayos sealed
 -7974 ME - Kayos sealed
 -7921 ASG - Kayos sealed
