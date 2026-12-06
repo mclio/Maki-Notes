@@ -1229,6 +1229,7 @@ Sinco speeds out the HQ
 
 - Osin tackles Soyak B
 - Vola and Soyak A engage in partial hand-to-hand (Vola's winning)
+
 - Osin headbutts Soyak B and tosses him up
 - Osin charges at Soyak B and gets hit with a massive blob of water
 - Osin's falling to the ground
@@ -1260,7 +1261,7 @@ Sinco speeds out the HQ
 - Soyak B: "You figured out a minor detail that doesn't matter in the end..."
 - Soyak A: "We're both still stronger than you?"
 - Vola: "Are you?"
-- 
+- Vola: "Are you?"
 
 - Vola discovers they can sense energy
 - Soyak cloning results in split power
