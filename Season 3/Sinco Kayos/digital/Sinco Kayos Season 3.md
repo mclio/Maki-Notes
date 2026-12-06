@@ -1044,7 +1044,7 @@ Sinco speeds out the HQ
 - They're both hurt, Vola especially
 
 - Tirok is working to get a communication system working
-- Their comms devices were either water-damaged or just ended up getting broken by Sayok
+- Their comms devices were either water-damaged or just ended up getting broken by Soyak
 
 - Tirok: "I should've grabbed some bien for you"
 - Vola: "We were in a rush"
@@ -1122,6 +1122,7 @@ Sinco speeds out the HQ
 - Vola: "Who knows"
 
 - The Earth shakes
+- 
 
 # Part 106
 
