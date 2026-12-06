@@ -1223,4 +1223,4 @@ Sinco speeds out the HQ
 # Part 108
 
 - Osin + Vola + Tirok vs Soyak
-- 
+- Tirok keeps trying to get the
