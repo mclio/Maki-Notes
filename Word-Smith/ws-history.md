@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 9 days, +20,437 net
+### 2026 — 9 days, +20,431 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-07 | 83 | 51 | 32 |
+| 2026-12-07 | 87 | 61 | 26 |
 | 2026-12-06 | 3999 | 911 | 3088 |
 | 2026-12-05 | 5511 | 648 | 4863 |
 | 2026-12-04 | 8818 | 70 | 8748 |
@@ -33,6 +33,8 @@ like outside them.
 | 2026-12-07 | Season 1/Granule/Planets/Tosmut.md | 0 | 2 | -2 |
 | 2026-12-07 | Season 1/Granule/Species/Tosullins.md | 0 | 1 | -1 |
 | 2026-12-07 | Season 1/Objectification/Objectification.md | 5 | 0 | 5 |
+| 2026-12-07 | Season 1/Objectification/Organizer/Objectification AUs.md | 4 | 6 | -2 |
+| 2026-12-07 | Season 1/Objectification/Organizer/Objectification Characters.md | 0 | 4 | -4 |
 | 2026-12-07 | Season 1/Sinco Renewed/Sinco Renewed.md | 6 | 0 | 6 |
 | 2026-12-07 | Season 3/Sinco Kayos/Sinco Kayos.md | 3 | 0 | 3 |
 | 2026-12-07 | Season 3/Sinco Kayos/lore/Sinco Kayos Timeline.md | 8 | 3 | 5 |
