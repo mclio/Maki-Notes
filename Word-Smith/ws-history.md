@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 9 days, +20,504 net
+### 2026 — 9 days, +20,505 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-07 | 171 | 72 | 99 |
+| 2026-12-07 | 172 | 72 | 100 |
 | 2026-12-06 | 3999 | 911 | 3088 |
 | 2026-12-05 | 5511 | 648 | 4863 |
 | 2026-12-04 | 8818 | 70 | 8748 |
@@ -45,6 +45,7 @@ like outside them.
 | 2026-12-07 | Season 2/KesVerse/Organizers/KesVerse Season 1.md | 29 | 0 | 29 |
 | 2026-12-07 | Season 2/KesVerse/Organizers/KesVerse Seasons.md | 9 | 0 | 9 |
 | 2026-12-07 | Season 2/KesVerse/Organizers/KesVerse Worldbuilding.md | 7 | 0 | 7 |
+| 2026-12-07 | Season 3/Nitchi/Nitchi.md | 1 | 0 | 1 |
 | 2026-12-07 | Season 3/Sinco Kayos/Sinco Kayos.md | 3 | 0 | 3 |
 | 2026-12-07 | Season 3/Sinco Kayos/lore/Sinco Kayos Timeline.md | 8 | 3 | 5 |
 | 2026-12-07 | Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md | 9 | 6 | 3 |
