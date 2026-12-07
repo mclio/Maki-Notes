@@ -1,6 +1,9 @@
 #season2 #kesverse #organizernote
 
-[[../Worldbuilding/Kesumel]]
-[[../Worldbuilding/Keselin Reproduction]]
-[[Ige Language]]
+[Kesumel](../Worldbuilding/Kesumel.md)
+
+[Keselin Reproduction](../Worldbuilding/Keselin%20Reproduction.md)
+
+[Ige Language](Ige%20Language.md)
+
 [[../Worldbuilding/KesVerse Realms]]
