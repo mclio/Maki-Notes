@@ -13,6 +13,6 @@ In April of 1866, there were laws enforced in most states of "Magic Zones", no o
 
 There were still some people who used their magic outside of the Magic Zone, they started labelling themselves "[The All-over Magicians](../../Groups/The%20All-over%20Magicians.md)" as early as June 1866.
 
-By late December of 1866, an official police force dealing with rouge magicians started being established, "[[../../Groups/The Anti-Rouge Magicians]]".
+By late December of 1866, an official police force dealing with rouge magicians started being established, "[The Anti-Rouge Magicians](../../Groups/The%20Anti-Rouge%20Magicians.md)".
 
 1867 was filled with a lot of success for [[../../Groups/The Anti-Rouge Magicians|TARM]] as they reduced [[../../Groups/The All-over Magicians|TAM's]] numbers greatly, sending them from over 2,000 members to no more then 100, forcing [[../../Groups/The All-over Magicians|TAM]] to start going out in single-digit groups, and to recruit as soon as they could, and try and work on freeing their members from prison, to little success.
