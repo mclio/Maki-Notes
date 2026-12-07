@@ -26,7 +26,7 @@ AKA - After Kayos Attack
 - Kayos was in a battle on Mars with his Krether brothers
 - Kayos lost and was trapped in the KE
 - Kayos' Shafen was buried on Mars
-
+ n
 1973 ME / 0 ASG - The first Super-Human / sui generis was created
 
 53 ASG - [Sinco Kayos Season 1](../seasons/digital/Sinco%20Kayos%20Season%201.md) & [Sinco Kayos Season 2](../seasons/digital/Sinco%20Kayos%20Season%202.md)
