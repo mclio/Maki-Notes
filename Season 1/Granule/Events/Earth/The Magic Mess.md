@@ -1,6 +1,6 @@
 #season1 #granule
 
-
+[Earth](../../Planets/Earth.md)
 
 August 1865 - 1867
 
@@ -11,7 +11,7 @@ Chaos ensued, crime, death, there was a very large amount of control missing.
 
 In April of 1866, there were laws enforced in most states of "Magic Zones", no one can use magical abilities unless in a specified Magic Zone, it took 3 months before most magicians abided by that law, because the punishment for it started being enslavement.
 
-There were still some people who used their magic outside of the Magic Zone, they started labelling themselves "[[../../Groups/The All-over Magicians]]" as early as June 1866.
+There were still some people who used their magic outside of the Magic Zone, they started labelling themselves "[The All-over Magicians](../../Groups/The%20All-over%20Magicians.md)" as early as June 1866.
 
 By late December of 1866, an official police force dealing with rouge magicians started being established, "[[../../Groups/The Anti-Rouge Magicians]]".
 
