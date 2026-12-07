@@ -4,10 +4,10 @@ CNU stands for Colis Niloc Universe
 
 Explanations
 
-- [[Explanations/How the universe works]]
+- [How the universe works](Explanations/How%20the%20universe%20works.md)
 
-- [[Explanations/Universe history]]
+- [Universe history](Explanations/Universe%20history.md)
 
 Stories
 
-- [[Stories/CNU Part 1|CNU : Part 1]]
+- [CNU Part 1](Stories/CNU%20Part%201.md)
