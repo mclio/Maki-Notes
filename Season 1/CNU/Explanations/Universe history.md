@@ -28,4 +28,4 @@ The Threshold was created by the Light Realm Creatures, and now they were invadi
 
 ## 210D
 
-[[../Stories/CNU Part 1]]
+[CNU Part 1](../Stories/CNU%20Part%201.md)
