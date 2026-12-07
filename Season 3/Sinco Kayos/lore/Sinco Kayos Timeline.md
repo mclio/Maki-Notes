@@ -18,6 +18,8 @@ AKA - After Kayos Attack
 0 ASSC - Kayos Solar System created on accident
 4550 ASSC - Earth formed from an accident
 
+99999 ASSC = 100001 BME
+100000
 100000 ASSC / 100000 BME - Earliest recorded human activity
 
 4028 BME - Kayos sealed in the Kayos Emeralds
