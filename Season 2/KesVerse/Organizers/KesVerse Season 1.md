@@ -7,18 +7,13 @@ Act 1
 [Sinco](../Stories/Season%201/Sinco.md)
 [Gego](../Stories/Season%201/Gego.md)
 [Kumel](../Stories/Season%201/Kumel.md)
-
-
-[[../Stories/Season 1/The Strong One]]
-[[../Stories/Season 1/Sinco]]
-[[../Stories/Season 1/Gego]]
-[[../Stories/Season 1/Kumel]]
-[[../Stories/Season 1/Kina]]
+[Kina](../Stories/Season%201/Kina.md)
 
 Act 2
-[[../Stories/Season 1/The Strong One 2|The Strong One : Power like never before]]
-[[../Stories/Season 1/Kina 2|Kina : Searching the realm]]
-[[../Stories/Season 1/A Gathering]]
+[The Strong One : Power like never before](../Stories/Season%201/The%20Strong%20One%202.md)
+
+[Kina : Searching the realm](../Stories/Season%201/Kina%202.md)
+[A Gathering](../Stories/Season%201/A%20Gathering.md)
 [[../Stories/Season 1/Sinco 2|Sinco: Last Chance]]
 
 Act 3
