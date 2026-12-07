@@ -6,4 +6,4 @@
 
 [Ige Language](Ige%20Language.md)
 
-[[../Worldbuilding/KesVerse Realms]]
+[KesVerse Realms](../Worldbuilding/KesVerse%20Realms.md)
