@@ -28,3 +28,5 @@ AKA - After Kayos Attack
 - Kayos' Shafen was buried on Mars
 
 1973 ME / 0 ASG - The first Super-Human / sui generis was created
+
+53 ASG - [Sinco Kayos Season 1](../seasons/digital/Sinco%20Kayos%20Season%201.md)
