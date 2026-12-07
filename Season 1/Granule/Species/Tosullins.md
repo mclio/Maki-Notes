@@ -1,6 +1,6 @@
 #season1 #granule
 
-Aliens from the Planet [[../Planets/Tosmut]].
+Aliens from the Planet [Tosmut](../Planets/Tosmut.md).
 
 "The Ultimate Aliens".
 
