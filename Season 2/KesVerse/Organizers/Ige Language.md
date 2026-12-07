@@ -2,6 +2,6 @@
 
 I like the graph having lil nodes / trees
 
-[[../Worldbuilding/Ige/Ige Development]]
+[Ige Development](../Worldbuilding/Ige/Ige%20Development.md)
 
-[[../Worldbuilding/Ige/Ige Word Definitions]]
+[Ige Word Definitions](../Worldbuilding/Ige/Ige%20Word%20Definitions.md)
