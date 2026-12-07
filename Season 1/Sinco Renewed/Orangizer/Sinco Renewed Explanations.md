@@ -1,7 +1,6 @@
 #season1 #sinco #sincoau #renewed
 
 [[Sinco Renewed Characters]]
-
-[[../Explanations/Countries]]
+[Countries](../Explanations/Countries.md)
 [[../Explanations/Whys]]
 [[../Explanations/Worldbuilding]]
