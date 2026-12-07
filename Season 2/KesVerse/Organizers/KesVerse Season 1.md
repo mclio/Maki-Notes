@@ -3,6 +3,12 @@
 Danger Season : Zonia
 
 Act 1
+[The Strong One](../Stories/Season%201/The%20Strong%20One.md)
+[Sinco](../Stories/Season%201/Sinco.md)
+[Gego](../Stories/Season%201/Gego.md)
+[Kumel](../Stories/Season%201/Kumel.md)
+
+
 [[../Stories/Season 1/The Strong One]]
 [[../Stories/Season 1/Sinco]]
 [[../Stories/Season 1/Gego]]
