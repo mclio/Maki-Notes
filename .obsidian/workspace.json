@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 1/Granule/Planets/Earth.md",
+                "file": "Season 1/Granule/Planets/Tosmut.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Earth"
+              "title": "Tosmut"
             }
           },
           {
@@ -239,8 +239,8 @@
   },
   "active": "8b3f79dd6f2aaa80",
   "lastOpenFiles": [
-    "Season 1/Granule/Events/Earth/The First Blessing.md",
     "Season 1/Granule/Planets/Earth.md",
+    "Season 1/Granule/Events/Earth/The First Blessing.md",
     "Season 1/Granule/Objects/The Tosullin Grain.md",
     "Season 1/Granule/Groups/The Anti-Rouge Magicians.md",
     "Season 1/Granule/Groups/The All-over Magicians.md",
