@@ -2,6 +2,6 @@
 
 The Renewed Sinco AU
 
-[[Orangizer/Sinco Renewed Explanations]]
+[Sinco Renewed Explanations](Orangizer/Sinco%20Renewed%20Explanations.md)
 
-[[Orangizer/Sinco Renewed Writing]]
+[Sinco Renewed Writing](Orangizer/Sinco%20Renewed%20Writing.md)

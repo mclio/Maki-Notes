@@ -6,7 +6,7 @@ Objectification is the world Katty lives in, which is fucked up
 
 # INFO
 
-[[World]]
+[World](World.md)
 
 [[Organizer/Objectification Characters]]
 
