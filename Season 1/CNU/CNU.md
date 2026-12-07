@@ -5,6 +5,7 @@ CNU stands for Colis Niloc Universe
 Explanations
 
 - [[Explanations/How the universe works]]
+
 - [[Explanations/Universe history]]
 
 Stories
