@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 9 days, +20,440 net
+### 2026 — 9 days, +20,439 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-07 | 62 | 27 | 35 |
+| 2026-12-07 | 62 | 28 | 34 |
 | 2026-12-06 | 3999 | 911 | 3088 |
 | 2026-12-05 | 5511 | 648 | 4863 |
 | 2026-12-04 | 8818 | 70 | 8748 |
@@ -26,7 +26,7 @@ like outside them.
 | 2026-12-07 | Season 1/CNU/CNU.md | 9 | 0 | 9 |
 | 2026-12-07 | Season 1/CNU/Explanations/Universe history.md | 3 | 0 | 3 |
 | 2026-12-07 | Season 1/Granule/Events/Earth/The First Blessing.md | 9 | 13 | -4 |
-| 2026-12-07 | Season 1/Granule/Events/Earth/The Magic Mess.md | 3 | 5 | -2 |
+| 2026-12-07 | Season 1/Granule/Events/Earth/The Magic Mess.md | 3 | 6 | -3 |
 | 2026-12-07 | Season 1/Granule/Granule.md | 5 | 0 | 5 |
 | 2026-12-07 | Season 1/Objectification/Objectification.md | 5 | 0 | 5 |
 | 2026-12-07 | Season 1/Sinco Renewed/Sinco Renewed.md | 6 | 0 | 6 |
