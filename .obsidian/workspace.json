@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 1/Granule/Events/Earth/The First Blessing.md",
+                "file": "Season 1/Granule/Events/Earth/The Magic Mess.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "The First Blessing"
+              "title": "The Magic Mess"
             }
           },
           {
@@ -239,8 +239,8 @@
   },
   "active": "8b3f79dd6f2aaa80",
   "lastOpenFiles": [
-    "Season 1/Granule/Planets/Earth.md",
     "Season 1/Granule/Events/Earth/The First Blessing.md",
+    "Season 1/Granule/Planets/Earth.md",
     "Season 1/Granule/Species/Tosullins.md",
     "Season 1/Granule/Granule.md",
     "Season 1/Matty Season 1.md",

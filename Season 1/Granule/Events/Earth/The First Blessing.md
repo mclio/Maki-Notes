@@ -15,6 +15,6 @@ and the earth's atmosphere was fueled with magical capabilities,
 thanks to [The Tosullin Grain](../../Objects/The%20Tosullin%20Grain.md), spreading across the world,
 slowly allowing the capability of magic to spread to everyone.
 
-And as the [[../../Species/Tosullins]] left, [The Union](https://en.wikipedia.org/wiki/Union_(American_Civil_War)) were confused as nothing really happened besides the beam...
+And as the [Tosullins](../../Species/Tosullins.md) left, [The Union](https://en.wikipedia.org/wiki/Union_(American_Civil_War)) were confused as nothing really happened besides the beam...
 
 But something will happen, just slowly.

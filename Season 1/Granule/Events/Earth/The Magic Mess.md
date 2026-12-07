@@ -1,6 +1,6 @@
 #season1 #granule
 
-[[../../Planets/Earth]]
+
 
 August 1865 - 1867
 
