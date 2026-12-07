@@ -8,8 +8,8 @@ Objectification is the world Katty lives in, which is fucked up
 
 [World](World.md)
 
-[[Organizer/Objectification Characters]]
+[Objectification Characters](Organizer/Objectification%20Characters.md)
 
-[[Organizer/Objectification AUs]]
+[Objectification AUs](Organizer/Objectification%20AUs.md)
 
-[[Cumbo]] - Combined
+[Cumbo](Cumbo.md) - Combined
