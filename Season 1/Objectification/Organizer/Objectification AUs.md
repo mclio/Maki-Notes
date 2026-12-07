@@ -1,5 +1,5 @@
 #season1 #objectification
 
 AUs:
-- [[../AUs/Kinky Katty]]
-- [[../AUs/Trapped Katty]]
+- [Kinky Katty](../AUs/Kinky%20Katty.md)
+- 
