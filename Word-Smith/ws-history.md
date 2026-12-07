@@ -9,7 +9,7 @@ like outside them.
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-07 | 71 | 30 | 41 |
+| 2026-12-07 | 72 | 31 | 41 |
 | 2026-12-06 | 3999 | 911 | 3088 |
 | 2026-12-05 | 5511 | 648 | 4863 |
 | 2026-12-04 | 8818 | 70 | 8748 |
@@ -29,6 +29,7 @@ like outside them.
 | 2026-12-07 | Season 1/Granule/Events/Earth/The Magic Mess.md | 11 | 8 | 3 |
 | 2026-12-07 | Season 1/Granule/Events/Earth/The Magic Slave Attack.md | 1 | 0 | 1 |
 | 2026-12-07 | Season 1/Granule/Granule.md | 5 | 0 | 5 |
+| 2026-12-07 | Season 1/Granule/Planets/Earth.md | 1 | 1 | 0 |
 | 2026-12-07 | Season 1/Objectification/Objectification.md | 5 | 0 | 5 |
 | 2026-12-07 | Season 1/Sinco Renewed/Sinco Renewed.md | 6 | 0 | 6 |
 | 2026-12-07 | Season 3/Sinco Kayos/Sinco Kayos.md | 3 | 0 | 3 |
