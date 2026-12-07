@@ -4,9 +4,8 @@ Also known as "The Blessing"
 
 In the late 19th century, during [The American Civil War](https://en.wikipedia.org/wiki/American_Civil_War).
 
-[Earth](../../Planets/Earth.md) was visited by
-[[../../Species/Tosullins]] 
-from [[../../Planets/Tosmut]] and granted "[[../../Objects/The Tosullin Grain]]".
+[Earth](../../Planets/Earth.md) was visited by [Tosullins](../../Species/Tosullins.md)
+from [Tosmut](../../Planets/Tosmut.md) and granted "[[../../Objects/The Tosullin Grain]]".
 
 [The Union](https://en.wikipedia.org/wiki/Union_(American_Civil_War)) were told to point it at the atmosphere,
 and they would be able to achieve amazing abilities
@@ -19,4 +18,4 @@ slowly allowing the capability of magic to spread to everyone.
 
 And as the [[../../Species/Tosullins]] left, [The Union](https://en.wikipedia.org/wiki/Union_(American_Civil_War)) were confused as nothing really happened besides the beam...
 
-But somethi
+But something will happen, just slowly.
