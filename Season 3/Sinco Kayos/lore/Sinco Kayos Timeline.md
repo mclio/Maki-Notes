@@ -11,8 +11,6 @@ AKA - After Kayos Attack
 
 ## Timeline
 
-1000000 + 100000
-
 1000000 BSSC - The universe is born
 54113 BSSC - Birth of Kayos
 58750 BSSC - Kayos is officially a Chaos Brother
