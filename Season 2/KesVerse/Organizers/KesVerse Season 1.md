@@ -27,7 +27,4 @@ Act 3
 
 [Flawless Execution](../Stories/Season%201/Flawless%20Execution.md)
 
-
-[[../Stories/Season 1/A Dark Time]]
-[[../Stories/Season 1/Flawless Execution]]
-[[../Stories/Season 1/Zonia]]
+[Zonia](../Stories/Season%201/Zonia.md)
