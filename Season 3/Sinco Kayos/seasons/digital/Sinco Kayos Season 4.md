@@ -24,4 +24,4 @@
 
 - Tirok has created a forms system, anyone who wishes to join The Order Bringers can come to New Nation and fill out a digital form that once submitted will be viewable on a device Tirok created specifically for this
 
-- Listed will be the 
+- Listed will be the persons name and something they can contribute
