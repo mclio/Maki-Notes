@@ -672,8 +672,7 @@ Sinco speeds out the HQ
 
 "Res ibi est (There is an object there)"
 
-"Fragmentum Creationis (The Shard of Creation)"
-"Shafen (The Shafen)"
+"Fragmentum Creationis: Shafen (The Shard of Creation : The Shafen)"
 
 
 
