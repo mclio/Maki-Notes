@@ -8,3 +8,4 @@
 - Restoration efforts by The Order Bringers have speed up
 - Millions of villages live across the entire world now
 - The population has risen up to 8.5 million
+- Technology has evolved, not by a lot but 
