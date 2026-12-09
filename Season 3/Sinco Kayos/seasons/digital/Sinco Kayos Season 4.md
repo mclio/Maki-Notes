@@ -19,4 +19,4 @@
 # Part 117
 
 - Sinco is resting in his room, he has been feeling under the weather
-- Vola is just sleeping, they've started becoming a bit nocturnal, work in the night, sleep in the day, th
+- Vola is just sleeping, they have nothing to do
