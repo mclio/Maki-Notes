@@ -22,4 +22,4 @@
 - Vola is just sleeping, they have no urgent tasks to do and thus just sleep
 - Osin and Tirok are on the 5th floor
 
-- Tirok has created a forms system, anyone who wishes to join The Order Bringers can come to New Nation and fill out a digital form that once submitted will go through an underground net
+- Tirok has created a forms system, anyone who wishes to join The Order Bringers can come to New Nation and fill out a digital form that once submitted will go through an underground network of data cables that
