@@ -12,4 +12,5 @@
 - Technology has evolved, not by a lot but it has evolved
 - There are several religions and cultures that have formed naturally
 
-- Inside the Ot
+- The Order Bringers have rebuilt their headquarters
+- Now a 
