@@ -13,4 +13,4 @@
 - There are several religions and cultures that have formed naturally
 
 - The Order Bringers have rebuilt their headquarters
-- Now a tower extending high into the sky with the structure on top hollow with many glass-less windows to the world below and with a height just below the clouds
+- Now a tower extending high into the sky with the structure on top hollow with many glass-less windows at the highest floor  to the world below and with a height just below the clouds
