@@ -18,4 +18,5 @@
 
 # Part 117
 
-- 
+- Sinco is resting in his room, he has been feeling under the weather
+- Vola is just 
