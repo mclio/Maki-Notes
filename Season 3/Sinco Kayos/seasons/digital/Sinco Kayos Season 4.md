@@ -12,4 +12,4 @@
 - Technology has evolved, not by a lot but it has evolved
 - There are several religions and cultures that have formed naturally
 
-- TJ
+- Inside the Ot
