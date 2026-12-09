@@ -13,4 +13,4 @@
 - There are several religions and cultures that have formed naturally
 
 - The Order Bringers have rebuilt their headquarters
-- Now a structure that extends to the sky,
+- Now a structure that extends to the sky with its support being a lengthy pole at the exact thickness needed to keep it up and to hold a 
