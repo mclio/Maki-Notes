@@ -2,7 +2,7 @@
 
 # Part 116
 
-- March 3rd 3 AKA
+- March 1st 3 AKA
 
 - The Earth is silent, not in death, but of events
 - Restoration efforts by The Order Bringers have speed up
@@ -14,6 +14,8 @@
 
 - The Order Bringers have rebuilt their headquarters
 - Now a tower extending high into the sky with the structure on top hollow with a height just below the clouds, many floors and many glass-less windows at the highest floor that look onto the world below
-- Their current goal is expansion of the team
+- Their current goal now is the expansion of the team
 
+# Part 117
 
+- 
