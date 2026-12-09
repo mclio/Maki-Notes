@@ -6,4 +6,4 @@
 
 - The Earth is silent, not in death, but of events
 - Restoration efforts by The Order Bringers have speed up
-- Hundreds
+- Millions of villages live across the entire world now
