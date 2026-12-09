@@ -18,5 +18,5 @@
 
 # Part 117
 
-- Sinco is resting in his room, he has been feeling under the weather
-- Vola is just sleeping, they have nothing to do
+- Sinco is resting in his room, he has been feeling under the weather for a bit
+- Vola is just sleeping, they have no urgent tasks to do and thus just sleep
