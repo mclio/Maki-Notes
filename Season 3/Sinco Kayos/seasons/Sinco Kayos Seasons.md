@@ -8,7 +8,8 @@
 
 [Sinco Kayos Season 3](seasons/digital/Sinco%20Kayos%20Season%203.md)
 
-[Sinco Kayos : Osin](digital/Sinco%20Kayos%20Spinoff%201%20;%20Osin.md)
+[Sinco Kayos Season 4](seasons/digital/Sinco%20Kayos%20Season%204.md)
+
 ## Google Docs
 
 [Sinco Kayos Season 1](https://docs.google.com/document/d/1nmGSEILC_XFxRIdMsLdz5wqkCV_imWRFblbLGmUDDSQ/edit?usp=sharing)
