@@ -100,4 +100,6 @@
 - ?????: "We will make the Earth return to its former glory!"
 
 - Osin: "Why don't you come out and try!"
-- Mexus (Whispering): "Don't taunt, "
+- Mexus (Whispering): "Don't taunt, it shows too much overconfidence"
+
+- Osin grumbles at this but stops when he no
