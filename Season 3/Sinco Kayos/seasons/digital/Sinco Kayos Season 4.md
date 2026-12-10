@@ -671,22 +671,11 @@
 - Ocpi: "..."
 - Ocpi: "You guys piss me off"
 - Tirok: "Can we do anything?"
-- Ocpi: "Well this is alien tech so I don't fucking know!"
-- Tervi: "Put him in an impetum tube"
-
-- Everyone looks over at Tervi
-
-- Tervi: "Put him to sleep and put him in an impetum tube"
-- Tervi: "It should keep him in his current state until we can figure something out"
-
-- Ocpi looks at Sinco
-- Sinco looks at Ocpi
-
-- Sinco: "I'd prefer that over dying"
+- Ocpi (frustrated): "It's alien tech, I don't fucking know!"
+- Ocpi (frusrt)
 
 # Part 129
 
-- Sinco was given melatonin and put in an impetum tube
 - Tirok, Ocpi and Tervi all got to work trying to create a space ship and required supplies that could let them move quickly through space
 - Mexus (with Peno), Osin, and Vola are all in the training room
 
