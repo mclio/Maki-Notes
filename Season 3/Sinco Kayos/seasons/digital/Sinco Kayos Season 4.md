@@ -420,4 +420,4 @@
 - Vola: "Bet"
 
 - Vola transforms into their Kayos Spark form
-- 
+- Vola charges straight at the gun-wielders
