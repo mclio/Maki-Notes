@@ -412,5 +412,7 @@
 - Osin: "Thanks"
 - Mexus: "What's the situation?"
 - Osin: "Lerit has no powers"
-- Osin: "Peno hasn't done anyth"
-- Osin: "Bery"
+- Osin: "Peno hasn't done anything"
+- Osin: "Bery keeps getting teleported in front of me by someone"
+- Osin: "And then a shitload of gunfire"
+- 
