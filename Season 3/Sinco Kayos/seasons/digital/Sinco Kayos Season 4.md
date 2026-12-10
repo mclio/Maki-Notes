@@ -313,6 +313,6 @@
 
 - Bery: "Peno!!"
 
-- Osin senses something bad coming
-- He looks up
-- A 
+- A rock wall forms between Osin and the KLP Prisoners
+
+- Bery (muffled)
