@@ -252,6 +252,7 @@
 - Person B: "We were all supplied with compression capsules to prevent losing them"
 - Person B: "If they don't then Prime will be pissed"
 - Person B: "Prime already doesn't like Lerit much"
+- Person B: "Especially with how of"
 - Person A: "Good point"
 - Person A: "What if they found them?"
 - Person B: "We'll get them back once we're done raiding the new HQ"
