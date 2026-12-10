@@ -28,4 +28,4 @@
 - Several submissions have made it in
 
 - Onis : Weather control
-- Togus : Bodily Function control (Tirok Note: "")
+- Togus : Bodily Function control ( Tirok Note: "That's disgusting and concerning" )
