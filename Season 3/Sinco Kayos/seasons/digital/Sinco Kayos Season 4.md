@@ -232,4 +232,4 @@
 
 # Part 121
 
-- Mexus wak
+- Mexus walked to 
