@@ -222,4 +222,4 @@
 - Mexus heads to the 5th floor
 
 - Mexus: "Anything?"
-- Tirok: ""
+- Tirok: "No"
