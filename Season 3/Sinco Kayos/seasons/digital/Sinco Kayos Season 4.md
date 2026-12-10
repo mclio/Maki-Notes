@@ -150,4 +150,5 @@
 - Osin is actually sent backwards by this
 
 - Osin: "Yo Anger-Fuel! Who are these people?"
-- Anger-Fuel: "Bery is the guy who just punched you and "
+- Anger-Fuel: "Bery is the guy who just punched you and Peno is the girl"
+- A-F"I don't know much about them"
