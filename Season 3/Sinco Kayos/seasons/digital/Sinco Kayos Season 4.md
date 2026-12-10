@@ -251,4 +251,4 @@
 - Person A: "You think they have their harvesters on them?"
 - Person B: "We were all supplied with capsules so that they could be hidden when required"
 - Person B: "If they don't then Prime will be pissed"
-- Person B: ""
+- Person B: "Prime already doesn't like Lerit much"
