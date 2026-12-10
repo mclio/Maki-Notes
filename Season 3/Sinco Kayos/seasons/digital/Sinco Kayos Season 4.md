@@ -248,4 +248,5 @@
 - Person B: "How'd they get there so fast?"
 - Person A: "Must've gotten captured by those stupid Order Bringers"
 - Person B: "Must've"
-- Person A: "Well w"
+- Person A: "You think they have their harvesters on them?"
+- Person A: "You think they have their harvesters on them?"
