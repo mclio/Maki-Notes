@@ -378,7 +378,6 @@
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
 
-- Osin: "There ain't no way there isn't some trickery going on here"
-
 - Osin speeds to a soldier, kicks them and goes to the next
-- Osin gets interr
+- Osin senses something
+- Osin gets interrupted by Bery, now in his face
