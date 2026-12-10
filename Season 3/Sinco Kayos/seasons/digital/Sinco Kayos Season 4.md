@@ -357,4 +357,5 @@
 - Mexus: "The KLP"
 - Mexus: "The Kosha Liberation Program"
 - Vola: "Is it related to KSF?"
-- M
+- Mexus: "Yes"
+- Vola: "Liberate my ass, they probably just want power so they "
