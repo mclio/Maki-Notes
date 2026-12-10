@@ -333,4 +333,6 @@
 
 - Mexus arrives at the HQ tower, tired
 - He sees Osin flying after Peno, Bery, and Lerit
-- Person
+- Person A and B are following them from the ground
+
+- Mexus 
