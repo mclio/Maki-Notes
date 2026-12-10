@@ -197,4 +197,7 @@
 - Tirok: "Training, 1st floor"
 
 - Mexus heads to the first floor
-- 
+- Osin is sitting on the floor
+- Mexus approaches slowly and silently
+
+- Osin: 
