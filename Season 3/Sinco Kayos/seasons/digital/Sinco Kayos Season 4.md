@@ -36,7 +36,7 @@
 - Ocpi : Tech girl ( Tirok Note: "I recognize that name..." )
 - Poci : Weapons
 - Mefina : Strength
-- Bituha : Magic ( Sinco Note: "Cryptic" )
+- Bituha : Magic  )
 
 - Tirok: "I say we get more details on Onis powers"
 - Osin: "Yeah"
@@ -57,3 +57,5 @@
 - Osin: "Mefina?"
 - Tirok: "Volatile is basically our strength person"
 - Tirok: "And their strength increases with rage plus their transformations"
+
+
