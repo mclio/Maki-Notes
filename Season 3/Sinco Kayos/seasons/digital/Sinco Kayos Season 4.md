@@ -240,3 +240,6 @@
 - Mexus finds a device in one of the houses
 - By its appearance alone Mexus figures it injects something... or maybe the reverse
 - Inside of it is a cracked container with a tiny bit of blue liquid inside
+- This must be important
+
+- Mexus begins to walk back to New Nation 
