@@ -361,4 +361,6 @@
 - Vola: "Liberate my ass"
 - Vola: "They want power so they can experiment on everyone"
 - Vola: "That's my bet"
-- Mexus: "I know not much of KSF so I apologize for my lack of convers"
+- Mexus: "I know not much of KSF so I apologize for my lack of conversation on it"
+- Vola: "All good"
+- Vola: ""
