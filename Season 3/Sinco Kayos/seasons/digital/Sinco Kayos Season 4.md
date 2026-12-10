@@ -331,4 +331,4 @@
 
 # Part 123
 
-- Mexus arrives at the HQ toweer
+- Mexus arrives at the HQ tower
