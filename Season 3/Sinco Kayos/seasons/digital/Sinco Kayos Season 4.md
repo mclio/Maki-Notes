@@ -696,5 +696,5 @@
 - Mexus: "Why do you only attack when your brother screams at you"
 - Peno: "..."
 - Peno (whispering): "Scared"
+- Mexus: "I see"
 
-- Mexus
