@@ -31,8 +31,9 @@
 - Togus : Control of bodily function ( Osin Note: "That's disgusting and concerning" )
 - Sulas : Telepathy
 - Gical : Ice
-- Mexus : Leadership + Healing
+- Mexus : Leadership + Healing ( Sinco Note: "Cryptic" )
 - Tervigra : Tech assistance
 - Poci : Weapons
 - Ocpi : Tech girl
 - Mefina : Strength
+- Bituha : Magic ( Sinco Note: "Cryptic" )
