@@ -236,4 +236,4 @@
 
 - By the time he arrives, so has night
 - He inspects the damages from the KLP
-- It's messy and the only 
+- It's messy and the only leftover of any casualties are dried up skins
