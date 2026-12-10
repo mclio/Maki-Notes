@@ -233,8 +233,9 @@
 # Part 121
 
 - Mexus walks to South Merkath
-
 - By the time he arrives, so has night
+
 - He inspects the damages from the KLP
 - It's messy and the only leftover of any casualties is dead skin and clothes that're everywhere
-- Mexus
+- Mexus finds a device in one of the houses
+- Its appearance is close to a 
