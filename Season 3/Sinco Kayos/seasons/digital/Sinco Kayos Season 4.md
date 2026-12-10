@@ -687,3 +687,7 @@
 - Mexus (with Peno), Osin, and Vola are all in the training room
 
 - Osin: "So what's up with you and your brother?"
+
+- Peno doesn't answer
+
+- Vola: "W"

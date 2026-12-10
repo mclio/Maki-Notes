@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "9eaaad015fe47a66",
+        "id": "27d2662deaec25c1",
         "type": "tabs",
         "children": [
           {
-            "id": "8b3f79dd6f2aaa80",
+            "id": "0fbbdf2ad3101a96",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -29,30 +29,6 @@
               },
               "icon": "lucide-file",
               "title": "Sinco Kayos Season 4"
-            }
-          },
-          {
-            "id": "79e62a981ae205ef",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 2.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Sinco Kayos Season 2"
             }
           }
         ]
@@ -237,11 +213,11 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "38ff71c0b42f161d",
+  "active": "0fbbdf2ad3101a96",
   "lastOpenFiles": [
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 2.md",
-    "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 4.md",
+    "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 3.md",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 1.md",
     "Season 3/Sinco Kayos/lore/Sinco Kayos Timeline.md",
     "Season 3/Sinco Kayos/lore/Sinco Kayos Lore.md",
