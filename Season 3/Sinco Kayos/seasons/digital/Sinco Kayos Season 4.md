@@ -674,7 +674,10 @@
 - Ocpi (frustrated): "It's alien tech, I don't fucking know!"
 - Sinco: "How about we just try and find the Krether?"
 - Sinco: "How hard could it be"
-- Osin: "Why'd you have to sa"
+- Osin: "Why'd you have to say that"
+- Osin: "You're gonna jinx it"
+- Sinco: "Dude, I have more power than everyone here combined, we will be fine"
+- 
 
 # Part 129
 
