@@ -315,4 +315,5 @@
 
 - A rock wall forms between Osin and the KLP Prisoners
 
-- Bery (muffled)
+- Bery (muffled): "That's not what I meant you stupid bitch and you know it"
+- Lerit: ""
