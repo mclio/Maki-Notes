@@ -73,4 +73,4 @@
 
 - March 1st, 3 AKA
 
-- Mexus, Tervigra, and Ocpi
+- Mexus, Tervigra and Ocpi
