@@ -691,4 +691,6 @@
 - Peno doesn't answer
 
 - Vola: "Why are you with KSF?"
-- Peno (whispering)
+- Peno (whispering): "Money"
+
+- Mexus: ""
