@@ -281,3 +281,4 @@
 
 - Osin wakes up in his room on the 4th floor, he heads up to the 5th floor
 - The Messerec is currently disabled, its upgrade is unfinished
+- 
