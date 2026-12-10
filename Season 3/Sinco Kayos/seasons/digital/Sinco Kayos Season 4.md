@@ -375,9 +375,9 @@
 
 # Part 124
 
-- Seconds earlier
-- Inside of South Nual, Lisofa fossil fuel factory
+- Seconds earlier and approaching the present
 
+- Inside of South Nual, in Lisof, a fossil fuel factory
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
 
