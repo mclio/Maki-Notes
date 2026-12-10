@@ -188,4 +188,6 @@
 - Lerit: "Once Bery gets up I promise you these bars won't hold us forever"
 - Mexus: "We will see"
 
-- Mexus leaves
+- Mexus heads upstairs
+
+- Tirok: 
