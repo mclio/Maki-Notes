@@ -130,4 +130,5 @@
 - Osin speeds over and around Lerit
 - Lerit is tied up
 
-- Osin: ""
+- Osin: "You all must be dumb cause we could beat you with our eyes closed"
+- Osin: "Hell, "
