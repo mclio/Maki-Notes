@@ -331,4 +331,4 @@
 
 # Part 123
 
-- Mexus 
+- Mexus arrives at the HQ toweer
