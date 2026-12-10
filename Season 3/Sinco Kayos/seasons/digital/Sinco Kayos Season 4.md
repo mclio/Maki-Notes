@@ -85,3 +85,5 @@
 
 - The central console of the HQ jumps alive
 - Crimes are being reported in South Merkath
+
+- Os
