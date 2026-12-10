@@ -344,4 +344,7 @@
 - Vola: "Hello?"
 - Mexus: "I'm Mexus, one of the new temporary members"
 - Mexus: "Osin needs help right now"
-- Vola: ""
+- Vola: "Oh"
+
+- Mexus runs to the 1st floor
+- Vola 
