@@ -332,3 +332,4 @@
 # Part 123
 
 - Mexus arrives at the HQ tower
+- He sees Osin fl
