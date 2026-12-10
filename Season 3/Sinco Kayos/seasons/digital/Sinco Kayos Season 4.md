@@ -620,7 +620,7 @@
 - Ocpi: "Look at you with your pretty little wings!"
 - Ocpi: "You are my little angel!"
 
-- Ocpi starts to rub Sincos head
+- Ocpi walks over to Sinco and starts rubbing his head like he's a pet
 - Sinco starts to calm down, though he seems a little embarrassed about it
 - Osin looks away
 - Tirok looks down
