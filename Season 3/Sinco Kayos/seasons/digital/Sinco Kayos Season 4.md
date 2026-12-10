@@ -67,11 +67,9 @@
 - Tirok: "Temporary members until they prove fully useful and trustful"
 
 - Osin: "We can check in with Onis and Bituha another time"
-- Tirok: "I will make the announcements of the new temporary members of the crew"
+- Tirok: "I will send invitations"
 
 # Part 118
-
-- March 1st, 3 AKA
 
 - Mexus, Tervigra and Ocpi all were invited to The Order Bringers HQ and went
 - Tirok and Osin showed them around the place
@@ -82,4 +80,4 @@
 - Tervigra isn't much a nerd like Tirok and Ocpi but she's still helpful
 	- She fixed an issue with the new Messerec where it failed to properly regulate power, which would've caused it to overload after a few uses
 
-- Osin looks up to Mexus a tiny bit, he wishes he could've
+- Osin looks up to Mexus a tiny bit, he wishes he could lead
