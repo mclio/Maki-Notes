@@ -36,7 +36,7 @@
 - Ocpi : Tech girl ( Tirok Note: "I recognize that name..." )
 - Poci : Weapons
 - Mefina : Strength
-- Bituha : Magic  )
+- Bituha : Magic
 
 - Tirok: "I say we get more details on Onis powers"
 - Osin: "Yeah"
