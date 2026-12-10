@@ -79,5 +79,5 @@
 - Tirok realized Ocpi is one of the first women to have earned a medal for their intelligence in the computer science field
 	- They get along great and nerd out
 
-- Tervigra isn't much a nerd like Tirok and Ocpi but she can help here and there
+- Tervigra isn't much a nerd like Tirok and Ocpi but she's still helpful
 	- She fixed a small issue with the new Messerec where it failed to properly regulate power
