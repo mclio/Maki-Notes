@@ -232,4 +232,6 @@
 
 # Part 121
 
-- Mexus walks to 
+- Mexus walks to South Merkath
+
+- By the time he arrives
