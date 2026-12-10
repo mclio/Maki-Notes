@@ -701,4 +701,5 @@
 - Vola: "What's the plan with KLP?"
 - Peno (whispering): "Harvest"
 - Vola (frustrated): "Harvest WHAT?"
+- Peno (more quiet whispering): "Super-Humans"
 - 
