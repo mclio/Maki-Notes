@@ -33,4 +33,6 @@
 - Gical : Ice
 - Mexus : Leadership + Healing
 - Tervigra : Tech assistance
+- Poci : Weapons
+- Ocpi : Tech girl
 - 
