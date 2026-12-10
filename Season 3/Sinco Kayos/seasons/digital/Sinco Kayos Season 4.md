@@ -139,4 +139,8 @@
 
 - Osin: "Dude we've got a lot of catching up to do"
 
-- Osin looks at the 
+- Osin looks at the 2 other KSF people
+
+- Osin: "So were you two also tricked or...?"
+
+- 
