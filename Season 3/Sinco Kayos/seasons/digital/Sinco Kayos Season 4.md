@@ -67,3 +67,4 @@
 - Tirok: "Temporary members until they prove fully useful and trustful"
 
 - Osin: "We can check in with Onis and Bituha another time"
+- Tirok: "I will make"
