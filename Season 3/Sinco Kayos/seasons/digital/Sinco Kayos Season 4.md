@@ -691,4 +691,4 @@
 - Peno doesn't answer
 
 - Vola: "Why are you with KSF?"
-- Peno (
+- Peno (whispering)
