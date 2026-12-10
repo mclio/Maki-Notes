@@ -642,7 +642,7 @@
 - Sinco (concerned): "Uh... Yeah"
 
 - Sinco lowers his shirts collar
-- On his body there are yellow veins that go from the shafen to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
+- On his body there are yellow veins that go from the Shafen to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
 
 - Ocpi: "..."
 - Ocpi: "Where did the Shafen come from?"
@@ -652,15 +652,11 @@
 - Osin: "I got led to it by one of the Krether Chaos God things"
 - Ocpi: "What?"
 - Osin: "I'd say look it up but we can't"
-- Tirok: "A God helped Osin get the shafen so we could revive Sinco and make him 'ascend'"
+- Tirok: "A God helped Osin get the Shafen so we could revive Sinco and make him 'ascend'"
 - Ocpi: "And that didn't seem suspicious?"
 - Tirok & Osin: "..."
-- Ocpi: "Well the revive part seems done"
-- Ocpi: "Maybe this is related to the ascent"
-- Ocpi: "Is it supposed to make you sick?"
-- Sinco: "How would I know?"
 
-- Sinco stops pulling down his collar as Ocpi begins pacing around
+- Sinco lets his shirt collar as Ocpi begins pacing around
 
 - Ocpi: "Do any of you know where these Krether Chaos Gods are?"
 - Tirok, Osin, & Sinco : "No"
