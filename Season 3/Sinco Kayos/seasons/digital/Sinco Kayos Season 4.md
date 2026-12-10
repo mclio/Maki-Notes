@@ -112,7 +112,8 @@
 
 - Mexus: "You know him?"
 - Osin: "Know him?"
-- Osin: "We were actually workin' together like..."
+- Osin: "We were actually working together like..."
 - Osin: "Well it's a long story"
 
-- ?????: "Silence"
+- ?????: "Silence already!"
+- ?????: "I am Lerit! The leader of the new K"
