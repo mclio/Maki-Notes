@@ -593,3 +593,21 @@
 - Ocpi: "I don't know how it was legally allowed"
 - Ocpi: "I just got paid to do research on people we created from some magical emerald we found"
 - Ocpi: "You actually remind me of one of the people we created there..."
+
+- Sinco walks upstairs
+
+- Sinco (irritated): "Is the noise over?"
+- Sinco (irritated): "All I hear is alarms and running and thumbs and booms..."
+- Sinco (irritated): "Then the fucking building shook"
+- Sinco (irritated): "ARE WE DONE?"
+- Tirok: "For now"
+
+- Sinco scream grunts
+
+- Ocpi: "Hey Sinco"
+- Sinco (irritated): "H-"
+- Sinco (confused): "Huh?"
+- Sinco (confused): "Ocpi?"
+- Sinco (confused): "The fuck are you doing here?"
+- Ocpi: "Temporary membership"
+- Sinco: "Oh right"
