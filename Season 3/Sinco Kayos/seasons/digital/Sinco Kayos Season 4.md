@@ -301,4 +301,6 @@
 - Osin: "I'll be back"
 
 - Osin flies straight to the tower
-- 
+- He enters from the 5th floor windows
+- The tower shakes
+- Osin raises down
