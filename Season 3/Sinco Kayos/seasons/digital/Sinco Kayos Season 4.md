@@ -82,4 +82,4 @@
 - Tervigra isn't much a nerd like Tirok and Ocpi but she's still helpful
 	- She fixed an issue with the new Messerec where it failed to properly regulate power, which would've caused it to overload after a few uses
 
-- Mexus
+- Osin looks up to Mexus a tiny bit, he wishes he could've
