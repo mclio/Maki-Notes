@@ -376,7 +376,7 @@
 # Part 124
 
 - Seconds earlier
-- Inside of 
+- Inside of South Nual, a tech 
 
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
