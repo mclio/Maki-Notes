@@ -54,4 +54,6 @@
 
 - Tirok: "Poci seems a bit dangerous..."
 
-- Osin: "Mefina"
+- Osin: "Mefina?"
+- Tirok: "Volatile is basically our strength person"
+- Tirok: "And their strength incre"
