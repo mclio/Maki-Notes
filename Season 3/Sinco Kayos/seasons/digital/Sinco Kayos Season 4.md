@@ -155,4 +155,5 @@
 - Osin: "All good"
 
 - Osin spins around both Bery and Peno
-
+- Peno tries to wiggle away from Bery
+- Bery rips o
