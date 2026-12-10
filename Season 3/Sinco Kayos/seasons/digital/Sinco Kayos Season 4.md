@@ -59,4 +59,7 @@
 - Tirok: "And their strength increases with rage plus their transformations"
 
 - Osin: "Bituha?"
-- Tirok: ""
+- Tirok: "Need more information"
+
+- Osin: "So in total"
+- Osin: ""
