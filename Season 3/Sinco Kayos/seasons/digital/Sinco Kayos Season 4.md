@@ -62,4 +62,5 @@
 - Tirok: "Need more information"
 
 - Osin: "So in total"
-- Osin: ""
+- Osin: "Maybe Sulas"
+- Osin: "Mexus, Tervigra, and Ocpi"
