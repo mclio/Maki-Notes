@@ -163,8 +163,10 @@
 
 - Bery tries to punch Osin again
 - Mexus catches the punch and knees Bery in the stomach
+- Bery falls over in pain
 - Mexus looks over to Peno
 
 - Mexus: "Are you going to be a problem as well?"
 
 - Peno shakes their head
+- 
