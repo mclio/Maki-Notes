@@ -331,5 +331,6 @@
 
 # Part 123
 
-- Mexus arrives at the HQ tower
-- He sees Osin fl
+- Mexus arrives at the HQ tower, tired
+- He sees Osin flying after Peno, Bery, and Lerit
+- Person
