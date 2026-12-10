@@ -215,4 +215,5 @@
 - Mexus: "Where is this 'Sinco' fellow you mentioned?"
 - Osin: "In his room, 4th floor"
 - Mexus: "Is he sleep?"
-- Osin: "He has been "
+- Osin: "He has been feeling under the weather for a bit"
+- Osin: "He has been resting up"
