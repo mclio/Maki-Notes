@@ -313,4 +313,4 @@
 
 - Bery: "Peno!!"
 
-- Osin looks up at Peno
+- Osin senses something bad
