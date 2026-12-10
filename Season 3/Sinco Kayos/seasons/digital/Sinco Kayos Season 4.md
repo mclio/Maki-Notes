@@ -664,6 +664,8 @@
 - Osin: "2 years"
 - Ocpi: "..."
 - Ocpi (frustrated): "I swear to god were this not a job I wanted I'd strangle you"
+- Sinco: "They just wanted me to come back is all, that's it"
+- Ocpi
 - Ocpi: "Do any of you know where these Krether Chaos Gods are?"
 - Tirok, Osin, & Sinco : "No"
 - Ocpi: "..."
