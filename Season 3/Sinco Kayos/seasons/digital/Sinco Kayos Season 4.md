@@ -74,6 +74,9 @@
 - March 1st, 3 AKA
 
 - Mexus, Tervigra and Ocpi all were invited to The Order Bringers HQ and went
-- Osin showed them around the place
+- Tirok Osin showed them around the place
+
 - Tirok realized Ocpi is one of the first women to have earned a medal for their intelligence in the computer science field
-- 
+	- They get along great and nerd out
+
+- Tarvigra is a
