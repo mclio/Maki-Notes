@@ -83,5 +83,4 @@
 - Osin looks up to Mexus a tiny bit, he wishes he could lead like that
 	- Mexus gives him a small tip : "Don't get mad over setbacks, just roll with it"
 
-- "ALERT, ALERT"
-- ""
+- The central console of the headqua
