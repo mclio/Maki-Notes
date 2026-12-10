@@ -177,4 +177,6 @@
 - Osin: "You tried"
 - Osin: "Perfect timing too!"
 - Osin: "We just got some super-human prisons made and we've been in need of testing"
-- Lerit: "Fuu"
+- Lerit: "God dammit"
+
+- P
