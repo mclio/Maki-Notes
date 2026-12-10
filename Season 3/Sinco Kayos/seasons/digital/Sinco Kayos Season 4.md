@@ -403,3 +403,8 @@
 - Osin looks up
 - Something gets fired at Osin
 - Osin manages to roll out of the way
+
+- Present moment
+
+- Mexus and Vola arrive
+- Mexus heals O
