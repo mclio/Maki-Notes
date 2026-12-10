@@ -366,4 +366,8 @@
 - Vola: "Just know that there's only a sliver of a chance this is an actual good thing"
 - Mexus: "Noted"
 
-- A giant explosion
+- A giant explosion erupts right below them
+
+- Mexus: "TURN!"
+
+- Mexus makes a U-turn with his jet
