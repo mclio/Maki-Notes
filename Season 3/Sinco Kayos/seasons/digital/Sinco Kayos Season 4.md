@@ -263,6 +263,7 @@
 - Person B: "Our plans are bound to get discovered"
 - Person B: "Come on, we need to hurry up!"
 - Person A: "Coming!"
+- Person B: "Call in another group"
 
 - They leave
 
