@@ -645,7 +645,7 @@
 - On his body there are yellow veins that go from the shafen to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
 
 - Ocpi: "..."
-- Ocpi: "Where did the shafen come from?"
+- Ocpi: "Where did the Shafen come from?"
 - Osin: "Mars"
 - Ocpi: "MARS?"
 - Osin: "Mars"
