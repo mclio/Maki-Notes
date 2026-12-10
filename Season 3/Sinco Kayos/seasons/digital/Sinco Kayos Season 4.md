@@ -219,4 +219,6 @@
 - Osin: "He has been resting up"
 - Mexus: "I see"
 
+- Mexus heads to the 5th floor
 
+- Mexus: ""
