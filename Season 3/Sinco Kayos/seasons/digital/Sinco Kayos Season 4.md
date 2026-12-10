@@ -79,4 +79,5 @@
 - Tirok realized Ocpi is one of the first women to have earned a medal for their intelligence in the computer science field
 	- They get along great and nerd out
 
-- Tervigra isn't much a nerd like Tirok and Ocpi 
+- Tervigra isn't much a nerd like Tirok and Ocpi but she can help here and there
+	- She fixed a 
