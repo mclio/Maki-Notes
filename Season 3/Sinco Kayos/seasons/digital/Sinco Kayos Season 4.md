@@ -190,8 +190,8 @@
 - Lerit: "These bars won't hold us forever"
 - Mexus: "We will see"
 
-- Mexus heads upstairs
+- Mexus heads upstairs to the 5th floor
 - Tirok and Ocpi are working on improving the Messerec
 
 - Mexus: "Where's Osin?"
-- Tirok: "Training"
+- Tirok: "Training, 2nd "
