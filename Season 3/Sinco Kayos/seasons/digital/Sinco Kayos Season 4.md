@@ -169,4 +169,9 @@
 - Mexus: "Are you going to be a problem as well?"
 
 - Peno shakes their head
-- 
+
+- Lerit: "Well shit"
+
+- Osin g
+
+- Osin: "You tried"
