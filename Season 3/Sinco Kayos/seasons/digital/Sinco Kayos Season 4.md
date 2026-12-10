@@ -41,5 +41,5 @@
 - Osin: "I say we get more details on Onis powers"
 - Osin: "I don't want Togus at all"
 - Osin: "Sulas... maybe?"
-- Osin: "Gical can does"
+- Osin: "Gical can do som"
 - Osin: "Mexus, Tervigra, and Ocpi are a big yes to be"
