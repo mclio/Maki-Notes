@@ -249,4 +249,5 @@
 - Person A: "Must've gotten captured by those stupid Order Bringers"
 - Person B: "Must've"
 - Person A: "You think they have their harvesters on them?"
-- Person A: "You think they have their harvesters on them?"
+- Person B: "We were all supplied with capsules so that they could be hidden when required"
+- Person B: "If they don't then Pri"
