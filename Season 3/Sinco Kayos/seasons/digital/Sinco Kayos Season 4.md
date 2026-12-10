@@ -130,5 +130,7 @@
 - Osin speeds over and around Lerit
 - Lerit is tied up
 
-- Osin: "You all must be dumb cause we could beat you with our eyes closed"
-- Osin: "Hell, "
+- Osin: "Yall must be dumb cause we could beat you with our eyes closed"
+- Osin: "Hell, if it were just Sinco he could snap and yall would be done!"
+
+- A_
