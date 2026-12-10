@@ -351,4 +351,4 @@
 - Vola jumps straight out of a window
 - Mexus jumps out as well, activating the jetpack
 
-- Mexus and Vola 
+- Mexus and Vola fly east
