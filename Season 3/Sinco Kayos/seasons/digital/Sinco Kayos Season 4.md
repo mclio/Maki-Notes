@@ -192,3 +192,6 @@
 
 - Mexus heads upstairs
 - Tirok and Ocpi are working on improving the Messerec
+
+- Mexus: "Where's Osin?"
+- Tirok: "Training"
