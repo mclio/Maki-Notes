@@ -253,4 +253,5 @@
 - Person B: "If they don't then Prime will be pissed"
 - Person B: "Prime already doesn't like Lerit much"
 - Person A: "Good point"
-- 
+- Person A: "What if they found them?"
+- Person B: "We'll get it back"
