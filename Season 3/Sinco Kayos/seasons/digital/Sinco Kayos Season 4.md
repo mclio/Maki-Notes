@@ -370,4 +370,9 @@
 
 - Mexus: "TURN!"
 
-- Mexus makes a U-turn with his jet
+- Mexus makes a U-turn with his jetpack
+- Vola just turns and flies straight down
+
+# Part 124
+
+- 
