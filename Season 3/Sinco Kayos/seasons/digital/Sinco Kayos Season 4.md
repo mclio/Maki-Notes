@@ -690,4 +690,5 @@
 
 - Peno doesn't answer
 
-- Vola: "W"
+- Vola: "Why are you with KSF?"
+- Peno (
