@@ -681,7 +681,11 @@
 - Ocpi (frustrated): "I do not know what is causing this sickness"
 - Ocpi (frustrated): "And for all I know your powers could be accelerating it"
 - Ocpi (frustrated): "No powers"
-- Sinc"
+- Sinco: "But-"
+- Ocpi (frustrated): "No."
+- Ocpi (frustrated): "Powers."
+- Sinco: "..."
+- Sinco (reluctantly): "Okay..."
 
 # Part 129
 
