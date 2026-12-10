@@ -84,4 +84,4 @@
 	- Mexus gives him a small tip : "Don't get mad over setbacks, just roll with it"
 
 - The central console of the HQ jumps alive
-- Crimes are being reported 
+- Crimes are being reported in
