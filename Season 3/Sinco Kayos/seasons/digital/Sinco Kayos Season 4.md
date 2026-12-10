@@ -415,4 +415,4 @@
 - Osin: "Peno hasn't done anything"
 - Osin: "Bery keeps getting teleported in front of me by someone"
 - Osin: "And then a shitload of gunfire"
-- 
+- Vola: "Are we in to kill"
