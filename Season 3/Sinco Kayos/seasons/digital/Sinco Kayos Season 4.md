@@ -693,4 +693,6 @@
 - Vola: "Why are you with KSF?"
 - Peno (whispering): "Money"
 
-- Mexus: "Why do"
+- Mexus: "Why do you only attack when your brother screams at you"
+- Peno: "..."
+- Peno (whispering): "Scared"
