@@ -686,8 +686,9 @@
 - Ocpi: "You guys piss me off"
 - Tirok: "Can we do anything?"
 - Ocpi (frustrated): "It's alien tech, I don't fucking know!"
+
 - Sinco: "How about we just try and find the Krether?"
-- Sinco: "How hard could it be"
+- Sinco: "How hard could it be?"
 - Osin: "Why'd you have to say that"
 - Osin: "You're gonna jinx it"
 - Sinco: "Dude, I have more power than everyone here combined, we will be fine"
@@ -700,6 +701,8 @@
 - Ocpi (frustrated): "Powers."
 - Sinco: "..."
 - Sinco (reluctantly): "Okay..."
+- Ocpi: "Thank you"
+- Ocp
 
 # Part 129
 
