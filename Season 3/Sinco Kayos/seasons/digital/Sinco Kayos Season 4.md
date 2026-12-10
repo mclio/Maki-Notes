@@ -38,4 +38,5 @@
 - Mefina : Strength
 - Bituha : Magic ( Sinco Note: "Cryptic" )
 
-- Osin: "Mexus, Tervigra, and Ocpi"
+- Osin: "Onis isn't very descri"
+- Osin: "Mexus, Tervigra, and Ocpi woul
