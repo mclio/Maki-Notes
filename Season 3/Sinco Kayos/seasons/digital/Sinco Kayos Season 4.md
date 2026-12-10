@@ -291,5 +291,5 @@
 - Osin: "You got some fanmail?"
 
 - Person A: "We were just-"
-- Person B: "We were just walking around"
+- Person B: "We were just here to look at it u"
 
