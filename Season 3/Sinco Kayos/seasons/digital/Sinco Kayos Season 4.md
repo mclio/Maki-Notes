@@ -305,3 +305,6 @@
 - The tower shakes
 - Osin rushes downstairs to the 2nd floor
 - He senses something
+
+- Right as Osin gets downstairs he is nearly hit in the face by Bery
+- 
