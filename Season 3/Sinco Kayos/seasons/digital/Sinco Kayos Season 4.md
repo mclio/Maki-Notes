@@ -58,4 +58,5 @@
 - Tirok: "Volatile is basically our strength person"
 - Tirok: "And their strength increases with rage plus their transformations"
 
-- 
+- Osin: "Bituha?"
+- Tirok: ""
