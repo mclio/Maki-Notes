@@ -389,4 +389,6 @@
 - The teleporter teleports Bery and them away
 - Osin starts getting hit with gunfire
 
-- A bullet hits a container of 
+- A bullet hits a container of oil
+
+- A massive explosion erupts that knocks everyone away
