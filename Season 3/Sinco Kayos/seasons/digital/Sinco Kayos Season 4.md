@@ -217,3 +217,6 @@
 - Mexus: "Is he sleep?"
 - Osin: "He has been feeling under the weather for a bit"
 - Osin: "He has been resting up"
+- Mexus: "I see"
+
+
