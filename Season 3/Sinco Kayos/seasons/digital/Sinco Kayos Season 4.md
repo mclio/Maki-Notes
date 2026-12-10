@@ -672,7 +672,9 @@
 - Ocpi: "You guys piss me off"
 - Tirok: "Can we do anything?"
 - Ocpi (frustrated): "It's alien tech, I don't fucking know!"
-- Ocpi (frusrt)
+- Sinco: "How about we just try and find the Krether?"
+- Sinco: "How hard could it be"
+- Osin: "Why'd you have to sa"
 
 # Part 129
 
