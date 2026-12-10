@@ -323,4 +323,7 @@
 - The HQ alarms begin to blare
 - Osin phases through the rock wall
 - Osin jumps through the broken wall
-- Peno is flying downwards holding Bery
+- Peno is flying downwards
+	- Bery is holding on to their leg
+	- Lerit is holding onto Berys leg
+- 
