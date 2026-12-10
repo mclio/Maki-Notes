@@ -37,3 +37,5 @@
 - Poci : Weapons
 - Mefina : Strength
 - Bituha : Magic ( Sinco Note: "Cryptic" )
+
+- Osin: "Mexus, Tervigra, Ocipi"
