@@ -197,7 +197,10 @@
 - Tirok: "Training, 1st floor"
 
 - Mexus heads to the first floor
-- Osin is sitting on the floor
+- Osin is sitting on the floor, eyes closed
 - Mexus approaches slowly and silently
 
 - Osin: "I can sense you"
+- Mexus: "How'd you pull that off"
+
+- Osin begins to get up
