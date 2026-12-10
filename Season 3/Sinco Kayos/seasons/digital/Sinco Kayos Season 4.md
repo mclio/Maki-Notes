@@ -254,4 +254,4 @@
 - Person B: "Prime already doesn't like Lerit much"
 - Person A: "Good point"
 - Person A: "What if they found them?"
-- Person B: "We'll get it back"
+- Person B: "We'll get them back once we're done raiding the new HQ"
