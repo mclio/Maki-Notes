@@ -75,4 +75,5 @@
 
 - Mexus, Tervigra and Ocpi all were invited to The Order Bringers HQ and went
 - Osin showed them around the place
-- Tirok realized Ocpi is an award-winning tech 
+- Tirok realized Ocpi is an award-winning tech specialist
+	- One of the first women to have achieved it
