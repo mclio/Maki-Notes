@@ -419,7 +419,103 @@
 - Osin: "The prison clearly didn't work so yeah"
 - Vola: "Bet"
 
-#
+# Part 125
 
-- Vola transforms into their Kayos Spark form
+- Vola and Osin transform into their Kayos Spark form
 - Vola charges straight at the gun-wielders
+- Osin charges for Lerit
+
+- Bery is teleported in front of Osin
+- Bery attempts a punch on Osin but it just stops as if it hit a brick wall
+- Osin grabs Bery and tosses him to the ground
+- Lerit was about to say something but Osin just slaps him
+
+- Vola is handling the gun-wielders with ease
+- Vola taunts them constantly as they keep firing at them
+
+- Vola senses something bad
+- Vola gets hit with a bullet that reverts them to base form
+- Vola is actually below base form, their powers aren't working
+
+- Osin: "Vola!"
+
+- Mexus begins to fire his blaster at the gun-wielders
+- They're stunned and knocked out
+
+- Bery: "PENO"
+
+- Peno is startled by the scream and shoots their hand upward
+- The ground beneath Osin rises straight into the sky
+
+- Bery: "KILL HIM DAMMIT"
+
+- The ground pillar Osin splits into many tiny pieces that begin to form around Osin, creating an air-tight seal around him
+
+- Mexus points his blaster at Bery
+- He adjusts a knob on it
+
+- Mexus: "Let him out."
+
+- Peno obliges
+- Osin is freed from the ground seal
+- Mexus readjusts his knob and fires at Bery
+- Bery is stunned and knocked out
+
+- Mexus points his blaster at Peno
+
+- Mexus: "This is your last chance to not be a problem"
+
+- Peno points at Bery
+
+- Mexus: "No."
+
+- Peno sits on the ground
+
+# Part 126
+
+- Mexus grunts and walks over to Vola
+
+- Vola: "I don't know what they hit me with but my shit ain't working"
+
+- Osin reverts to base form
+- Osin yanks out the device that was fired at Vola
+
+- Osin: "I'll get dad to take a look at it"
+- Mexus: "'dad'?"
+- Osin: "Tirok"
+- Mexus: "What?"
+- Osin: "I'm not his biological son"
+- Osin: "I just call him dad"
+- Mexus: "Oh"
+
+- Mexus heads over to Peno and fires his blaster at them
+- Peno is stunned and knocked unconcious
+
+- Mexus: "This one was passive until Bery started screaming at them"
+- Mexus: "And he was also their trump card"
+
+- Mexus begins to grab Peno
+- Mexus looks embarrassed for a second as he puts them down
+
+- Mexus: ",,,she..."
+- Osin: "She?"
+- Mexus: "I accidentally touched a boob"
+- Osin: "If Peno is a she then why'd Anger-Fuel say a he?"
+- Mexus: "They're small"
+- Mexus: "And someone else probably said he"
+- Osin: "That's weird..."
+
+- Vola: "Can we go home now?"
+- Osin: "Yeah sure"
+
+- Vola jumps into the sky and starts to fly
+
+- Vola: "Thank God we learned how to fly in base"
+- Osin: "Yep"
+
+- Mexus begins to grab Peno (being careful to not touch a boob again)
+- He notices something in the corner of his eye
+- He looks up and then sees nothing
+
+- He should probably get some sleep
+- He's starting to see people
