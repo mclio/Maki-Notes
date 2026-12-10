@@ -709,9 +709,8 @@
 # Part 129
 
 - About 40 minutes has passed
-- Tirok and Ocpi all are working to create a space ship that could get them through space fast
-- Tervi 
-- Mexus (with Peno), Osin, and Vola are all in the training room
+- Tirok and Ocpi all are working to create a space ship that could get them through space fast, Tervi is working on supplying and creating resources that could help them survive
+- Mexus, Peno, Osin, and Vola are all in the training room
 
 - Osin: "So what's up with you and your brother?"
 
