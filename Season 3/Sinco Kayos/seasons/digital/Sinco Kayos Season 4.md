@@ -401,5 +401,5 @@
 - Osin tries to get up
 - Osin senses something
 - Osin looks up
-
-- Something gets
+- Something gets fired at Osin
+- Osin manages to roll out of the way
