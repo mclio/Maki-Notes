@@ -116,4 +116,8 @@
 - Osin: "Well it's a long story"
 
 - ?????: "Silence already!"
-- ?????: "I am Lerit! The leader of the new K"
+- ?????: "I am Lerit! The leader of the new KLP!"
+
+- Osin: "And that means?"
+
+- Lerit: "Kosha Libreration Program"
