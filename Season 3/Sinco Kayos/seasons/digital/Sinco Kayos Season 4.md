@@ -698,3 +698,5 @@
 - Peno (whispering): "Scared"
 - Mexus: "I see"
 
+- Vola: "What's the plan with KLP?"
+- Peno
