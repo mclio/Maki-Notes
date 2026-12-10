@@ -243,4 +243,5 @@
 - This must be important
 - Someone's here
 
-- ???: "Their trackers say the"
+- ???: "Their trackers say they're in New Nation now"
+- ???
