@@ -376,6 +376,7 @@
 # Part 124
 
 - Seconds earlier
+- Inside of 
 
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
@@ -386,4 +387,6 @@
 - Osin is punched hard in the gut
 - Osin retaliates with a kick in the jaw
 - The teleporter teleports Bery and them away
-- Osin starts getting hit with gunfire again
+- Osin starts getting hit with gunfire
+
+- A bullet hits a propaine tank
