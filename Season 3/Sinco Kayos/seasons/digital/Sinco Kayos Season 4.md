@@ -106,3 +106,4 @@
 - 4 people emerge, 3 unknown, but one of them Osin knows
 
 - Osin: "Anger-Fuel?"
+- A-F: "Osin?"
