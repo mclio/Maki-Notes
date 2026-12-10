@@ -8,7 +8,7 @@
 - Restoration efforts by The Order Bringers have speed up
 
 - Millions of villages live across the entire world now
-- The population has risen up to 8.5 million
+- The population has risen up to about 6 million
 - Technology has evolved, not by a lot but it has evolved
 - There are several religions and cultures that have formed naturally
 
