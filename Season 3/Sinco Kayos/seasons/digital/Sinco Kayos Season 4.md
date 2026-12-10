@@ -617,7 +617,10 @@
 
 # Part 128
 
-- Ocpi: "Look at you with you "
+- Ocpi: "Look at you with your pretty little wings!"
+- Ocpi: "You are my little angel!"
+
+- Ocpi starts to rub Sin
 
 - Ocpi: "So is it safe to assume Osin is a clone of Sinco"
 - Tirok, Osin & Sinco: "Yeah"
@@ -717,4 +720,4 @@
 - Mexus notices
 
 - Peno (more quiet whispering): "Super-Humans"
-- Mexus: "I say that's all we ne
+- Mexus: "I say that's all we needed"
