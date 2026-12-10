@@ -183,7 +183,9 @@
 
 - Inside The Order Bringers HQ on the 1st floor, Lerit, Bery (Still unconscious), and Peno were brought to prison, Osin insisted Anger-Fuel was chill so Mexus didn't do anything with him
 
+- Mexus has just finished
+
 - Lerit: "Once Bery gets up I promise you these bars won't hold us forever"
 - Mexus: "We will see"
 
-- 
+- Mexus leaves
