@@ -2,7 +2,7 @@
 
 # Part 116
 
-- March 1st 3 AKA
+- Feburary 28th 3 AKA
 
 - The Earth is silent, not in death, but of events
 - Restoration efforts by The Order Bringers have speed up
