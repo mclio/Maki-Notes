@@ -91,4 +91,9 @@
 - Mexus: "Yes sir!"
 
 - Osin grabs Mexus and flies both of them to South Merkath
-- The place have 
+- The place has been ravaged
+
+- An explosion emerges right in front of both Osin and Mexus
+
+- A familiar voice screams at them
+- 
