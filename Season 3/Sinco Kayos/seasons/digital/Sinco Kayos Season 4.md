@@ -63,4 +63,5 @@
 
 - Osin: "So in total"
 - Osin: "Maybe Sulas"
-- Osin: "Mexus, Tervigra, and Ocpi"
+- Osin: "Mexus, Tervigra, and Ocpi are a guaranteed yes?"
+- Tirok: "Temporary members until "
