@@ -110,4 +110,6 @@
 
 # Part 119
 
-- 
+- Mexus: "You know him?"
+- Osin: "Know him?"
+- Osin: "We were actually workin' together"
