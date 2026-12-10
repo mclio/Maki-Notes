@@ -377,7 +377,7 @@
 
 - Seconds earlier and approaching the present
 
-- Inside of South Nual, in Lisof, a fossil fuel factory
+- Inside of South Nual, in Lisof, a fossil fuel and super-human testing factory
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
 
