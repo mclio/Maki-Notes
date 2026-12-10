@@ -342,4 +342,6 @@
 - Mexus is about to go to the 1st floor when he runs into Vola
 
 - Vola: "Hello?"
-- Mexus: "I'm Mexus, one of the new "
+- Mexus: "I'm Mexus, one of the new temporary members"
+- Mexus: "Osin needs help right now"
+- Vola: ""
