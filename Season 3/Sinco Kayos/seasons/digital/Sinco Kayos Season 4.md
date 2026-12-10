@@ -27,9 +27,10 @@
 - Listed will be the persons name and something they can contribute
 - Several submissions have made it in
 
-- Onis : Weather mani
-- Togus : Bodily Function control ( Osin Note: "That's disgusting and concerning" )
+- Onis : Weather manipulation
+- Togus : Control of bodily function ( Osin Note: "That's disgusting and concerning" )
 - SulasTervigra : Telepathy
 - Gical : Ice
 - Mexus : Leadership + Healing
-- Tervigra : 
+- Tervigra : Tech assistance
+- 
