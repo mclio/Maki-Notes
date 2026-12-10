@@ -732,6 +732,7 @@
 - Mexus notices
 
 - Peno (more quiet whispering): "Super-Humans"
-- Mexus: "I say that's all we needed"
+- Mexus: "I say that's all we need to know for now"
 
-- Mexus grabs Peno
+- Mexus gets up and helps Peno up
+- Mexus picks
