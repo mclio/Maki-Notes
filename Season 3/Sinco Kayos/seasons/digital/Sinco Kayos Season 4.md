@@ -38,12 +38,16 @@
 - Mefina : Strength
 - Bituha : Magic ( Sinco Note: "Cryptic" )
 
-- Osin: "I say we get more details on Onis powers"
+- Tirok: "I say we get more details on Onis powers"
+- Osin: "Yeah"
 
 - Osin: "I don't want Togus at all"
 - Tirok: "Valid"
 
 - Osin: "Sulas... maybe?"
 - Tirok: "Maybe"
+
 - Osin: "Gical has a power Sinco does"
+- T
+
 - Osin: "Mexus, Tervigra, and Ocpi are a big yes to be"
