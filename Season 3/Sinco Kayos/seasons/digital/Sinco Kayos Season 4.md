@@ -659,8 +659,9 @@
 - Sinco lets his shirt collar go back to normal as Ocpi begins pacing around, frustrated
 
 - Ocpi (frustrated): "For all you could've known this could be turning Sinco into some otherworldly entity we don't even have a name for"
-- Ocpi (frustrated): "This power that it seems to have given him might not regulate well with his body"
-- Ocpi: 
+- Ocpi (frustrated): "This power that it seems to have given him might not be regulating well with his body"
+- Ocpi (frustrated): "How long has the Shafen been in his body"
+- Ocpi (frustrated): "I swear to god"
 - Ocpi (frustrated): "I swear to god"
 - Ocpi: "Do any of you know where these Krether Chaos Gods are?"
 - Tirok, Osin, & Sinco : "No"
