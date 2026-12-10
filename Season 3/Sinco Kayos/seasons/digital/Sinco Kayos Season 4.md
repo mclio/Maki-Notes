@@ -31,7 +31,7 @@
 - Togus : Control of bodily function ( Osin Note: "That's disgusting and concerning" )
 - Sulas : Telepathy
 - Gical : Ice
-- Mexus : Leadership + Healing ( Vola Note: "Another healer wouldn't hurt" )
+- Mexus : Leadership, Muscle,  + Healing ( Vola Note: "Another healer wouldn't hurt" )
 - Tervigra : Tech assistance
 - Ocpi : Tech girl ( Tirok Note: "I recognize that name..." )
 - Poci : Weapons
@@ -86,4 +86,4 @@
 - The central console of the HQ jumps alive
 - Crimes are being reported in South Merkath
 
-- Os
+- Tirok: "Osin, you and Mexus go"
