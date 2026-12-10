@@ -349,4 +349,6 @@
 - Mexus and Vola run to the 5th floor
 - Tervi is up, clearly disturbed by the alarms
 - Vola jumps straight out of a window
-- Mexus does the
+- Mexus jumps out as well, activating the jetpack
+
+- Mexus and Vola 
