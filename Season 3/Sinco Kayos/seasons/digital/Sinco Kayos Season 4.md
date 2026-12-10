@@ -702,7 +702,7 @@
 - Peno (whispering): "Harvest"
 - Vola (frustrated): "Harvest WHAT?"
 
-- Peno flinches at Volas fru
+- Peno flinches at Volas frustration
 - Mexus notices
 
 - Peno (more quiet whispering): "Super-Humans"
