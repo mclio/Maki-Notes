@@ -94,6 +94,6 @@
 - The place has been ravaged
 
 - An explosion emerges right in front of both Osin and Mexus
+- A familiar voice to Osin screams at them
 
-- A familiar voice screams at them
-- 
+- ??? : "Stay away"
