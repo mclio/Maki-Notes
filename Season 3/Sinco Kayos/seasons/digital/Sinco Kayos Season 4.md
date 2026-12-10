@@ -285,3 +285,9 @@
 - Osin decides to go visit Anger-Fuel, he spoke of going to East Second Devi
 - He jumps out of a window and starts flying downward
 - He notices 2 people walking slowly to the HQ
+- He flies towards them
+
+- Osin: "Hey guys!"
+- Osin: "You got some fanmail?"
+
+- Person 
