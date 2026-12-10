@@ -256,4 +256,6 @@
 - Person A: "Good point"
 - Person A: "What if they found them?"
 - Person B: "We'll get them back once we're done raiding the new HQ"
-- Person B: "We have a mission"
+- Person B: "We have a mission to complete"
+- Person B: "We need those harvesters"
+- Person B: "If Lerit and them lost ht"
