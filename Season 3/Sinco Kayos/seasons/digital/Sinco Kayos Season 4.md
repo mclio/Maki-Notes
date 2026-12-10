@@ -604,7 +604,7 @@
 
 - Sinco scream grunts
 
-- Ocpi: "H"
+- Ocpi: "Hai my little angel!"
 - Sinco (irritated): "WHO-"
 
 - Sinco turns and sees Ocpi
@@ -612,10 +612,12 @@
 - Sinco (confused): "Huh?"
 - Sinco (confused): "Ocpi?"
 - Sinco (confused): "The fuck are you doing here?"
-- Ocpi: "Temporary membership"
+- Ocpi: "I signed up for the Temporary membership"
 - Sinco: "Oh right"
 
 # Part 128
+
+- Ocpi: "Look at you with you "
 
 - Ocpi: "So is it safe to assume Osin is a clone of Sinco"
 - Tirok, Osin & Sinco: "Yeah"
@@ -715,4 +717,4 @@
 - Mexus notices
 
 - Peno (more quiet whispering): "Super-Humans"
-- Mexus: "I say that's all we needed"
+- Mexus: "I say that's all we ne
