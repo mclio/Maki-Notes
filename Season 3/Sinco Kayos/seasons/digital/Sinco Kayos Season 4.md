@@ -74,4 +74,5 @@
 - March 1st, 3 AKA
 
 - Mexus, Tervigra and Ocpi all were invited to The Order Bringers HQ and went
-- Osin showed them
+- Osin showed them around the place
+- Tirok realized Ocpi is an award-winning tech 
