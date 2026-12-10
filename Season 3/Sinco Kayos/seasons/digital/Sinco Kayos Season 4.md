@@ -355,4 +355,6 @@
 
 - Vola: "So what're we up against?"
 - Mexus: "The KLP"
-- 
+- Mexus: "The Kosha Liberation Program"
+- Vola: "Is it related to KSF?"
+- M
