@@ -181,4 +181,4 @@
 
 # Part 120
 
-- Inside The Order Bringers HQ
+- Inside The Order Bringers HQ on the 1st floor
