@@ -225,4 +225,7 @@
 - Mexus: "Anything?"
 - Tirok: "No"
 
-- Mexus goes into the 1st floor, entering the elevator 
+- Mexus goes into the 1st floor, entering the elevator down
+
+- Osin: "Cya!"
+- Mexus: "Bye"
