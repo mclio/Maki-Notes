@@ -112,4 +112,5 @@
 
 - Mexus: "You know him?"
 - Osin: "Know him?"
-- Osin: "We were actually workin' together"
+- Osin: "We were actually workin' together a like 4 years ago"
+- Osin: ""
