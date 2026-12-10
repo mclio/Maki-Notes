@@ -87,3 +87,7 @@
 - Crimes are being reported in South Merkath
 
 - Tirok: "Osin, you and Mexus go"
+- Osin: "Bet"
+- Mexus: "Yes sir!"
+
+- Osin grabs Mexus and flies him 
