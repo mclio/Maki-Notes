@@ -701,5 +701,9 @@
 - Vola: "What's the plan with KLP?"
 - Peno (whispering): "Harvest"
 - Vola (frustrated): "Harvest WHAT?"
+
+- Peno flinches at that
+- Mexus notices
+
 - Peno (more quiet whispering): "Super-Humans"
-- 
+- Mexus: "I say that's all we needed"
