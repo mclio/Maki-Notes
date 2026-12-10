@@ -33,10 +33,11 @@
 - Gical : Ice
 - Mexus : Leadership + Healing ( Vola Note: "Another healer wouldn't hurt" )
 - Tervigra : Tech assistance
-- Ocpi : Tech girl ( Tirok Note: "I recognize that name" )
+- Ocpi : Tech girl ( Tirok Note: "I recognize that name..." )
 - Poci : Weapons
 - Mefina : Strength
 - Bituha : Magic ( Sinco Note: "Cryptic" )
 
-- Osin: "Onis isn't very descri"
-- Osin: "Mexus, Tervigra, and Ocpi woul
+- Osin: "I say we get more details on Onis powers"
+- Osin: "I say we get more details on Onis powers"
+- Osin: "Mexus, Tervigra, and Ocpi wouldn't hurt"
