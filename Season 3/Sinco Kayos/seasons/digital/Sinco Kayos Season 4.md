@@ -95,4 +95,5 @@
 
 - An explosion emerges right in front of both Osin and Mexus
 
-- ?????: ""
+- ?????: "Stay away!"
+- ?????: "This world has no place for you people a"
