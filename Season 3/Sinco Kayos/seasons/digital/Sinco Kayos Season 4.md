@@ -407,4 +407,6 @@
 - Present moment
 
 - Mexus and Vola arrive
-- Mexus heals O
+- Mexus heals Osin
+
+- Osin: "Thanks"
