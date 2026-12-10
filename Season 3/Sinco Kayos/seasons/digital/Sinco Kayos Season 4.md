@@ -206,4 +206,4 @@
 - Osin begins to get up
 
 - Osin: "Vola taught me"
-- Osin: "Just gotta"
+- Osin: "Just gotta figure"
