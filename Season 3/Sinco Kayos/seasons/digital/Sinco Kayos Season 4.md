@@ -702,10 +702,13 @@
 - Sinco: "..."
 - Sinco (reluctantly): "Okay..."
 - Ocpi: "Thank you"
-- Ocp
+- Ocpi: "Now c'mon, I want you to get some rest so you don't die on us"
+
+- Sinco & Ocpi walk downstairs
 
 # Part 129
 
+- An hou
 - Tirok, Ocpi and Tervi all got to work trying to create a space ship and required supplies that could let them move quickly through space
 - Mexus (with Peno), Osin, and Vola are all in the training room
 
