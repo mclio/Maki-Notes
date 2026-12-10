@@ -620,7 +620,10 @@
 - Ocpi: "Look at you with your pretty little wings!"
 - Ocpi: "You are my little angel!"
 
-- Ocpi starts to rub Sin
+- Ocpi starts to rub Sincos head
+- Sinco starts to calm down, though he seems a little embarrassed about it
+- Osin looks away
+- 
 
 - Ocpi: "So is it safe to assume Osin is a clone of Sinco"
 - Tirok, Osin & Sinco: "Yeah"
