@@ -73,6 +73,5 @@
 
 - March 1st, 3 AKA
 
-- Mexus, Tervigra and Ocpi all were invited to The Order Bringers HQ
-
-- Osin: "Welcome to th"
+- Mexus, Tervigra and Ocpi all were invited to The Order Bringers HQ and went
+- Osin showed them
