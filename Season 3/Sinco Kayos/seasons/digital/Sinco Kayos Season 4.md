@@ -200,4 +200,4 @@
 - Osin is sitting on the floor
 - Mexus approaches slowly and silently
 
-- Osin: 
+- Osin: "I can sense you"
