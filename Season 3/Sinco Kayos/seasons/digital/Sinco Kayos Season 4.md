@@ -659,7 +659,8 @@
 - Sinco lets his shirt collar go back to normal as Ocpi begins pacing around
 
 - Ocpi: "For all you could've known this could be turning Sinco into some monster"
-- Ocpi: ""
+- Ocpi: "You didn't even try to check out what the fuck it did internally?"
+- Ocpi: "You didn't even try to check out what the fuck it did internally?"
 
 - Ocpi: "Do any of you know where these Krether Chaos Gods are?"
 - Tirok, Osin, & Sinco : "No"
