@@ -120,4 +120,5 @@
 
 - Osin: "And that means?"
 
-- Lerit: "Kosha Libreration Program"
+- Lerit: "The Kosha Liberation Program!"
+- Lerit: "We at KSF wish "
