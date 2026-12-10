@@ -632,7 +632,7 @@
 
 - Ocpi: "Why does Sinco have a glowy bit to his shirt?
 - Tirok: "That's not the shirt"
-- Tirok: "It's this 'Shefan' thingy."
+- Tirok: "It's this 'shafen' thingy."
 - Tirok: "It's the reason he's alive right now?"
 - Ocpi: "..."
 - Ocpi: "That's in his chest?"
@@ -642,17 +642,17 @@
 - Sinco (concerned): "Uh... Yeah"
 
 - Sinco lowers his shirts collar
-- On his body there are yellow veins that go from the Shefan to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
+- On his body there are yellow veins that go from the shafen to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
 
 - Ocpi: "..."
-- Ocpi: "Where did the Shefan come from?"
+- Ocpi: "Where did the shafen come from?"
 - Osin: "Mars"
 - Ocpi: "MARS?"
 - Osin: "Mars"
 - Osin: "I got led to it by one of the Krether Chaos God things"
 - Ocpi: "What?"
 - Osin: "I'd say look it up but we can't"
-- Tirok: "A God helped Osin get the Shefan so we could revive Sinco and make him 'ascend'"
+- Tirok: "A God helped Osin get the shafen so we could revive Sinco and make him 'ascend'"
 - Ocpi: "And that didn't seem suspicious?"
 - Tirok & Osin: "..."
 - Ocpi: "Well the revive part seems done"
