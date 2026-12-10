@@ -328,3 +328,7 @@
 	- Lerit is holding onto Berys leg
 
 - Osin flies after them
+
+# Part 123
+
+- Mexus 
