@@ -30,4 +30,5 @@
 - Onis : Weather control
 - Togus : Bodily Function control ( Osin Note: "That's disgusting and concerning" )
 - Tervigra : Mind control
-- Gi**glacialis**
+- Gical : Ice
+- 
