@@ -415,4 +415,9 @@
 - Osin: "Peno hasn't done anything"
 - Osin: "Bery keeps getting teleported in front of me by someone"
 - Osin: "And then a shitload of gunfire"
-- Vola: "Are we in to kill"
+- Vola: "Are we in to kill?"
+- Osin: "The prison clearly didn't work so yeah"
+- Vola: "Bet"
+
+- Vola transforms into their Kayos Spark form
+- 
