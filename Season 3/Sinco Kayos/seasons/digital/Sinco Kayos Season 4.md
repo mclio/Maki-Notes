@@ -303,4 +303,4 @@
 - Osin flies straight to the tower
 - He enters from the 5th floor windows
 - The tower shakes
-- Osin raises down
+- Osin raises downstairs to the 2nd floor 
