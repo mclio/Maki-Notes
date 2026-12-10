@@ -632,6 +632,9 @@
 - Ocpi: "I heard you've been sick Sinco"
 - Sinco: "Yeah"
 - Ocpi: "You know that's not normal right?"
+
+- Osin and Tirok both look at Sinco & Ocpi
+
 - Sinco: "..."
 - Sinco (concerned): "What do you mean by that?"
 - Ocpi: "KSF specifically bio-engineered you super-humans to have an immune system that could counteract almost everything it needed to"
