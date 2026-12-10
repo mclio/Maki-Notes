@@ -279,4 +279,5 @@
 - March 4th, 3 AKA
 - The day has started to begin
 
-- Osin wakes up in his room on the 4th floor, he heads up to the 
+- Osin wakes up in his room on the 4th floor, he heads up to the 5th floor
+- The Messerec is currently disabled
