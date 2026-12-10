@@ -72,3 +72,5 @@
 # Part 118
 
 - March 1st, 3 AKA
+
+- Mexus, Tervigra, and Ocpi
