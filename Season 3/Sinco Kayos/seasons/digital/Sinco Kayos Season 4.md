@@ -282,4 +282,4 @@
 - Osin wakes up in his room on the 4th floor, he heads up to the 5th floor
 - The Messerec is currently disabled, its upgrade is unfinished
 - Osin looks over and is startled by Tervi sleeping on a beanbag
-- Osin decides to go visit Anger-Fuel, he spoke of going to the new 
+- Osin decides to go visit Anger-Fuel, he spoke of going to East Second Devi
