@@ -172,6 +172,8 @@
 
 - Lerit: "Well shit"
 
-- Osin g
+- Osin pets Lerit
 
 - Osin: "You tried"
+- Osin: "Perfect timing too!"
+- Osin: "We just got some super-human t"
