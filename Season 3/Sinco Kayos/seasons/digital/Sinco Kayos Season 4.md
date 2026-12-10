@@ -134,4 +134,9 @@
 - Osin: "Hell, if it were just Sinco he could snap and yall would be done!"
 
 - A-F: "Sorry we had to meet again like this Osin, I didn't know it was KSF"
-- A-F: "And I didn't realize you were one of the Or"
+- A-F: "And I didn't realize you were one of the Order Bringers"
+- A-F: "Though I guess it makes sense in hindsight"
+
+- Osin: "Dude we've got a lot of catching up to do"
+
+- Osin looks at the 
