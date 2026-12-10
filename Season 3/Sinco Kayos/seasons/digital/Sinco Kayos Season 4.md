@@ -347,5 +347,6 @@
 - Vola: "Oh"
 
 - Mexus and Vola run to the 5th floor
-- Terxi
-- Vola jumps straight out of the windows
+- Tervi is up, clearly disturbed by the alarms
+- Vola jumps straight out of a window
+- Vola transforms into their Kayos Spark
