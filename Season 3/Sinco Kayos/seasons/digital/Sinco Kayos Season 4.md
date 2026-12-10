@@ -245,4 +245,5 @@
 
 - Person A: "Their trackers say they're in New Nation now"
 - Person B: "New Nation?"
-- Person B: "How'd they get th"
+- Person B: "How'd they get there so fast?"
+- Person A: "Must've gotten captured by the "
