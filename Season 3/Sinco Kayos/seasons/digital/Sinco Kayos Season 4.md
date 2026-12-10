@@ -382,4 +382,6 @@
 - Osin senses something
 - Bery gets teleported right in front of Osin
 - Osin is punched hard in the gut
-- Osin retaliates 
+- Osin retaliates with a kick in the jaw
+- The teleporter teleports Bery and them away
+- 
