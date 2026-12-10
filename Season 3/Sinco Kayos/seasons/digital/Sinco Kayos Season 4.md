@@ -192,7 +192,7 @@
 
 - Mexus heads upstairs to the 5th floor
 - Tirok and Ocpi are working on improving the Messerec
-- Tervi is working on their computer
+- Tervi is reading in a corner
 
 - Mexus: "Where's Osin?"
 - Tirok: "Training, 1st floor"
@@ -224,3 +224,5 @@
 
 - Mexus: "Anything?"
 - Tirok: "No"
+
+- Mexus heads t
