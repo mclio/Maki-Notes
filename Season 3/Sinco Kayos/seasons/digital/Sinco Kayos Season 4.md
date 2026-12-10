@@ -185,8 +185,9 @@
 
 - Mexus has finished putting Lerit, Bery, and Peno inside the prison
 
--
-- Lerit: "And once Bery gets up I promise you these bars won't hold us forever"
+- Lerit: "This isn't the last of us"
+- Lerit: "And once Bery gets up I promise you"
+- Lerit: "These bars won't hold us forever"
 - Mexus: "We will see"
 
 - Mexus heads upstairs
