@@ -740,4 +740,4 @@
 
 - Osin: "It's gonna be a long few days"
 - Osin: "I can feel it"
-- Vola: "You're tellin' me"
+- Vola (): "You're tellin' me"
