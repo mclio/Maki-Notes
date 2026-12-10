@@ -307,4 +307,6 @@
 - He senses something
 
 - Right as Osin gets downstairs he is nearly hit in the face by Bery
+- Bery attempts to kick Osin
+- Then attempts to punch Osin
 - 
