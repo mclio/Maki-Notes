@@ -38,4 +38,4 @@
 - Mefina : Strength
 - Bituha : Magic ( Sinco Note: "Cryptic" )
 
-- Osin: "Mexus, Tervigra, Ocipi"
+- Osin: "Mexus, Tervigra, and Ocpi"
