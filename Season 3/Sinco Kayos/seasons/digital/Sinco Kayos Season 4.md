@@ -421,5 +421,269 @@
 
 # Part 125
 
-- Vola transforms into their Kayos Spark form
+- Vola and Osin transform into their Kayos Spark form
 - Vola charges straight at the gun-wielders
+- Osin charges for Lerit
+
+- Bery is teleported in front of Osin
+- Bery attempts a punch on Osin but it just stops as if it hit a brick wall
+- Osin grabs Bery and tosses him to the ground
+- Lerit was about to say something but Osin just slaps him
+
+- Vola is handling the gun-wielders with ease
+- Vola taunts them constantly as they keep firing at them
+- Vola is about to actually do something when they sense something bad
+- Vola gets hit with something that reverts them to base form
+- Vola is actually below base form, their powers aren't working
+
+- Osin: "Vola!"
+
+- Mexus begins to fire his blaster at the gun-wielders
+- They're stunned and knocked out
+
+- Bery: "PENO"
+
+- Peno is startled by the scream and shoots their hand upward
+- The ground beneath Osin rises straight into the sky
+
+- Bery: "KILL HIM DAMMIT"
+
+- The ground pillar Osin splits into many tiny pieces that begin to form around Osin, creating an air-tight seal around him
+
+- Mexus points his blaster at Bery
+- He adjusts a knob on it
+
+- Mexus: "Let him out."
+
+- Peno obliges
+- Osin is freed from the ground seal
+- Mexus readjusts his knob and fires at Bery
+- Bery is stunned and knocked out
+
+- Mexus points his blaster at Peno
+
+- Mexus: "This is your last chance to not be a problem"
+
+- Peno walks over to Bery and points at him
+
+- Peno (whispering): "Can I grab my brother?"
+
+- Mexus is a little shocked by Penos voice but recomposes
+
+- Mexus: "No."
+
+- Peno sits on the ground
+
+# Part 126
+
+- Mexus grunts and walks over to Vola
+
+- Vola: "I don't know what they hit me with but my shit ain't working"
+
+- Osin reverts to base form
+- Osin yanks out the device that was fired at Vola
+
+- Osin: "I'll get dad to take a look at it"
+- Mexus: "'dad'?"
+- Osin: "Tirok"
+- Mexus: "What?"
+- Osin: "I'm not his biological son"
+- Osin: "I just call him dad"
+- Mexus: "Oh"
+
+- Mexus heads over to Peno and fires his blaster at them
+- Peno is stunned and knocked unconscious
+
+- Mexus: "This one was passive until Bery started screaming at them"
+- Mexus: "And he was also their trump card"
+
+- Mexus begins to grab Peno
+- Mexus looks embarrassed for a second as he puts them down
+
+- Mexus: "...she..."
+- Osin: "She?"
+- Mexus: "Not only do they have a feminine voice"
+- Mexus: "...I accidentally touched a boob"
+- Osin: "If Peno is a she then why'd Anger-Fuel say a he?"
+- Mexus: "They're unusually small and hard to notice, maybe they're wearing a binder"
+- Mexus: "And someone else probably said he and Anger-Fuel just accepted that as fact"
+- Osin: "That's weird..."
+
+- Vola: "Can we go home now?"
+- Osin: "Yeah sure"
+
+- Vola jumps into the sky and starts to fly
+
+- Vola: "Thank God we learned how to fly in base"
+- Osin: "Yep"
+
+- Vola and Osin fly away
+
+- Mexus grabs Peno (being careful to not touch a boob again)
+- He looks around for pockets and finds them on the ass
+- He hesitates for a second but proceeds to check Penos pockets
+- Nothing
+- He puts Peno over his shoulder
+- He goes over to Bery and checks his pockets
+- Nothing
+- He goes over to Lerit and checks his pockets
+- Nothing
+- He looks up at the countless unconscious people
+
+- Mexus (internally): "I am not checking all of those ass pockets"
+
+- Mexus contemplates killing both Bery and Lerit
+- Though that would be a cowardly way to win a battle
+- And he's tired
+
+- He notices something in the corner of his eye
+- He looks up and then sees nothing
+
+- He definitely needs to get some sleep
+- He's starting to see people
+
+# Part 127
+
+- At the Order Bringers HQ
+- Tirok, Ocpi, Tervi, Osin and Vola are all on the 5th floor
+- Tirok and Ocpi are analyzing the device that Vola was shot with
+- Osin and Vola are just waiting
+- Tervi is reading
+
+- Tirok: "It's clearly a prototype..."
+- Ocpi: "A prototype of a device that..."
+- Ocpi: "In Laymans terms..."
+- Ocpi: "Disables your powers temporarily"
+- Ocpi: "Though who knows how long until it would be permanently"
+- Osin: "Anyway to undo it like... right now?"
+- Tirok & Ocpi: "Reestablish the connection between the body and the powers"
+- Tirok: "It just severs the connection"
+- Tirok: "And the temporary part is because the body will eventually reestablish it"
+- Tirok: "How long until then?"
+- Tirok: "..."
+- Tirok: "I don't know..."
+- Ocpi: "I do"
+- Ocpi: "1 - 7 days"
+
+- Volas face contorts into one of immense fear
+
+- Ocpi: "Though this is a small sever"
+- Ocpi: "I'll give it 1 - 2 days"
+- Osin: "How the fuck do you know this shit?"
+- Ocpi: "I used to work at KSF before the whole Kayos thing, the first one"
+
+- Vola facepalms
+
+- Vola (quiet whisper): "Should've seen that coming"
+- Ocpi: "After that the company was dead cause they had too many repairs to do..."
+- Ocpi: "I did manage to save some of the research from the wreckage though"
+- Vola (frustrated): "How the fuck did you KSF people survive?"
+- Ocpi: "Underground bunker"
+- Vola: "..."
+- Vola (whisper): "Should've seen that coming..."
+- Tirok: "Great minds-"
+- Vola (interrupting + snapping, frustrated): "Do NOT call them great."
+
+- Vola walks downstairs
+
+- Osin: "If it wasn't obvious-"
+- Ocpi (interrupting): "They hate KSF"
+- Ocpi: "I know"
+- Ocpi: "I worked there"
+- Ocpi: "I don't know how it was legally allowed"
+- Ocpi: "I just got paid to do research on people we created from some magical emerald we found"
+- Ocpi: "You actually remind me of one of the people we created there..."
+
+- Sinco walks upstairs
+
+- Sinco (irritated): "Is the noise over?"
+- Sinco (irritated): "All I hear is alarms and running and thumps and booms..."
+- Sinco (irritated): "Then the fucking building shook"
+- Sinco (irritated): "ARE WE DONE?"
+- Tirok: "For now"
+
+- Sinco scream grunts
+
+- Ocpi: "Hey Sinco"
+- Sinco (irritated): "H-"
+- Sinco (confused): "Huh?"
+- Sinco (confused): "Ocpi?"
+- Sinco (confused): "The fuck are you doing here?"
+- Ocpi: "Temporary membership"
+- Sinco: "Oh right"
+
+# Part 128
+
+- Ocpi: "So is it safe to assume Osin is a clone of Sinco"
+- Tirok, Osin & Sinco: "Yeah"
+- Ocpi: "Got it"
+
+- Ocpi: "I heard you've been sick Sinco"
+- Sinco: "Yeah"
+- Ocpi: "You know that's not normal right?"
+- Sinco: "..."
+- Sinco (concerned): "What do you mean by that?"
+- Ocpi: "KSF specifically bio-engineered you super-humans to have an immune system that could counteract almost everything it needed to"
+- Ocpi: "Which was mostly sicknesses and infections"
+- Osin: "What does that mean?"
+- Ocpi: "This isn't a normal sickness"
+
+- Ocpi looks at Sinco and Osins outfits real fast
+
+- Ocpi: "Why does Sinco have a glowy bit to his shirt?
+- Tirok: "That's not the shirt"
+- Tirok: "It's this 'shafen' thingy."
+- Tirok: "It's the reason he's alive right now?"
+- Ocpi: "..."
+- Ocpi: "That's in his chest?"
+- Tirok: "Yes?"
+
+- Ocpi: "Sinco can you lift your shirt up or lower the collar for me please?"
+- Sinco (concerned): "Uh... Yeah"
+
+- Sinco lowers his shirts collar
+- On his body there are yellow veins that go from the shafen to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
+
+- Ocpi: "..."
+- Ocpi: "Where did the shafen come from?"
+- Osin: "Mars"
+- Ocpi: "MARS?"
+- Osin: "Mars"
+- Osin: "I got led to it by one of the Krether Chaos God things"
+- Ocpi: "What?"
+- Osin: "I'd say look it up but we can't"
+- Tirok: "A God helped Osin get the shafen so we could revive Sinco and make him 'ascend'"
+- Ocpi: "And that didn't seem suspicious?"
+- Tirok & Osin: "..."
+- Ocpi: "Well the revive part seems done"
+- Ocpi: "Maybe this is related to the ascent"
+- Ocpi: "Is it supposed to make you sick?"
+- Sinco: "How would I know?"
+
+- Sinco stops pulling down his collar as Ocpi begins pacing around
+
+- Ocpi: "Do any of you know where these Krether Chaos Gods are?"
+- Tirok, Osin, & Sinco : "No"
+- Ocpi: "..."
+- Ocpi (whisper): "This is not how I expected this day to go."
+- Tirok: "Can we do anything?"
+- Ocpi: "Well this is clearly alien tech so I don't fucking know!"
+- Tervi: "Put him in an impetum tube"
+
+- Everyone looks over at Tervi
+
+- Tervi: "Put him to sleep and put him in an impetum tube"
+- Tervi: "It should keep him in his current state until we can figure something out"
+
+- Ocpi looks at Sinco
+- Sinco looks at Ocpi
+
+- Sinco: "I'd prefer that over dying"
+
+# Part 129
+
+- Sinco was given melatonin and put in an impetum tube
+- Tirok, Ocpi and Tervi all got to work trying to create a space ship and required supplies that could let them move quickly through space
+- Mexus (with Peno), Osin, and Vola are all in the training room
+
+- Osin: "So what's up with you and your brother?"
