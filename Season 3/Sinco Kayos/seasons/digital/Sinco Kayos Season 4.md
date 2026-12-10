@@ -28,4 +28,6 @@
 - Several submissions have made it in
 
 - Onis : Weather control
-- Togus : Bodily Function control ( Tirok Note: "That's disgusting and concerning" )
+- Togus : Bodily Function control ( Osin Note: "That's disgusting and concerning" )
+- Tervigra : Mind control
+- 
