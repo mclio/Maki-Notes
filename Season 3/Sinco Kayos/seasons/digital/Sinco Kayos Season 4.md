@@ -80,4 +80,4 @@
 	- They get along great and nerd out
 
 - Tervigra isn't much a nerd like Tirok and Ocpi but she's still helpful
-	- She fixed a small issue with the new Messerec where it failed to properly regulate power
+	- She fixed an issue with the new Messerec where it failed to properly regulate power, which would've caused 
