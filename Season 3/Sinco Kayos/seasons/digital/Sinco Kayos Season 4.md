@@ -51,4 +51,4 @@
 - Tirok: "Mexus is a g"
 
 - Osin: "Mexus, Tervigra, and Ocpi are a big yes to me"
-- Tirok: 
+- Tirok: "Yep"
