@@ -2,7 +2,7 @@
 
 # Part 116
 
-- Feburary 28th 3 AKA
+- February 28th 3 AKA
 
 - The Earth is silent, not in death, but of events
 - Restoration efforts by The Order Bringers have speed up
@@ -67,4 +67,4 @@
 - Tirok: "Temporary members until they prove fully useful and trustful"
 
 - Osin: "We can check in with Onis and Bituha another time"
-- Tirok: "I will make"
+- Tirok: "I will make the announcements of the new temporary members"
