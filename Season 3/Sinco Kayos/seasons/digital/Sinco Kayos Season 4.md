@@ -204,3 +204,6 @@
 - Mexus: "How'd you pull that off"
 
 - Osin begins to get up
+
+- Osin: "Vola taught me"
+- Osin: "Just gotta"
