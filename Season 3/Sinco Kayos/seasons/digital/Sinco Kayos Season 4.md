@@ -31,7 +31,7 @@
 - Togus : Control of bodily function ( Osin Note: "That's disgusting and concerning" )
 - Sulas : Telepathy
 - Gical : Ice
-- Mexus : Leadership, Muscle,  + Healing ( Vola Note: "Another healer wouldn't hurt" )
+- Mexus : Leadership, Muscle, and Healing ( Vola Note: "Another healer wouldn't hurt" )
 - Tervigra : Tech assistance
 - Ocpi : Tech girl ( Tirok Note: "I recognize that name..." )
 - Poci : Weapons
@@ -80,7 +80,7 @@
 - Tervigra isn't much a nerd like Tirok and Ocpi but she's still helpful
 	- She fixed an issue with the new Messerec where it failed to properly regulate power, which would've caused it to overload after a few uses
 
-- Osin looks up to Mexus a tiny bit, he wishes he could lead like that
+- Osin looks up to Mexus a tiny bit, he wishes he could lead like them
 	- Mexus gives him a small tip : "Don't get mad over setbacks, just roll with it"
 
 - The central console of the HQ jumps alive
