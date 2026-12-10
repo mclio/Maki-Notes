@@ -66,4 +66,4 @@
 - Osin: "Mexus, Tervigra, and Ocpi are a guaranteed yes?"
 - Tirok: "Temporary members until they prove fully useful and trustful"
 
-- Osin: "We can check in with Onis, "
+- Osin: "We can check in with Onis and Bituha another time"
