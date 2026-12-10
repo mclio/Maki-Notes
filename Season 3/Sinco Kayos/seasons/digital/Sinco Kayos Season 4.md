@@ -147,4 +147,6 @@
 - ????: "Unlike the bomb for brains, I believe in the KLPs mission"
 
 - The mystery man hits Osin
-- Osin is actual
+- Osin is actually sent backwards by this
+
+- Osin: "Yo Bomb"
