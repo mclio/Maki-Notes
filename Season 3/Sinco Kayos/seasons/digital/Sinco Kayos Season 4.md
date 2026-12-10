@@ -214,4 +214,5 @@
 - Osin: "Hm?"
 - Mexus: "Where is this 'Sinco' fellow you mentioned?"
 - Osin: "In his room, 4th floor"
-- 
+- Mexus: "Is he sleep?"
+- Osin: "He has been "
