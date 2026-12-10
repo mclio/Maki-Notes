@@ -464,7 +464,11 @@
 
 - Mexus: "This is your last chance to not be a problem"
 
-- Peno points at Bery
+- Peno walks over to Bery and points at him
+
+- Peno (whispering): "Can I grab my brother?"
+
+- Mexus is a little shocked by Penos voice but recomposes
 
 - Mexus: "No."
 
@@ -488,7 +492,7 @@
 - Mexus: "Oh"
 
 - Mexus heads over to Peno and fires his blaster at them
-- Peno is stunned and knocked unconcious
+- Peno is stunned and knocked unconscious
 
 - Mexus: "This one was passive until Bery started screaming at them"
 - Mexus: "And he was also their trump card"
@@ -496,12 +500,13 @@
 - Mexus begins to grab Peno
 - Mexus looks embarrassed for a second as he puts them down
 
-- Mexus: ",,,she..."
+- Mexus: "...she..."
 - Osin: "She?"
-- Mexus: "I accidentally touched a boob"
+- Mexus: "Not only do they have a feminine voice"
+- Mexus: "...I accidentally touched a boob"
 - Osin: "If Peno is a she then why'd Anger-Fuel say a he?"
-- Mexus: "They're small"
-- Mexus: "And someone else probably said he"
+- Mexus: "They're unusually small and hard to notice, maybe they're wearing a binder"
+- Mexus: "And someone else probably said he and Anger-Fuel just accepted that as fact"
 - Osin: "That's weird..."
 
 - Vola: "Can we go home now?"
@@ -512,9 +517,29 @@
 - Vola: "Thank God we learned how to fly in base"
 - Osin: "Yep"
 
-- Mexus begins to grab Peno (being careful to not touch a boob again)
+- Vola and Osin fly away
+
+- Mexus grabs Peno (being careful to not touch a boob again)
+- He looks around for pockets and finds them on the ass
+- He hesitates for a second but proceeds to check Penos pockets
+- Nothing
+- He puts Peno over his shoulder
+- He goes over to Bery and checks his pockets
+- Nothing
+- He goes over to Lerit and checks his pockets
+- Nothing
+- He looks up at the countless unconscious people
+
+- Mexus (internally): "I am not checking all of those ass pockets"
+
+- Mexus contemplates killing both Bery and Lerit
+- Though that would be a cowardly way to win a battle
+- And he's tired
+
 - He notices something in the corner of his eye
 - He looks up and then sees nothing
 
-- He should probably get some sleep
+- He definitely needs to get some sleep
 - He's starting to see people
+
+# Part 127
