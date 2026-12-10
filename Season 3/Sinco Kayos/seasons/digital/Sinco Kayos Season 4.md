@@ -56,4 +56,4 @@
 
 - Osin: "Mefina?"
 - Tirok: "Volatile is basically our strength person"
-- Tirok: "And their strength incre"
+- Tirok: "And their strength increases with rage plus their transformations"
