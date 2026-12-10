@@ -102,4 +102,7 @@
 - Osin: "Why don't you come out and try!"
 - Mexus (Whispering): "Don't taunt, it shows too much overconfidence"
 
-- Osin grumbles at this but stops when he no
+- Osin grumbles at this but stops when he notices someone familiar
+- 4 people emerge, 3 unknown, but one of them Osin knows
+
+- Osin: "Anger-Fuel?"
