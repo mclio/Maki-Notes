@@ -391,4 +391,9 @@
 
 - A bullet hits a container of oil
 
+- Osin: "Shit"
+
 - A massive explosion erupts that knocks everyone away
+
+- Osin is hurt the most by it
+- 
