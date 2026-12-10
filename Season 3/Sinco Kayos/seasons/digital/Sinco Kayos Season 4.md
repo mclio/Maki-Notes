@@ -656,10 +656,9 @@
 - Ocpi: "And that didn't seem suspicious?"
 - Tirok & Osin: "..."
 
-- Sinco lets his shirt collar go back to normal as Ocpi begins pacing around
+- Sinco lets his shirt collar go back to normal as Ocpi begins pacing around, frustrated
 
-- Ocpi (frustrated): "For all you could've known this could be turning Sinco into some monster"
-- Ocpi (frustrated): "You didn't even try to check out what the fuck it did internally?"
+- Ocpi (frustrated): "For all you could've known this could be turning Sinco into some otherworldly entity we don't even have a name for"
 - Ocpi (frustrated): "This power that it seems to have given him might not regulate well with his body"
 - Ocpi: 
 - Ocpi (frustrated): "I swear to god"
