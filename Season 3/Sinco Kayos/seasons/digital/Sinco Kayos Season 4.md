@@ -262,3 +262,10 @@
 - Person B: "Actually if that Tirok dude got his hands on it we're fucked"
 - Person B: "Our plans are bound to get discovered"
 - Person B: "Come on, we need to hurry up!"
+- Person A: "Coming!"
+
+- They leave
+
+- Mexus: "Shit"
+
+
