@@ -181,7 +181,7 @@
 
 # Part 120
 
-- Inside The Order Bringers HQ on the 1st floor, Lerit, Bery (Still unconscious), and Peno were brought to prison, Osin insisted Anger-Fuel was chill so Mexus didn't do anything with him
+- Inside The Order Bringers HQ on the 2nd floor, Lerit, Bery (Still unconscious), and Peno were brought to prison, Osin insisted Anger-Fuel was chill so Mexus didn't do anything with him
 
 - Mexus has finished putting Lerit, Bery, and Peno inside the prison
 
@@ -194,4 +194,6 @@
 - Tirok and Ocpi are working on improving the Messerec
 
 - Mexus: "Where's Osin?"
-- Tirok: "Training, 2nd "
+- Tirok: "Training, 1st floor"
+
+
