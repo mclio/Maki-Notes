@@ -122,8 +122,10 @@
 
 - Lerit: "The Kosha Liberation Program!"
 - Lerit: "We at KSF wish to liberate the world of the influence of you 'Order Bringers'!"
+- A-F (outloud but to himself): "KSF!?"
 - Lerit: "You hold too much control over the world now!"
 
 - Osin: "Okay dude..."
 
-- Osin speeds over and around to Lerit
+- Osin speeds over and around Lerit
+- Lerit is tied up
