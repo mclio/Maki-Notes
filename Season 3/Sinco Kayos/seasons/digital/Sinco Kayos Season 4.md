@@ -298,3 +298,6 @@
 - Something loud comes from the tower
 
 - Osin: "Uhh"
+- Osin: "I'll be back"
+
+- Osin flies straight to the tower
