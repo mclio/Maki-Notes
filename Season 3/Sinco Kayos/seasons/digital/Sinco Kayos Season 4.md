@@ -380,4 +380,5 @@
 
 - Osin: "There ain't no way there isn't some trickery going on here"
 
-- Osin charge
+- Osin speeds to a soldier, kicks them and goes to the next
+- Osin gets interr
