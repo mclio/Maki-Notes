@@ -209,3 +209,6 @@
 - Osin: "Just gotta feel the world around you instead of just feeling yourself"
 - Mexus: "A form of meditation?"
 - Osin: "I'd say so yeah"
+
+- Mexus: "Question"
+- Osin: "Hm?"
