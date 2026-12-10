@@ -738,4 +738,6 @@
 - Mexus gets up and helps Peno up
 - They hold hands as Mexus brings Peno upstairs
 
-- Osin: "It's"
+- Osin: "It's gonna be a long few days"
+- Osin: "I can feel it"
+- Vola: "You're tellin' me"
