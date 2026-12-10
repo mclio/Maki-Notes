@@ -679,6 +679,9 @@
 - Sinco: "Dude, I have more power than everyone here combined, we will be fine"
 - Ocpi (frustrated): "No sir!"
 - Ocpi (frustrated): "I do not know what is causing this sickness"
+- Ocpi (frustrated): "And for all I know your powers could be accelerating it"
+- Ocpi (frustrated): "No powers"
+- Sinc"
 
 # Part 129
 
