@@ -234,4 +234,4 @@
 
 - Mexus walks to South Merkath
 
-- By the time he arrives
+- By the time he arrives, so has night
