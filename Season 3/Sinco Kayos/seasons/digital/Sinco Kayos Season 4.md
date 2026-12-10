@@ -143,4 +143,4 @@
 
 - Osin: "So were you two also tricked or...?"
 
-- ????: ""
+- ????: "Unlike the bomb for brains, I believe in the KLP"
