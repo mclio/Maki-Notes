@@ -346,4 +346,6 @@
 - Mexus: "Osin needs help right now"
 - Vola: "Oh"
 
-- Mexus and Vola run 
+- Mexus and Vola run to the 5th floor
+- Terxi
+- Vola jumps straight out of the windows
