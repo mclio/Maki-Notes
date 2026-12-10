@@ -380,4 +380,6 @@
 
 - Osin speeds to a soldier, kicks them and goes to the next
 - Osin senses something
-- Osin gets interrupted by Bery, now in his face
+- Bery gets teleported right in front of Osin
+- Osin is punched hard in the gut
+- Osin retaliates 
