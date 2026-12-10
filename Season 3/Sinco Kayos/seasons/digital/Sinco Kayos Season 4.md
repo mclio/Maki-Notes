@@ -283,4 +283,5 @@
 - The Messerec is currently disabled, its upgrade is unfinished
 - Osin looks over and is startled by Tervi sleeping on a beanbag
 - Osin decides to go visit Anger-Fuel, he spoke of going to East Second Devi
-- He jumps out of a window and starts flying down
+- He jumps out of a window and starts flying downward
+- He notices 2 people walking slowly to the HQ
