@@ -346,5 +346,4 @@
 - Mexus: "Osin needs help right now"
 - Vola: "Oh"
 
-- Mexus runs to the 1st floor
-- Vola 
+- Mexus and Vola run 
