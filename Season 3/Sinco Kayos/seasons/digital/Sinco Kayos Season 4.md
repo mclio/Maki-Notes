@@ -597,7 +597,7 @@
 - Sinco walks upstairs
 
 - Sinco (irritated): "Is the noise over?"
-- Sinco (irritated): "All I hear is alarms and running and thumbs and booms..."
+- Sinco (irritated): "All I hear is alarms and running and thumps and booms..."
 - Sinco (irritated): "Then the fucking building shook"
 - Sinco (irritated): "ARE WE DONE?"
 - Tirok: "For now"
@@ -611,3 +611,71 @@
 - Sinco (confused): "The fuck are you doing here?"
 - Ocpi: "Temporary membership"
 - Sinco: "Oh right"
+
+# Part 128
+
+- Ocpi: "So is it safe to assume Osin is a clone of Sinco"
+- Tirok, Osin & Sinco: "Yeah"
+- Ocpi: "Got it"
+
+- Ocpi: "I heard you've been sick Sinco"
+- Sinco: "Yeah"
+- Ocpi: "You know that's not normal right?"
+- Sinco: "..."
+- Sinco (concerned): "What do you mean by that?"
+- Ocpi: "KSF specifically bio-engineered you super-humans to have an immune system that could counteract almost everything it needed to"
+- Ocpi: "Which was mostly sicknesses and infections"
+- Osin: "What does that mean?"
+- Ocpi: "This isn't a normal sickness"
+
+- Ocpi looks at Sinco and Osins outfits real fast
+
+- Ocpi: "Why does Sinco have a glowy bit to his shirt?
+- Tirok: "That's not the shirt"
+- Tirok: "It's this 'Shefan' thingy."
+- Tirok: "It's the reason he's alive right now?"
+- Ocpi: "..."
+- Ocpi: "That's in his chest?"
+- Tirok: "Yes?"
+
+- Ocpi: "Sinco can you lift your shirt up or lower the collar for me please?"
+- Sinco (concerned): "Uh... Yeah"
+
+- Sinco lowers his shirts collar
+- On his body there are yellow veins that go from the Shefan to his head that fade in and out at just the right positions to be unnoticeable with his shirt on
+
+- Ocpi: "..."
+- Ocpi: "Where did the Shefan come from?"
+- Osin: "Mars"
+- Ocpi: "MARS?"
+- Osin: "Mars"
+- Osin: "I got led to it by one of the Krether Chaos God things"
+- Ocpi: "What?"
+- Osin: "I'd say look it up but we can't"
+- Tirok: "A God helped Osin get the Shefan so we could revive Sinco and make him 'ascend'"
+- Ocpi: "And that didn't seem suspicious?"
+- Tirok & Osin: "..."
+- Ocpi: "Well the revive part seems done"
+- Ocpi: "Maybe this is related to the ascent"
+- Ocpi: "Is it supposed to make you sick?"
+- Sinco: "How would I know?"
+
+- Sinco stops pulling down his collar as Ocpi begins pacing around
+
+- Ocpi: "Do any of you know where these Krether Chaos Gods are?"
+- Tirok, Osin, & Sinco : "No"
+- Ocpi: "..."
+- Ocpi (whisper): "This is not how I expected this day to go."
+- Tirok: "Can we do anything?"
+- Ocpi: "Well this is clearly alien tech so I don't fucking know!"
+- Tervi: "Put him in an impetum tube"
+
+- Everyone looks over at Tervi
+
+- Tervi: "Put him to sleep and put him in an impetum tube"
+- Tervi: "It should keep him in his current state until we can figure something out"
+
+- Ocpi looks at Sinco
+- Sinco looks at Ocpi
+
+- Sinco: "I'd prefer that over dying"
