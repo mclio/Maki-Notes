@@ -212,3 +212,5 @@
 
 - Mexus: "Question"
 - Osin: "Hm?"
+- Mexus: "Where is this 'Sinco' fellow you mentioned?"
+- Osin: "In his room"
