@@ -96,4 +96,7 @@
 - An explosion emerges right in front of both Osin and Mexus
 
 - ?????: "Stay away!"
-- ?????: "This world has no place for you people a"
+- ?????: "This world has no place for you people acting as a government!"
+- ?????: "We will make the Earth return to its former glory!"
+
+- 
