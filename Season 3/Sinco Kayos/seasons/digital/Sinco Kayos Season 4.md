@@ -90,4 +90,5 @@
 - Osin: "Bet"
 - Mexus: "Yes sir!"
 
-- Osin grabs Mexus and flies him 
+- Osin grabs Mexus and flies both of them to South Merkath
+- The place have 
