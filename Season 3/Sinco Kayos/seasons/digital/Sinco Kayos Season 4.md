@@ -39,5 +39,7 @@
 - Bituha : Magic ( Sinco Note: "Cryptic" )
 
 - Osin: "I say we get more details on Onis powers"
-- Osin: "I say we get more details on Onis powers"
+- Osin: "I don't want Togus at all"
+- Osin: "Sulas... maybe?"
+- Os
 - Osin: "Mexus, Tervigra, and Ocpi wouldn't hurt"
