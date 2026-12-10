@@ -273,3 +273,7 @@
 - Mexus: "Shit"
 
 - Mexus begins to run to New Nation, he tries to go the shortest path possible to try and get ahead of the people
+
+# Part 122
+
+- 
