@@ -353,4 +353,6 @@
 
 - Mexus and Vola fly east
 
+- Vola: "So what're we up against?"
+- Mexus: "The KLP"
 - 
