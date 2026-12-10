@@ -363,4 +363,4 @@
 - Vola: "That's my bet"
 - Mexus: "I know not much of KSF so I apologize for my lack of conversation on it"
 - Vola: "All good"
-- Vola: ""
+- Vola: "Just know that there's only a sliver of a"
