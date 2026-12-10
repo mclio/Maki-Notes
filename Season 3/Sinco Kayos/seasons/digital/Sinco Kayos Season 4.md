@@ -410,4 +410,7 @@
 - Mexus heals Osin
 
 - Osin: "Thanks"
-- Mexus: "What's the situat"
+- Mexus: "What's the situation?"
+- Osin: "Lerit has no powers"
+- Osin: "Peno hasn't done anyth"
+- Osin: "Bery"
