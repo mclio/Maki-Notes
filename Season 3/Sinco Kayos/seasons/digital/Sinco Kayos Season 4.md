@@ -47,7 +47,8 @@
 - Osin: "Sulas... maybe?"
 - Tirok: "Maybe"
 
-- Osin: "Gical has a power Sinco does"
-- T
+- Tirok: "Gical has a power that Sinco does too"
+- Tirok: "Mexus is a g"
 
-- Osin: "Mexus, Tervigra, and Ocpi are a big yes to be"
+- Osin: "Mexus, Tervigra, and Ocpi are a big yes to me"
+- Tirok: 
