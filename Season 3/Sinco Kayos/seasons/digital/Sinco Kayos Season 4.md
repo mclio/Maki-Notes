@@ -94,7 +94,5 @@
 - The place has been ravaged
 
 - An explosion emerges right in front of both Osin and Mexus
-- A voice to Osin screams at them
 
-- ???: "Stay away pests!"
-- ???: "We're "
+- ?????: ""
