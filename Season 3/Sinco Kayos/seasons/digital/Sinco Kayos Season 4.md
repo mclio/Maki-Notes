@@ -249,7 +249,7 @@
 - Person A: "Must've gotten captured by those stupid Order Bringers"
 - Person B: "Must've"
 - Person A: "You think they have their harvesters on them?"
-- Person B: "We were all supplied with capsules "
+- Person B: "We were all supplied with compression capsules to prevent losing them"
 - Person B: "If they don't then Prime will be pissed"
 - Person B: "Prime already doesn't like Lerit much"
 - Person B: "Good point"
