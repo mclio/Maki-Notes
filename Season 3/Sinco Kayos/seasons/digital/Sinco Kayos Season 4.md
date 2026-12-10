@@ -376,7 +376,7 @@
 # Part 124
 
 - Seconds earlier
-- Inside of South Nual, a 
+- Inside of South Nual, Lisofa fossil fuel factory
 
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
@@ -389,4 +389,4 @@
 - The teleporter teleports Bery and them away
 - Osin starts getting hit with gunfire
 
-- A bullet hits a 
+- A bullet hits a container of 
