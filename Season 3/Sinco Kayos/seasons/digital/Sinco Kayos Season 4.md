@@ -258,4 +258,5 @@
 - Person B: "We'll get them back once we're done raiding the new HQ"
 - Person B: "We have a mission to complete"
 - Person B: "We need those harvesters"
-- Person B: "If Lerit and them lost ht"
+- Person B: "If Lerit and them lost them then we're fucked"
+- Person B: "Actually if that Tirok dude got his hands on it we're fucked"
