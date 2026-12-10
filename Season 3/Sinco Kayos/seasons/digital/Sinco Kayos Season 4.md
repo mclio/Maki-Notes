@@ -149,4 +149,5 @@
 - The mystery man hits Osin
 - Osin is actually sent backwards by this
 
-- Osin: "Yo Bomb"
+- Osin: "Yo Anger-Fuel! Who are these people?"
+- Anger-Fuel: "Bery is the guy who just punched you and "
