@@ -235,3 +235,4 @@
 - Mexus walks to South Merkath
 
 - By the time he arrives, so has night
+- He inspects the damages from the KLP
