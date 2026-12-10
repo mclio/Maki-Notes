@@ -238,4 +238,4 @@
 - He inspects the damages from the KLP
 - It's messy and the only leftover of any casualties is dead skin and clothes that're everywhere
 - Mexus finds a device in one of the houses
-- Its appearance is close to a 
+- By its appearance alone Mexus figures i
