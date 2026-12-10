@@ -376,7 +376,7 @@
 # Part 124
 
 - Seconds earlier
-- Inside of South Nual, a tech 
+- Inside of South Nual, a 
 
 - Osin is fighting an army of KLP soldiers
 - Osin is losing
@@ -389,4 +389,4 @@
 - The teleporter teleports Bery and them away
 - Osin starts getting hit with gunfire
 
-- A bullet hits a propaine tank
+- A bullet hits a 
