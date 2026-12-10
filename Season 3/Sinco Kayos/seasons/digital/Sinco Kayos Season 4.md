@@ -335,4 +335,7 @@
 - He sees Osin flying after Peno, Bery, and Lerit
 - Person A and B are following them from the ground
 
-- Mexus 
+- Mexus heads up the elevator
+- Mexus runs to storage, 3rd floor
+
+
