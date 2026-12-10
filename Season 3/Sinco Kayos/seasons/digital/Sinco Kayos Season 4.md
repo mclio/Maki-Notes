@@ -196,4 +196,5 @@
 - Mexus: "Where's Osin?"
 - Tirok: "Training, 1st floor"
 
-
+- Mexus heads to the first floor
+- 
