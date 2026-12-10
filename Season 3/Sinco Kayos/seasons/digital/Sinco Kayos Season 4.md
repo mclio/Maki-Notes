@@ -290,4 +290,5 @@
 - Osin: "Hey guys!"
 - Osin: "You got some fanmail?"
 
-- Person 
+- Person A: "We were just going tooo"
+-
