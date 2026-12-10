@@ -358,4 +358,7 @@
 - Mexus: "The Kosha Liberation Program"
 - Vola: "Is it related to KSF?"
 - Mexus: "Yes"
-- Vola: "Liberate my ass, they probably just want power so they "
+- Vola: "Liberate my ass"
+- Vola: "They want power so they can experiment on everyone"
+- Vola: "That's my bet"
+- Mexus: 
