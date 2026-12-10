@@ -311,4 +311,6 @@
 - Then attempts to punch Osin
 - Osin tases Bery
 
-- Bery: "Peno"
+- Bery: "Peno!!"
+
+
