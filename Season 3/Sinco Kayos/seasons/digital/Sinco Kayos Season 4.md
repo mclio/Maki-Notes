@@ -112,5 +112,7 @@
 
 - Mexus: "You know him?"
 - Osin: "Know him?"
-- Osin: "We were actually workin' together a like 4 years ago"
-- Osin: ""
+- Osin: "We were actually workin' together like..."
+- Osin: "Well it's a long story"
+
+- ?????: "Silence"
