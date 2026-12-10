@@ -290,5 +290,6 @@
 - Osin: "Hey guys!"
 - Osin: "You got some fanmail?"
 
-- Person A: "We were just going tooo"
--
+- Person A: "We were just-"
+- Person B: "We were just walking around"
+
