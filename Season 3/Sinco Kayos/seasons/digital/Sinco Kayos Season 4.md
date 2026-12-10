@@ -239,4 +239,4 @@
 - It's messy and the only leftover of any casualties is dead skin and clothes that're everywhere
 - Mexus finds a device in one of the houses
 - By its appearance alone Mexus figures it injects something... or maybe the reverse
-- Inside of it is a cracked container with a blue 
+- Inside of it is a cracked container with a tiny bit of blue liquid inside
