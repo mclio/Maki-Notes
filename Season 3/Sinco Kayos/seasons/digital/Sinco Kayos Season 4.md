@@ -157,4 +157,8 @@
 - Osin spins around both Bery and Peno
 - They're tied up
 - Peno tries to wiggle away from Bery
-- Bery rips 
+- Bery rips the rope
+
+- Osin: "Oh great"
+- Bery tries to punch Osin again
+- 
