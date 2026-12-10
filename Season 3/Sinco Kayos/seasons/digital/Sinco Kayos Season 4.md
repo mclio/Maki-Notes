@@ -264,7 +264,9 @@
 - Person B: "Come on, we need to hurry up!"
 - Person A: "Coming!"
 - Person B: "Call in another group"
-- Person B: "Unless Lerits boasting on Bery actually goes through"
+- Person B: "Unless Lerits boasting on Bery actually goes through in the end"
+- Person B: "We'll need help"
+- Person A: "Got it"
 
 - They leave
 
