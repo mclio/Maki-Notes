@@ -206,4 +206,5 @@
 - Osin begins to get up
 
 - Osin: "Vola taught me"
-- Osin: "Just gotta figure"
+- Osin: "Just gotta feel the world around you instead of just feeling yourself"
+- Mexus: "A"
