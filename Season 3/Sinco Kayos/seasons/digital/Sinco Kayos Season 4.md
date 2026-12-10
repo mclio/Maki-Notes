@@ -387,8 +387,10 @@
 - Osin is punched hard in the gut
 - Osin retaliates with a kick in the jaw
 - The teleporter teleports Bery and them away
+- Osin senses many things
 - Osin starts getting hit with gunfire
 
+- Osin senses something
 - A bullet hits a container of oil
 
 - Osin: "Shit"
@@ -396,4 +398,8 @@
 - A massive explosion erupts that knocks everyone away
 
 - Osin is hurt the most by it
-- 
+- Osin tries to get up
+- Osin senses something
+- Osin looks up
+
+- Something gets
