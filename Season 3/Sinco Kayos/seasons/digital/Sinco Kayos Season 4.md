@@ -241,8 +241,6 @@
 - By its appearance alone Mexus figures it injects something... or maybe the reverse
 - Inside of it is a cracked container with a tiny bit of blue liquid inside
 - This must be important
+- Someone's here
 
-- Mexus begins to walk back to New Nation but there's some people here
-- He hides inside a house
-
-- ???: "Tracing their"
+- ???: "T"
