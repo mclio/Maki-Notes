@@ -243,5 +243,6 @@
 - This must be important
 - Someone's here
 
-- ???: "Their trackers say they're in New Nation now"
-- ???
+- Person A: "Their trackers say they're in New Nation now"
+- Person B: "New Nation?"
+- Person B: "How'd they get th"
