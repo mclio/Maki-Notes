@@ -670,6 +670,8 @@
 - Ocpi: "And that didn't seem suspicious?"
 - Tirok & Osin: "..."
 
+# Part 129
+
 - Sinco lets his shirt collar go back to normal as Ocpi begins pacing around, frustrated
 
 - Ocpi (frustrated): "For all you could've known this could be turning Sinco into some otherworldly entity we don't even have a name for"
@@ -706,11 +708,9 @@
 
 - Sinco & Ocpi walk downstairs
 
-# Part 129
-
-- About an hour has passed
+- About an hour passes
 - Tirok and Ocpi all are working to create a space ship that could get them through space fast, Tervi is working on supplying and creating resources that could help them survive
-- Mexus, Peno, Osin, and Vola are all in the training room
+- Mexus, Peno, Osin, and Vola are all in the training room, they're asking Peno questions
 
 - Osin: "So what's up with you and your brother?"
 
