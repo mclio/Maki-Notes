@@ -295,3 +295,6 @@
 - Osin: "Uh-huh"
 - Osin: "Well here you-"
 
+- Something loud comes from the tower
+
+- Osin: "Uhh"
