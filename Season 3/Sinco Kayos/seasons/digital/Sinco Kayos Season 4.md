@@ -378,7 +378,7 @@
 - Seconds earlier and approaching the present
 
 - Inside of South Nual, in Lisof, a fossil fuel and super-human testing factory
-- Osin is fighting an army of KLP soldiers
+- Osin is fighting an army of KLP personnel
 - Osin is losing
 
 - Osin speeds to a soldier, kicks them and goes to the next
@@ -418,6 +418,8 @@
 - Vola: "Are we in to kill?"
 - Osin: "The prison clearly didn't work so yeah"
 - Vola: "Bet"
+
+#
 
 - Vola transforms into their Kayos Spark form
 - Vola charges straight at the gun-wielders
