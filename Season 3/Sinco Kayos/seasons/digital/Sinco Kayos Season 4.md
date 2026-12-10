@@ -363,4 +363,7 @@
 - Vola: "That's my bet"
 - Mexus: "I know not much of KSF so I apologize for my lack of conversation on it"
 - Vola: "All good"
-- Vola: "Just know that there's only a sliver of a"
+- Vola: "Just know that there's only a sliver of a chance this is an actual good thing"
+- Mexus: "Noted"
+
+- A giant explosion
