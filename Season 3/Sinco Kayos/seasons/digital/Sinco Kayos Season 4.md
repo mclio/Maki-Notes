@@ -80,4 +80,4 @@
 	- They get along great and nerd out
 
 - Tervigra isn't much a nerd like Tirok and Ocpi but she can help here and there
-	- She noticed an
+	- She fixed a small issue with the commun
