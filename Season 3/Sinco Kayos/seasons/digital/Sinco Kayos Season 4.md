@@ -181,4 +181,4 @@
 
 # Part 120
 
-- Inside The Order Bringers HQ on the 1st floor, Lerit, 
+- Inside The Order Bringers HQ on the 1st floor, Lerit, Bery (Still unconscious), and Peno were brought to prison
