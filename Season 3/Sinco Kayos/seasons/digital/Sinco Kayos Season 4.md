@@ -663,7 +663,7 @@
 - Ocpi (frustrated): "How long has the Shafen been in his body"
 - Osin: "2 years"
 - Ocpi: "..."
-- Ocpi (frustrated): "I swear to god were this not a job I wanted I'd strangle you"
+- Ocpi (frustrated): "I swear to god if this were not a job I wanted I'd strangle you"
 - Sinco: "They just wanted me to come back is all, that's it"
 - Ocpi: "Ugh..."
 - Ocpi: "Do any of you know where these Krether Chaos Gods are?"
@@ -677,7 +677,8 @@
 - Osin: "Why'd you have to say that"
 - Osin: "You're gonna jinx it"
 - Sinco: "Dude, I have more power than everyone here combined, we will be fine"
-- 
+- Ocpi (frustrated): "No sir!"
+- Ocpi (frustrated): "I do not know what is causing this sickness"
 
 # Part 129
 
