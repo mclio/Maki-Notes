@@ -604,8 +604,11 @@
 
 - Sinco scream grunts
 
-- Ocpi: "Hey Sinco"
-- Sinco (irritated): "H-"
+- Ocpi: "H"
+- Sinco (irritated): "WHO-"
+
+- Sinco turns and sees Ocpi
+
 - Sinco (confused): "Huh?"
 - Sinco (confused): "Ocpi?"
 - Sinco (confused): "The fuck are you doing here?"
