@@ -121,4 +121,5 @@
 - Osin: "And that means?"
 
 - Lerit: "The Kosha Liberation Program!"
-- Lerit: "We at KSF wish "
+- Lerit: "We at KSF wish to liberate the world of the influence of you 'Order Bringers'!"
+- Lerit: "You hold too mu"
