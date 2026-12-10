@@ -130,6 +130,7 @@
 - Osin speeds over and around Lerit
 - Lerit is tied up
 
+- Lerit: "Hey!"
 - Osin: "Yall must be dumb cause we could beat you with our eyes closed"
 - Osin: "Hell, if it were just Sinco he could snap and yall would be done!"
 
@@ -143,4 +144,4 @@
 
 - Osin: "So were you two also tricked or...?"
 
-- ????: "Unlike the bomb for brains, I believe in the KLP"
+- ????: "Unlike the bomb for brains, I believe in the KLPs mis"
