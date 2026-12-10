@@ -99,4 +99,5 @@
 - ?????: "This world has no place for you people acting as a government!"
 - ?????: "We will make the Earth return to its former glory!"
 
-- 
+- Osin: "Why don't you come out and try!"
+- Mexus (Whispering): "Don't taunt, "
