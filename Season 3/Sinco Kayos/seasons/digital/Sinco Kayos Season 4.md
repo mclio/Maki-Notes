@@ -181,4 +181,4 @@
 
 # Part 120
 
-- Inside The Order Bringers HQ on the 1st floor, Lerit, Bery (Still unconscious), and Peno were brought to prison, Osin insisted Anger-Fuel was chill
+- Inside The Order Bringers HQ on the 1st floor, Lerit, Bery (Still unconscious), and Peno were brought to prison, Osin insisted Anger-Fuel was chill so Mexus didn't do anything with him
