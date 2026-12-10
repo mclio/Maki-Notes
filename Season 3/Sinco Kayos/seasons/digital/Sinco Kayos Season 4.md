@@ -316,4 +316,8 @@
 - A rock wall forms between Osin and the KLP Prisoners
 
 - Bery (muffled): "That's not what I meant you stupid bitch and you know it"
-- Lerit (muffle): ""
+- Lerit (muffled): "Can we get out now?"
+- Bery (muffled): "Fine"
+
+- Osin hears a wall break
+- 
