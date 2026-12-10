@@ -160,5 +160,9 @@
 - Bery rips the rope
 
 - Osin: "Oh great"
+
 - Bery tries to punch Osin again
-- 
+- Mexus catches the punch and knees Bery in the stomach
+
+- Mexus: "Are you going to be a problem aswell?"
+
