@@ -321,4 +321,5 @@
 
 - Osin hears a wall break
 - The HQ alarms begin to blare
-- Osin 
+- Osin phases through the rock wall
+- 
