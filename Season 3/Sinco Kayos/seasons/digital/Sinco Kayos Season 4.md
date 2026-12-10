@@ -679,3 +679,11 @@
 - Sinco looks at Ocpi
 
 - Sinco: "I'd prefer that over dying"
+
+# Part 129
+
+- Sinco was given melatonin and put in an impetum tube
+- Tirok, Ocpi and Tervi all got to work trying to create a space ship and required supplies that could let them move quickly through space
+- Mexus (with Peno), Osin, and Vola are all in the training room
+
+- Osin: "So what's up with you and your brother?"
