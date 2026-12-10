@@ -735,4 +735,6 @@
 - Mexus: "I say that's all we need to know for now"
 
 - Mexus gets up and helps Peno up
-- Mexus picks
+- They hold hands as Mexus brings Peno upstairs
+
+- Osin
