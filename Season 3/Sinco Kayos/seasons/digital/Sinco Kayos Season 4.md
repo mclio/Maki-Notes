@@ -432,9 +432,8 @@
 
 - Vola is handling the gun-wielders with ease
 - Vola taunts them constantly as they keep firing at them
-
-- Vola senses something bad
-- Vola gets hit with a bullet that reverts them to base form
+- Vola is about to actually do something when they sense something bad
+- Vola gets hit with something that reverts them to base form
 - Vola is actually below base form, their powers aren't working
 
 - Osin: "Vola!"
