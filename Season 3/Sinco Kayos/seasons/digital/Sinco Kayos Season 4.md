@@ -623,7 +623,7 @@
 - Ocpi starts to rub Sincos head
 - Sinco starts to calm down, though he seems a little embarrassed about it
 - Osin looks away
-- 
+- Tirok looks down
 
 - Ocpi: "So is it safe to assume Osin is a clone of Sinco"
 - Tirok, Osin & Sinco: "Yeah"
