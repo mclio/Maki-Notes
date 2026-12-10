@@ -53,3 +53,5 @@
 - Tirok: "Yep"
 
 - Tirok: "Poci seems a bit dangerous..."
+
+- Osin: "Mefina"
