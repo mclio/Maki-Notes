@@ -709,6 +709,7 @@
 - Sinco & Ocpi walk downstairs
 
 - About an hour passes
+- Sinco i
 - Tirok and Ocpi all are working to create a space ship that could get them through space fast, Tervi is working on supplying and creating resources that could help them survive
 - Mexus, Peno, Osin, and Vola are all in the training room, they're asking Peno questions
 
