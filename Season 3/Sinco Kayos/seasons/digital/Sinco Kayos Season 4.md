@@ -376,3 +376,8 @@
 # Part 124
 
 - Osin is fighting an army of KLP soldiers
+- Osin is losing
+
+- Osin: "There ain't no way there isn't some trickery going on here"
+
+- Osin charge
