@@ -699,4 +699,6 @@
 - Mexus: "I see"
 
 - Vola: "What's the plan with KLP?"
-- Peno: ""
+- Peno (whispering): "Harvest"
+- Vola (frustrated): "Harvest WHAT?"
+- 
