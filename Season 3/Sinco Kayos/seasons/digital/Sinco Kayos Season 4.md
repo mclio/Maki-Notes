@@ -320,4 +320,5 @@
 - Bery (muffled): "Fine"
 
 - Osin hears a wall break
-- The HQ alarms begin to blar
+- The HQ alarms begin to blare
+- Osin 
