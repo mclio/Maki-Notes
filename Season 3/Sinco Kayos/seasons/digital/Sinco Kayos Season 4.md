@@ -28,4 +28,4 @@
 - Several submissions have made it in
 
 - Onis : Weather control
-- Togos
+- Togus : Bodily Function control (Tirok Note: "")
