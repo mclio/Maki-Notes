@@ -133,4 +133,5 @@
 - Osin: "Yall must be dumb cause we could beat you with our eyes closed"
 - Osin: "Hell, if it were just Sinco he could snap and yall would be done!"
 
-- A_
+- A-F: "Sorry we had to meet again like this Osin, I didn't know it was KSF"
+- A-F: "And I didn't realize you were one of the Or"
