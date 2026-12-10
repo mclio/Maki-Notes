@@ -543,3 +543,53 @@
 - He's starting to see people
 
 # Part 127
+
+- At the Order Bringers HQ
+- Tirok, Ocpi, Tervi, Osin and Vola are all on the 5th floor
+- Tirok and Ocpi are analyzing the device that Vola was shot with
+- Osin and Vola are just waiting
+- Tervi is reading
+
+- Tirok: "It's clearly a prototype..."
+- Ocpi: "A prototype of a device that..."
+- Ocpi: "In Laymans terms..."
+- Ocpi: "Disables your powers temporarily"
+- Ocpi: "Though who knows how long until it would be permanently"
+- Osin: "Anyway to undo it like... right now?"
+- Tirok & Ocpi: "Reestablish the connection between the body and the powers"
+- Tirok: "It just severs the connection"
+- Tirok: "And the temporary part is because the body will eventually reestablish it"
+- Tirok: "How long until then?"
+- Tirok: "..."
+- Tirok: "I don't know..."
+- Ocpi: "I do"
+- Ocpi: "1 - 7 days"
+
+- Volas face contorts into one of immense fear
+
+- Ocpi: "Though this is a small sever"
+- Ocpi: "I'll give it 1 - 2 days"
+- Osin: "How the fuck do you know this shit?"
+- Ocpi: "I used to work at KSF before the whole Kayos thing, the first one"
+
+- Vola facepalms
+
+- Vola (quiet whisper): "Should've seen that coming"
+- Ocpi: "After that the company was dead cause they had too many repairs to do..."
+- Ocpi: "I did manage to save some of the research from the wreckage though"
+- Vola (frustrated): "How the fuck did you KSF people survive?"
+- Ocpi: "Underground bunker"
+- Vola: "..."
+- Vola (whisper): "Should've seen that coming..."
+- Tirok: "Great minds-"
+- Vola (interrupting + snapping, frustrated): "Do NOT call them great."
+
+- Vola walks downstairs
+
+- Osin: "If it wasn't obvious-"
+- Ocpi (interrupting): "They hate KSF"
+- Ocpi: "I know"
+- Ocpi: "I worked there"
+- Ocpi: "I don't know how it was legally allowed"
+- Ocpi: "I just got paid to do research on people we created from some magical emerald we found"
+- Ocpi: "You actually remind me of one of the people we created there..."
