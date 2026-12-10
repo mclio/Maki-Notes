@@ -351,7 +351,7 @@
 - Vola jumps straight out of a window
 - Mexus jumps out as well, activating the jetpack
 
-- Mexus and Vola fly east
+- Mexus and Vola fly south
 
 - Vola: "So what're we up against?"
 - Mexus: "The KLP"
@@ -375,4 +375,4 @@
 
 # Part 124
 
-- Osin is flying
+- Osin is fighting an army of KLP soldiers
