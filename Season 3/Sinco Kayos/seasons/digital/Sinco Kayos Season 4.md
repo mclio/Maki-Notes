@@ -252,4 +252,5 @@
 - Person B: "We were all supplied with compression capsules to prevent losing them"
 - Person B: "If they don't then Prime will be pissed"
 - Person B: "Prime already doesn't like Lerit much"
-- Person B: "Good point"
+- Person A: "Good point"
+- 
