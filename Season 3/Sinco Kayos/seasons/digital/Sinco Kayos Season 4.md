@@ -144,4 +144,7 @@
 
 - Osin: "So were you two also tricked or...?"
 
-- ????: "Unlike the bomb for brains, I believe in the KLPs mis"
+- ????: "Unlike the bomb for brains, I believe in the KLPs mission"
+
+- The mystery man hits Osin
+- Osin is actual
