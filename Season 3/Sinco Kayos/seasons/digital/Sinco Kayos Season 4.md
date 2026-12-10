@@ -225,4 +225,4 @@
 - Mexus: "Anything?"
 - Tirok: "No"
 
-- Mexus heads t
+- Mexus goes into the 1st floor, entering the elevator 
