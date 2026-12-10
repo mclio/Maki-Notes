@@ -644,9 +644,9 @@
 
 - Ocpi looks at Sinco and Osins outfits real fast
 
-- Ocpi: "Why does Sinco have a glowy bit to his shirt?
+- Ocpi: "Why does Sinco have a glow bit to his shirt?
 - Tirok: "That's not the shirt"
-- Tirok: "It's this 'shafen' thingy."
+- Tirok: "It's this 'Shafen' thingy."
 - Tirok: "It's the reason he's alive right now?"
 - Ocpi: "..."
 - Ocpi: "That's in his chest?"
