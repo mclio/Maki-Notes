@@ -154,6 +154,7 @@
 - A-F: "I don't know much about them besides them being siblings, sorry"
 - Osin: "All good"
 
-- Osin spins around both Bery and Peno, tying them up
+- Osin spins around both Bery and Peno
+- They're tied up
 - Peno tries to wiggle away from Bery
-- Bery rips over
+- Bery rips 
