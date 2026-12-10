@@ -313,4 +313,6 @@
 
 - Bery: "Peno!!"
 
-- Osin senses something bad
+- Osin senses something bad coming
+- He looks up
+- A 
