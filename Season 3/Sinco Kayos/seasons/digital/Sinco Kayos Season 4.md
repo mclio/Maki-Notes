@@ -1049,3 +1049,5 @@
 - Peno: "Weird"
 
 - Sinco: "What're they trying to do with it?"
+- Peno: "I never heard about it, sorry"
+- Osin: "It's fine"
