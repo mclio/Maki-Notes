@@ -1110,3 +1110,4 @@
 - Tirok: "That could cause way more harm then good"
 - Tirok: "That explosion could go on for miles"
 - Ocpi: "Or maybe just kills the Earth"
+- Ocpi: "We don't know how this Super Human liq"
