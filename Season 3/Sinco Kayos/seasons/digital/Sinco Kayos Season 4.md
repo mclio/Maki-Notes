@@ -1523,7 +1523,7 @@ The Sou-het village is usually where I get ingredients
 - Eventually Osin and Vola reach the end of the laboratory
 - Osin opens the door
 
-- Inside is a familiar figure to both Vola and Osin, though he is severely damaged
+- Inside is a familiar figure to both Vola and Osin, though he is clearly hurt
 
 - Vola: "Prime Card?"
 - Osin: "PRIME CARD?"
