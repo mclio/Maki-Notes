@@ -763,4 +763,8 @@
 
 - Osin walks to the stairs
 - Maybe she's upstairs
-- As Osin passes his room 
+- As Osin passes his room he notices something in his bed
+- He heads in his room
+- Peno is cuddled up in his bed
+
+- Osin (internally): "What"
