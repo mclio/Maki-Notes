@@ -1218,4 +1218,10 @@
 - Osin charges towards every door he sees
 - He's looking for the door to the boss' room
 
-- He checks the last door in 
+- He checks the last door in the factory
+- Nothing
+
+- He looks over and sees a woman worker cowering in fear
+
+- Osin: "Hey quick question"
+- Osin: "whe"
