@@ -865,7 +865,9 @@
 - Anger-Fuel isn't there
 - Osin flies towards the front half of the first truck
 - Anger-Fuel's in the passenger seat, knocked out with the power sever device in their arm
-- Osin grabs Anger-Fuel and flies straight back to the Order Bringers HQ as fast as he can
+- Osin grabs Anger-Fuel
+- Osin grabs 
+- flies straight back to the Order Bringers HQ as fast as he can
 
 - Moments later Osin is at New Nation and flies towards Tirok
 
