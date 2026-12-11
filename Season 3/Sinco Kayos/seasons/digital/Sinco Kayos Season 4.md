@@ -1516,3 +1516,4 @@ The Sou-het village is usually where I get ingredients
 - There's a door at the end
 
 - Osin speeds past the gunman and runs back
+- Osin hits 2 gunmen
