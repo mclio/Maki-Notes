@@ -855,4 +855,6 @@
 
 - Osin arrives in South Nual and is looking downward
 - 2 trucks are driving on a road towards a factory
-- 
+- Osin dives straight into one of them
+
+- The front truck gets torn through by Osin
