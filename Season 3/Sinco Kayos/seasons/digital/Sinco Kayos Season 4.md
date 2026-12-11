@@ -1291,4 +1291,4 @@
 
 - Vola: "Well I know I'm going to sleep again so"
 - Vola: "You'll be on your own"
-- Osin (clearly pissed0)
+- Osin (in a restrained tone): "Even better"
