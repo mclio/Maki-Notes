@@ -1080,4 +1080,5 @@
 - Tirok: "An enhancer"
 - Ocpi: "Come again?"
 - Tirok: "It's like when Kayos was coming back a 2nd time"
-- Tirok: "He got this dude named Soy"
+- Tirok: "He got this dude named Soyak to harvest everyones energy so that he could have a form and power"
+- Tirok: "Then Soyak decided that he co"
