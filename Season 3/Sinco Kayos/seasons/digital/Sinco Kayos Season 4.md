@@ -803,4 +803,6 @@
 - Osin decides to head to East Second Devi
 - It's about time him and Anger-Fuel catch up
 
-- Osin arrives very soon
+- Osin arrives very soon after leaving The Order Bringers HQ
+
+- 
