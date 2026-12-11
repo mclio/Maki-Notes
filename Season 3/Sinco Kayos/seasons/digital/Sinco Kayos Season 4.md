@@ -901,8 +901,8 @@
 
 # Part 133
 
-- Minutes have passed
-- Everyone's starting to truly get up
+- 2 hours have passed
+- Everyone's truly woken up for morning
 
 - Ocpi is looking out the 5th floor window watching Tirok work
 - Sinco's just chilling on the 5th floor
