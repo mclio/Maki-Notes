@@ -986,4 +986,4 @@
 
 - Mexus (embarrassed): "Peno just casually walks around naked"
 - Mexus (embarrassed): "Tervi just had their erotica book out like no one's gonna notice"
-- Mexus (embarrassed): ""
+- Mexus (embarrassed): "And now you're both talking about "
