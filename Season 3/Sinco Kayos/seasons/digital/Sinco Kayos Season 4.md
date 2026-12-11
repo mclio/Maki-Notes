@@ -863,4 +863,5 @@
 - Osin looks upward into the second trucks window
 - Anger-Fuel isn't there
 - Osin flies towards the front half of the first truck
-- Anger-Fuel's in the passenger sea
+- Anger-Fuel's in the passenger seat, knocked out with the power sever device in their arm
+- Osin grabs Anger-Fuel and flies straight ba
