@@ -1239,5 +1239,6 @@
 - Osin: "Well I did come out of nowhere yesterday and tore through a truck so it isn't THAT much a surprise"
 - Vola: "Good point"
 - Vola: "All right then"
-- 
 
+- Vola stomps on the ground with all their power and the ground cracks and shakes
+- All the soldiers fall from the 
