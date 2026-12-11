@@ -1483,3 +1483,7 @@ The Sou-het village is usually where I get ingredients
 
 - The closest reading is in North Nual
 - Osin, Vola, Mexus, and Anger-Fuel are going to North Nual to end this
+
+# Part 143
+
+- 
