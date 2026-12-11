@@ -1161,3 +1161,7 @@
 - Osin finishes eating and goes up to the 5th floor
 - Osin jumps out the window and starts flying down
 - Mexus just stared at him as he did it
+
+- Osin arrives on the ground
+
+- Osin: "How's"
