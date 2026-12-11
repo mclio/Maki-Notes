@@ -998,5 +998,6 @@
 - And Mexus walks down the stairs
 
 - Peno: "What happened?"
-- Ocpi: "He's too mature for this place"
-- Ocpi: "Probably live"
+- Ocpi: "He's not used to environments like this I guess"
+- Ocpi: "Probably lived somewhere strict "
+- Ocpi: "That's just my guess"
