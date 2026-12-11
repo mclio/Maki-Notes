@@ -1380,3 +1380,60 @@ Yes
 # Part 141
 
 - March 7th, 3 AKA
+
+- Osin's awake but doesn't want to get up
+- Peno's holding him
+- It's like if a cat sits on your lap, you don't want to move so that it doesn't run
+
+- Osin (internally): "Are you up?"
+
+Yes
+
+- Osin (internally): "Can you hear what's going on with the team?"
+
+Vola is doing some training
+
+Tervi is helping with the space ship
+
+Mexus is thinking
+
+Bomb guy is bored
+
+- Osin (internally): "His name's Anger-Fuel by the way"
+
+Thanks
+
+- Osin (internally): "That it?"
+
+Everyone else is sleep and I can't read the mind of a robot
+
+- Osin (internally): "Good point"
+- Osin (internally): "..."
+- Osin (internally): "Can you read the mind of anyone from the KLP from here?"
+
+No
+
+Too far
+
+- Osin (internally): "Dammit"
+
+You want a pumpkin pie?
+
+- Osin (internally): "Do we even have the stuff for it?"
+
+You could go get it
+
+You're bored right?
+
+- Osin (internally): "Good point"
+- Osin (internally): "Can I get up?"
+
+Yeah
+
+- Peno lets go of Osin
+
+The Sou-het village is usually where I get ingredients
+
+- Osin (internally): "On it!"
+
+- Osin phases through the floor and enters 
