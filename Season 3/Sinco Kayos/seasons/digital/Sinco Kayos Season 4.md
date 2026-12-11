@@ -887,4 +887,9 @@
 - Sinco & Ocpi are cuddling in Sincos bed
 - Sincos hair is glowing
 
-- Osin ()
+- Osin (internally): "Cute and weird"
+
+- Osin begins to close the door
+
+- Osin (internally): "..."
+- Osin (internally): "Why'd I say cute?"
