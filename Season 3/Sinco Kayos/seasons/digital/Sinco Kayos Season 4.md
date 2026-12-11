@@ -1295,3 +1295,9 @@
 
 - Osin wiggles himself out of Volas arms and falls to the ground
 - Osin proceeds to fly at the last second and heads back to the HQ
+
+# Part 140
+
+- A few minutes have passed
+- Vola's sleep in their room
+- Osin's back in the HQ begrudgingly sitting on his bed bored
