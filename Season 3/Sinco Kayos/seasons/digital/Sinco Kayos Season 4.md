@@ -917,7 +917,7 @@
 
 - Osin: "Peno?"
 
-- Peno raises a hand and waves
+- Peno lifts a hand and waves
 
 - Osin: "Did you get enough sleep?"
 
@@ -939,4 +939,7 @@
 - Osin: "..."
 - Mexus: "..."
 - Osin: "Are you okay?"
-- Peno (whispering): "I've gone 8 days without sleep before"
+- Peno (whispering): "Not by a normal persons standards"
+- Mexus (embarassed): "Can you... get dressed please?"
+
+- Peno nods and gets up out of th
