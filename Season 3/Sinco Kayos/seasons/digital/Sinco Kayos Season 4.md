@@ -1130,7 +1130,9 @@
 
 - Osin leads A-F to Ocpis room and A-F makes himself comfortable
 - Osin goes to his room for a second but then goes to go check on Peno
-- She's asleep 
+- She's asleep, laying on the bed naked without a cover over her
+
+- Osin (internally): ""
 
 - Sinco sleep
 - Vola upstairs
