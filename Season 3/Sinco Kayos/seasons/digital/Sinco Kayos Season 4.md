@@ -1238,5 +1238,6 @@
 - Vola: "Seriously?"
 - Osin: "Well I did come out of nowhere yesterday and tore through a truck so it isn't THAT much a surprise"
 - Vola: "Good point"
-- Vola: "All right"
+- Vola: "All right then"
+- 
 
