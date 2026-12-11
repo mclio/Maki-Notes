@@ -944,4 +944,7 @@
 
 - Peno nods and gets up out of the bed
 - Peno leaves the room, Osin and Mexus get out of her way so she can
-- Peno walks 
+- Peno walks to Osins room and enters
+
+- Osin: "Oh, that's what I forgot to do last night..."
+- Osin: "Forgot to give her"
