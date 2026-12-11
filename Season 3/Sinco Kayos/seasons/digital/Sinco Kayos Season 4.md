@@ -991,3 +991,7 @@
 - Ocpi: "Correction"
 - Ocpi: "3rd grade"
 - Mexus: "..."
+- Mexus: "I'm going to the training room"
+
+- Mexus turns around and almost runs into Peno
+- 
