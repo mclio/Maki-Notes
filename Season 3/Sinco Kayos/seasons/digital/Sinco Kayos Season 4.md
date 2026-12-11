@@ -1511,4 +1511,5 @@ The Sou-het village is usually where I get ingredients
 - Vola rips open the hatch
 
 - Osin and Vola jump into an underground laboratory
-- More barrels are 
+- More barrels are inside the room
+- More gunmen are there
