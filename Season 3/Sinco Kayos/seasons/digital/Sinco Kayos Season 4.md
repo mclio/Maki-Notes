@@ -1191,4 +1191,9 @@
 - Osin hears a door open and close downstairs
 - Vola comes upstairs
 
-- Vola: "Wanna go beat up some "
+- Vola: "Wanna go beat up some people?"
+- Osin: "Hell the fuck yes"
+
+- Osin starts to get up
+- Vola jumps out the 5th floor window
+- Osin jumps out the 5th fl
