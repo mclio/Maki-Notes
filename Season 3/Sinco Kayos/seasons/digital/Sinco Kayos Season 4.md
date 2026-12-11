@@ -994,4 +994,8 @@
 - Mexus: "I'm going to the training room"
 
 - Mexus turns around and almost runs into Peno
-- 
+- Mexus waits for Peno to get up the stairs
+- And Mexus walks down the stairs
+
+- Peno: "What happened?"
+- Ocpi: "He"
