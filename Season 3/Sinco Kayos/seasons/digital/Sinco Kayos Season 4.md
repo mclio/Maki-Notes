@@ -1209,8 +1209,10 @@
 
 - As Osin dives in the factory cannot handle his speed and the wind from his dive-in cause several thing to detach from the floor and fly backwards
 
+- Soldiers arrive ready to handle them
+
 - Osin: "I'll try to find the higher-ups, you go for the working class"
 - Vola: "Either way works for me"
 
-- Vola begins to a
+- Vola begins to battl
 - Osin charges towards every door he sees
