@@ -1050,7 +1050,8 @@
 
 - Tirok and Ocpi begin trying to figure out any information they can gather from the blue liquid container
 
-- Sinco: "What're they trying to do with it?"
+- Sinco: "What're they trying to do with all this harvested super-human energy?"
 - Peno: "I never heard about it, sorry"
 - Osin: "It's fine"
-- 
+- Osin: "..."
+- Osin: ".."
