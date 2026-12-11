@@ -747,4 +747,8 @@
 - It's late at night
 - Tirok is still working on the space ship
 - Osin's up just chilling
-- He heads to the 4th floor so
+- He heads to the 4th floor
+- He passes everyones rooms
+
+- Sinco and Ocpi in Sincos room
+- Vola in their 
