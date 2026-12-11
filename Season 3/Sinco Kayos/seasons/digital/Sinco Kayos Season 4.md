@@ -1008,4 +1008,8 @@
 - Peno: "...Yes"
 - Ocpi: "I see"
 - Ocpi: "I heard about you and Bery on the news back when I was like a teenager"
-- Ocpi: ""
+- Peno: "..."
+- Ocpi: "I'll keep you safe"
+- Peno (whisper): "Thank you"
+
+- Sinco: "What?"
