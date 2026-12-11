@@ -846,5 +846,7 @@
 
 - Peno nods and flops on the bed, immediately sleep
 
-- Osin: "Wow"
-- Osin: "That's an ability I'm sure several people wish the"
+- Osin (internally): "Wow"
+- Osin (internally): "That's an ability I'm sure several people wish they had"
+
+- Osin phases out of the 4th floor
