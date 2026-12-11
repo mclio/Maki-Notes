@@ -1099,4 +1099,7 @@
 
 - Osin walks upstairs with Anger-Fuel
 
-- Osin: "So then why did they grab Anger-Fuel instead of harvest"
+- Osin: "So then why did they grab Anger-Fuel instead of harvesting him"
+- Ocpi: "Must be something special about him"
+- Ocpi: "Or maybe a grudge"
+- Ocpi: "Or maybe a grudge"
