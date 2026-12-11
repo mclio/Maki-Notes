@@ -1081,4 +1081,4 @@
 - Ocpi: "Come again?"
 - Tirok: "It's like when Kayos was coming back a 2nd time"
 - Tirok: "He got this dude named Soyak to harvest everyones energy so that he could have a form and power"
-- Tirok: "Then Soyak decided that he co"
+- Tirok: "Then Soyak decided that he would be the form and thus somehow absorbed all that energy, giving him new abilities, durability, "
