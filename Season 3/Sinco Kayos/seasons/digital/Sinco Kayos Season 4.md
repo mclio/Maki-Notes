@@ -1266,5 +1266,7 @@
 - Tirok: "?"
 - Osin: "Can you make a tracker that can track the Super Human liquid?"
 - Tirok: "Probably"
-- Osin: "Thanks!"
-- 
+- Tirok: "It'll take a bit though"
+- Osin: "Oh come on"
+- Tirok: "Things take time Osin"
+- Tirok: "Can't "
