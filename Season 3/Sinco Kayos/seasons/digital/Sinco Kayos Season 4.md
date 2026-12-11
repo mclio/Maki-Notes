@@ -746,7 +746,7 @@
 
 - It's late at night
 - Tirok is still working on the space ship
-- Osin's up just chilling
+- Osin's up just chilling on the 1st floor
 - He heads to the 4th floor
 - He passes everyones rooms
 
@@ -762,4 +762,5 @@
 - Osin (internally): "Oh god"
 
 - Osin walks to the stairs
-- Maybe she's up
+- Maybe she's upstairs
+- As Osin passes his room 
