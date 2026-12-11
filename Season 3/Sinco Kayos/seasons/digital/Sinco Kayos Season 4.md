@@ -1279,4 +1279,8 @@
 - Osin: "But he said it'll take a bit"
 - Vola: "I'm fine with that"
 - Osin: "I'm not"
-- Vola: "Is there seriously nothing else you c"
+
+- Vola begins to slowly fly them over to the
+
+- Vola: "Is there seriously nothing else you can do?"
+- Osin: "Unless there's some crime going on I don't know about"
