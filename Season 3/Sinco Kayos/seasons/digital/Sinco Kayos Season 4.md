@@ -1208,3 +1208,6 @@
 - Vola follows
 
 - As Osin dives in the factory cannot handle his speed and the wind from his dive-in cause several thing to detach from the floor and fly backwards
+
+- Osin: "I'll try to find the higher-ups, you go for the working class"
+- Vola: ""
