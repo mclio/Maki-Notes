@@ -1066,3 +1066,5 @@
 
 - Osin goes back upstairs, this time to the 4th floor
 - Osin enters his room and sits on the ground besides his bed
+
+- ??? (whispering): "You've"
