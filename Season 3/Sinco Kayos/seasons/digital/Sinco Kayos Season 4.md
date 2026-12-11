@@ -766,6 +766,7 @@
 - As Osin passes his room he notices someone in his bed
 - He looks over
 - Peno is just sitting on his bed, naked but with the cover over her
+- Osin's shocked
 
 - Osin (internally): "What"
 
@@ -776,3 +777,20 @@
 - Peno nods
 
 - Osin (whispering): "Ah..."
+- Osin (whispering): "Well, sorry to say but this is my room"
+
+- Peno gets up and lets go of the cover
+- Osin covers his eyes
+- Osin waits for Peno to leave
+
+- Peno (whispering): "Sorry"
+- Osin (whispering): "All good"
+
+- Osin hears Peno leave
+- He stops covering his eyes
+- He peeps out the room and sees Peno walking to one of the empty rooms
+- Osin heads to bed
+- Osin jumps awake
+
+- Osin (internally): "Why the fuck was she just sitting there naked?"
+- Osin (internally): "What the fuck???"
