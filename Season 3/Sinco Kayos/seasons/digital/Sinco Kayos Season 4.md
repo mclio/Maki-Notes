@@ -1487,5 +1487,4 @@ The Sou-het village is usually where I get ingredients
 # Part 143
 
 - Osin, Vola and Anger-Fuel arrive in North Nual hiding
-- Mexus is falling behind because he's walking to save 
-- 
+- Mexus is falling behind because he's walking to conserve his stamina 
