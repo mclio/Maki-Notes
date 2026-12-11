@@ -1173,4 +1173,7 @@
 
 - Osin flies back to the HQ 5th floor and enters through the window
 - Mexus has left
-- Osin 
+
+- Osin goes downstairs
+- Mexus just closed the door to h
+- Osin walk
