@@ -820,9 +820,14 @@
 - Tervi is sleep on the 5th floor beanbag still
 - Osin runs downstairs to Penos guest bedroom
 
-- Peno's sitting there naked, not even a cover over it
+- Peno's sitting there naked, not even a cover over her
 - Osin pauses for a moment
 
 - Osin: "Did you even sleep?"
 
-- Peno shakes her 
+- Peno shakes her head no
+
+- Osin: "Uhm..."
+- Osin: "Okay..."
+
+- Osin quick
