@@ -741,3 +741,5 @@
 - Osin: "It's gonna be a long few days"
 - Osin: "I can feel it"
 - Vola (frustrated): "You're tellin' me"
+
+# Part 130
