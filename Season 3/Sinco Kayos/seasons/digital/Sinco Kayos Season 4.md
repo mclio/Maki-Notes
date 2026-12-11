@@ -1211,7 +1211,7 @@
 
 - Soldiers arrive ready to handle them
 
-- Osin: "I'll try to find the higher-ups, you go for the working class"
+- Osin: "I'll try to find the higher-ups, you go for the milita"
 - Vola: "Either way works for me"
 
 - Vola begins to battle the soldiers
