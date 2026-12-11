@@ -978,7 +978,7 @@
 - Sinco: "No"
 - Ocpi: "How the hell did you pull that off?"
 - Ocpi: "By the time I was 9 there were kids in school secretly sharing erotica"
-- Sinco: "I was born a super-human and my only connection to the outside world were the scientists I lived with, the missions I went on slash assisted with, and when I was allowed outside"
+- Sinco: "I was born a super-human and my only connection to the outside world were the scientists I lived with, the missions I went on slash assisted with, and when I was allowed outside or snuck outside to do my own things"
 - Ocpi: "Touché"
 - Mexus (embarrassed): "What the hell is going on in this tower?"
 
@@ -1015,3 +1015,7 @@
 - Sinco: "What?"
 - Ocpi: "Mind your own business"
 - Sinco: "Okayyyyyyyy"
+
+- Osin walks up the stairs
+
+- Osin: "Wh"
