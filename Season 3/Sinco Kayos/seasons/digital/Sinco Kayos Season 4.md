@@ -896,7 +896,7 @@
 
 - Osin closes the door
 - Osin brings Anger-Fuel to his room and lays him down on the bed
-- Osin rips o
+- Osin takes out the power-sever device and crushes it
 
 - Osin (whispering): "Please be okay"
 
