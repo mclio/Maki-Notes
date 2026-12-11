@@ -1137,7 +1137,8 @@
 - Osin walks towards the bed, grabs a cover and puts it over her
 
 - Peno (whispering): "Thank you"
-- 
+- Peno (whispering): "I got a lil bit comfortable and I don't"
+- Osin (whispering): "You're welcome"
 
 - Osin slowly and gently closes the door
 
