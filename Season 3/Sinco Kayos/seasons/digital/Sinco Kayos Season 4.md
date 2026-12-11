@@ -823,12 +823,12 @@
 - Peno's sitting there naked, not even a cover over her
 - Osin pauses for a moment
 
-- Osin (): "Did you even sleep?"
+- Osin (shocked & confused): "Did you even sleep?"
 
 - Peno shakes her head no
 
-- Osin: "Uhm..."
-- Osin: "Okay..."
+- Osin (concerned): "Uhm..."
+- Osin (concerned): "Okay..."
 
 - Osin runs to his room in back, putting his cover over her
 
@@ -836,4 +836,4 @@
 
 - Peno nods
 
-- Osin: ""
+- Osin: "Where "
