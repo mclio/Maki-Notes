@@ -959,4 +959,9 @@
 - Osin sticks around for a little bit longer, watching Mexus head for the stairs
 - Peno finishes changing and walks towards Osin
 
-- Peno (ve)
+- Peno (very quiet whisper): "You're like a nicer version of my brother"
+
+- Peno walks to the stairs
+- Osin stands in confusion
+
+-
