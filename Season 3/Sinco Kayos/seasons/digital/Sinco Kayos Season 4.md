@@ -910,4 +910,5 @@
 
 - Vola is on the 1st floor, their powers are coming back slowly and they're tryna make them come out faster by using them
 
-- Peno's still sleep
+- Mexus got up and went to Osins room to try and get Peno
+- He realizes he 
