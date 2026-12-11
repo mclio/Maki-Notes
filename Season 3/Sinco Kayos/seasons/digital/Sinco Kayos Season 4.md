@@ -1211,7 +1211,7 @@
 
 - Soldiers arrive ready to handle them
 
-- Osin: "I'll try to find the higher-ups, you go for the military"
+- Osin: "I'll try to find the higher-ups, you go for the working class"
 - Vola: "Either way works for me"
 
 - Vola begins to battle the soldiers
@@ -1257,4 +1257,6 @@
 - Osin: "Try to find some path that leads from the South Nual base to here?"
 - Vola: "We could"
 - Osin: "Hell no"
-- Osin: ""
+- Osin: "I've got a better idea"
+
+- Osin flie 
