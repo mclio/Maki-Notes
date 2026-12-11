@@ -898,3 +898,7 @@
 - Osin brings Anger-Fuel to his room and lays him down on the bed
 
 - Osin (whispering): "Please be okay"
+
+# Part 133
+
+- Mexus 
