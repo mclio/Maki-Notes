@@ -854,11 +854,12 @@
 # Part 132
 
 - Osin arrives in South Nual and is looking downward
-- 2 trucks are driving on a road towards a factory with tubes of a blue liquid
+- 2 trucks are driving on a road towards a factory carrying tubes of a blue liquid
 - Osin dives straight into one of them
 
 - The front truck gets torn through by Osin
 - The truck is split in half and is drifting off the road
+- The blue liquid tubes fall out and 1 breaks on the floor
 - The second truck comes to an almost instant halt
 - Osin looks upward into the second trucks window
 - Anger-Fuel isn't there
