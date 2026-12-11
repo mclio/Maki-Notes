@@ -1122,8 +1122,9 @@
 - Osin: "So far all she has done is sleep with Sinco"
 - Anger-Fuel: "Oh?"
 - Anger-Fuel: "She sleeps with em?"
-- Osin: "Sinco's sick and she watches him to make sure he's okay"
-- Osin: "She's"
+- Osin: "He's sick and she watches him to make sure he's okay"
+- Osin: "They're not together"
+- Anger-Fuel: "Well damn"
 
 - Sinco sleep
 - Vola upstairs
