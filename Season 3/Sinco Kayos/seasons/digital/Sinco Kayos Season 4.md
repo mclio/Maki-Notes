@@ -1035,4 +1035,10 @@
 - Both enter via the 5th floor window
 
 - Tirok: "Hey Ocpi, wanna help me with this?"
-- Ocpi: ""
+- Ocpi: "With what?"
+
+- Tirok grabs the blue liquid container
+
+- Tirok: "This"
+- Ocpi: "The fuck is that?"
+- 
