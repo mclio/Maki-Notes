@@ -980,5 +980,8 @@
 - Ocpi: "By the time I was 9 there were kids in school secretly sharing erotica"
 - Sinco: "I was born a super-human"
 - Ocpi: "Touché"
+- Mexus (embarrassed): "What the hell is going on in this tower?"
 
-- Mexus (embarrassed): "What the hell is going on in this towe"
+- Ocpi and Sinco look over at Mexus
+
+- Mexus (embarassed): "Peno"
