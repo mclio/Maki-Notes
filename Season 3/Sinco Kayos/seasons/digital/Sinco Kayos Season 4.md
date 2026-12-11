@@ -998,4 +998,5 @@
 - And Mexus walks down the stairs
 
 - Peno: "What happened?"
-- Ocpi: "He can't handle the "
+- Ocpi: "He's too mature for this place"
+- Ocpi: "Probably live"
