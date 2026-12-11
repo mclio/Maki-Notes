@@ -859,4 +859,7 @@
 
 - The front truck gets torn through by Osin
 - The truck is split in half and is drifting off the road
-- The second truck 
+- The second truck comes to an almost instant halt
+- Osin looks upward into the second trucks window
+- Anger-Fuel isn't there
+- Osin fl
