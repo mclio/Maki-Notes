@@ -823,4 +823,6 @@
 - Peno's sitting there naked, not even a cover over it
 - Osin pauses for a moment
 
-- 
+- Osin: "Did you even sleep?"
+
+- Peno shakes her 
