@@ -1517,4 +1517,4 @@ The Sou-het village is usually where I get ingredients
 
 - Osin speeds past the gunman and runs back
 - Osin hits 2 gunmen on his way back
-- Vola walks forward 
+- Vola walks forward and just jabs at any gunmen in front of them
