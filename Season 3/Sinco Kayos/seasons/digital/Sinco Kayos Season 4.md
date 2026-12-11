@@ -1520,4 +1520,5 @@ The Sou-het village is usually where I get ingredients
 - Vola walks forward and just jabs at any gunmen in front of them
 - Both Osin and Vola have to dodge all the gunfire to avoid getting their power connection severed
 
-- Eventually Osin and Vola
+- Eventually Osin and Vola reach the end of the laboratory
+- 
