@@ -953,4 +953,4 @@
 
 - Peno exits the room with her clothes and walks back into the guest room
 
-- Mexus (embarassed): "I'm going to go"
+- Mexus (embarrassed): "I'm going to go"
