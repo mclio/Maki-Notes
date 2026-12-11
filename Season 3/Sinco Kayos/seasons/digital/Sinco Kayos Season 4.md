@@ -1121,11 +1121,13 @@
 - Osin: "Maybe in Ocpis room?"
 - Osin: "So far all she has done is sleep with Sinco"
 - A-F: "Oh?"
-- A-F: "She sleeps with em?"
+- A-F: "She sleeps with him?"
 - Osin: "He's sick and she watches him to make sure he's okay"
 - Osin: "They're not together"
-- Anger-Fuel: "Well damn"
-- Anger-Fuel: "Pardon me for assuming"
+- A-F: "Well damn"
+- A-F: "Pardon me for assuming"
+
+- Osin leads A-F
 
 - Sinco sleep
 - Vola upstairs
