@@ -1048,4 +1048,4 @@
 - Osin: "From what I saw"
 - Peno: "Weird"
 
-- Tirok op
+- Sinco: "What're they trying to do with it?"
