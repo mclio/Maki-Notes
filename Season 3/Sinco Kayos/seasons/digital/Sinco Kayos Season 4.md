@@ -1253,3 +1253,5 @@
 - There's nothing there
 
 - Vola: "Maybe it's an in progress relocation"
+- Osin: "Okay so now what?"
+- Osin: "Try to find some path that leads from the South Nua"
