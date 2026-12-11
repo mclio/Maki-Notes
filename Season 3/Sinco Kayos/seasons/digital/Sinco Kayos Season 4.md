@@ -997,7 +997,7 @@
 - Mexus waits for Peno to get up the stairs
 - And Mexus walks down the stairs
 
-- Peno: "What happened?"
+- Peno (): "What happened?"
 - Ocpi: "He's not used to environments like this I guess"
-- Ocpi: "Probably lived somewhere strict "
+- Ocpi: "Probably lived somewhere where everyone was serious or somethin'"
 - Ocpi: "That's just my guess"
