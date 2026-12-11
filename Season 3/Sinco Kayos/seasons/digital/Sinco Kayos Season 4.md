@@ -751,4 +751,5 @@
 - He passes everyones rooms
 
 - Sinco and Ocpi in Sincos room
-- Vola in their 
+- Vola in their room
+- Tervi is probably on the 5th floor s
