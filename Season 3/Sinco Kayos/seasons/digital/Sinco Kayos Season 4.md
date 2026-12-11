@@ -925,4 +925,7 @@
 
 - Mexus: "Why're you asking if she got enough sleep?"
 - Osin: "When I was going to bed last night they were up"
-- Osin: "When I woke up and came to their room to ask about where K"
+- Osin: "When I woke up and came to their room to ask about where KLP is located"
+- Osin: "They were up"
+- Mexus: "..."
+- Mexus: "Interesting"
