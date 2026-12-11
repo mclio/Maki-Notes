@@ -871,7 +871,8 @@
 
 - Moments later Osin is at New Nation and flies towards Tirok
 
-- Osin: "The stupid KLP people were trying to take him"
+- Osin: "The stupid KLP people were trying to take Anger-Fuel"
 - Osin: "I don't know why he was captured"
 - Osin: "But he's apparently special enough to not be treated like other super-humans"
-- Osin: "Also I "
+- Osin: "Also I grabbed one of these blue liquid containers they took"
+- Osin: "I'm assuming this is what they harvest out of super-humans"
