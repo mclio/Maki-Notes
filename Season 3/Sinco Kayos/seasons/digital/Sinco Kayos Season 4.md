@@ -901,4 +901,5 @@
 
 # Part 133
 
-- Mexus 
+- Minutes have passed
+- Everyone's starting to truly get get
