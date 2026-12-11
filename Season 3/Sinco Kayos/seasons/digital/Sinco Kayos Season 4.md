@@ -929,3 +929,6 @@
 - Osin: "They were up"
 - Mexus: "..."
 - Mexus: "Interesting"
+- Mexus (to Peno): "Can you just... function without sleep?"
+
+- Peno 
