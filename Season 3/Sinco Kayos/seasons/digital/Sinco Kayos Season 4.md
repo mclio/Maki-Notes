@@ -809,5 +809,5 @@
 - Osin lands straight in the middle of the village, livid
 
 - He walks around
-- No signs of any survivers
+- No signs of any survivors
 - Cloths and dead skin is almost everywhere
