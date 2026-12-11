@@ -836,4 +836,6 @@
 
 - Peno nods
 
-- Osin: "Where "
+- Osin: "Where is the KLP base?"
+
+- Peno (whisper): ""
