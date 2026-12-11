@@ -837,7 +837,7 @@
 - Peno nods
 
 - Osin: "Where is the KLP base?"
-- Peno (whisper): "Nilem Village"
+- Peno (whisper): "South Nual"
 - Osin: "Thanks"
 
 - Osin is about to run out but stops at the door
@@ -849,4 +849,4 @@
 - Osin (internally): "Wow"
 - Osin (internally): "That's an ability I'm sure several people wish they had"
 
-- Osin phases out of the 4th floor wall and immediately starts flying to Nilem Village as fast as he can
+- Osin phases out of the 4th floor wall and immediately starts flying to South Nual as fast as he can
