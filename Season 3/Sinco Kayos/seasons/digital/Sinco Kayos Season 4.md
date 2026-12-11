@@ -964,4 +964,5 @@
 - Peno walks to the stairs
 - Osin stands in confusion
 
--
+- Osin (internally): "That is the LAST fucking thing I wanna think of"
+- Osin (internally): "Oh god"
