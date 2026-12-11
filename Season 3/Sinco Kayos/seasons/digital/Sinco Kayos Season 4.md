@@ -1490,8 +1490,10 @@ The Sou-het village is usually where I get ingredients
 - Mexus is falling behind because he's walking to conserve his stamina
 
 - There are several barrels scattered around a central area
-- Several trucks are parked in random parts around the same area
-- Several gunmen are scattered in the same area
+- There's a hatch in the center of said area
+- Several trucks are parked in random parts around the area
+- Several gunmen are scattered in the area
 
 - Anger-Fuel: "What's the plan big red?"
-- Osin: "Me and Vola go for the big man"
+- Osin: "Me and Vola go for the hatch"
+- Osin: "Me and Vola go for the hatch"
