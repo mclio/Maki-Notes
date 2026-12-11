@@ -1259,4 +1259,9 @@
 - Osin: "Hell no"
 - Osin: "I've got a better idea"
 
-- Osin flie 
+- Osin flies over to the Order Bringers HQ
+- Osin flies to Tirok
+
+- Osin: "Hey dad"
+- Tirok: "?"
+- Osin: "Can you make a tracker that can the"
