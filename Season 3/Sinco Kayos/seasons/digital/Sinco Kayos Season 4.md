@@ -1109,7 +1109,6 @@
 - Osin: "Then Me and Anger-Fuel go in and blow up their entire factory"
 - Tirok: "That could cause way more harm then good"
 - Tirok: "That explosion could go on for miles"
-- Ocpi: "Or maybe just kills the Earth"
+- Ocpi: "Or maybe just kill the Earth"
 - Ocpi: "We don't know how this Super Human liquid reacts to different elements"
-
-- 
+- Ocpi: "It could be a nuke-like reaction"
