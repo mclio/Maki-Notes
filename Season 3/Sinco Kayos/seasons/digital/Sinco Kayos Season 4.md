@@ -1187,3 +1187,8 @@
 - Osin lays on the floor
 
 - Osin (internally): "This is boring"
+
+- Osin hears a door open and close downstairs
+- Vola comes upstairs
+
+- Vola: ""
