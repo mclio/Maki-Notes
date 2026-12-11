@@ -1234,4 +1234,6 @@
 - Osin flies to Vola
 - Vola is toying with the soldiers while at the same time treating them seriously
 
-- Osin: "The boss is in North "
+- Osin: "The boss is in North Nual"
+- Vola: "Seriously?"
+- Osin: "Well I did come out of nowhere yesterday and tore through a tru"
