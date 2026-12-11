@@ -1097,6 +1097,7 @@
 
 - Ocpi: "Shit"
 
-- Downstairs on the 4th floor
-- Sinco is sleep
-- 
+- On the 1st floor
+- Osin and Anger-Fuel are sparring
+
+- Vol
