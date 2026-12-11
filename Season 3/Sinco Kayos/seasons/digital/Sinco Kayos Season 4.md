@@ -803,3 +803,4 @@
 - Osin decides to head to East Second Devi
 - It's about time him and Anger-Fuel catch up
 
+- Osin arrives very soon
