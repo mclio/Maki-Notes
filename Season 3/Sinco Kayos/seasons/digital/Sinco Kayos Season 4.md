@@ -1440,4 +1440,7 @@ The Sou-het village is usually where I get ingredients
 
 # Part 142
 
-- Vola
+- 7 minutes later
+
+- Osin, Vola & Peno are on the 5th floor eating pumpkin pie
+- Mexus already finished his slice and is sitting on the bean bag, eyes closed, maybe meditating?
