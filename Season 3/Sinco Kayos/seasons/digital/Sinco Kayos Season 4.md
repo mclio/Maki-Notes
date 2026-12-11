@@ -985,4 +985,5 @@
 - Ocpi and Sinco look over at Mexus
 
 - Mexus (embarrassed): "Peno just casually walks around naked"
-- Mexus (embarrassed): "Tervi was apparently reading eroti"
+- Mexus (embarrassed): "Tervi just had their erotica book out like no one's gonna notice"
+- Mexus (embarrassed): ""
