@@ -956,5 +956,7 @@
 
 - Mexus (embarrassed): "I'm going to go"
 
+- Osin sticks around for a little bit longer, watching Mexus head for the stairs
+- Peno finishes changing and walks towards Osin
 
-- Osin sticks around for a little bit longer while Mexus heads for the stairs
+- Peno (ve)
