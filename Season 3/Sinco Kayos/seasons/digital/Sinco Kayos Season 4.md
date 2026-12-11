@@ -1252,4 +1252,4 @@
 - Vola and Osin arrive in North Nual
 - There's nothing there
 
-- Vola: ""
+- Vola: "Maybe it's an in progress relocation"
