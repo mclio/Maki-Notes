@@ -1198,4 +1198,9 @@
 - Vola jumps out the 5th floor window
 - Osin jumps out the 5th floor window
 
-- Osin flies 
+- Osin flies towards South Nual
+- Vola flies behind Osin
+
+# Part 138
+
+- 
