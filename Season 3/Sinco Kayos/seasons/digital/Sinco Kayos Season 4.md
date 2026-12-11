@@ -1084,4 +1084,6 @@
 
 - Tirok: "Then Soyak decided that he would be the form and thus somehow absorbed all that energy, giving him new abilities, durability, power, all of that"
 
-- Tirok: "And so "
+- Tirok: "And so with this"
+- Tirok: "They must be making some concoction that can give them a whole lot of power"
+- 
