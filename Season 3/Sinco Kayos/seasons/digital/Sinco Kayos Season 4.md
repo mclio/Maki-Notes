@@ -1505,4 +1505,4 @@ The Sou-het village is usually where I get ingredients
 - Osin: "Go time"
 
 - All 3 of them jump out the greenery
-- 
+- Anger-Fuel blows up
