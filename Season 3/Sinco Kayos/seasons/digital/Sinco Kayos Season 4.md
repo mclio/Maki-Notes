@@ -732,7 +732,7 @@
 - Peno flinches at Volas frustration
 - Mexus notices
 
-- Peno (more quiet whispering): "Super Huma"
+- Peno (more quiet whispering): "Super Humans"
 - Mexus: "I say that's all we need to know for now"
 
 - Mexus gets up and helps Peno up
@@ -873,9 +873,9 @@
 
 - Osin: "The stupid KLP people were trying to take Anger-Fuel"
 - Osin: "I don't know why he was captured"
-- Osin: "But he's apparently special enough to not be treated like other super-humans"
+- Osin: "But he's apparently special enough to not be treated like other Super Humans"
 - Osin: "Also I grabbed one of these blue liquid containers they took"
-- Osin: "I'm assuming this is what they harvest out of super-humans"
+- Osin: "I'm assuming this is what they harvest out of Super Humans"
 - Tirok: "Put it on a desk on the 5th floor, I'll eventually get to it"
 - Tirok: "Bring Anger-Fuel to Ocpi"
 - Tirok: "She can help figure out if he's okay"
@@ -978,7 +978,7 @@
 - Sinco: "No"
 - Ocpi: "How the hell did you pull that off?"
 - Ocpi: "By the time I was 9 there were kids in school secretly sharing erotica"
-- Sinco: "I was born a super-human and my only connection to the outside world were the scientists I lived with, the missions I went on slash assisted with, and when I was allowed outside or snuck outside to do my own things"
+- Sinco: "I was born a Super Human and my only connection to the outside world were the scientists I lived with, the missions I went on slash assisted with, and when I was allowed outside or snuck outside to do my own things"
 - Ocpi: "Touché"
 - Mexus (embarrassed): "What the hell is going on in this tower?"
 
