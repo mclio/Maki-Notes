@@ -858,3 +858,5 @@
 - Osin dives straight into one of them
 
 - The front truck gets torn through by Osin
+- The truck is split in half and is drifting off the road
+- The second truck 
