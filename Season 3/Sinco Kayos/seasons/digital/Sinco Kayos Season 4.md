@@ -1019,4 +1019,9 @@
 - Osin walks up the stairs
 
 - Osin: "Where's dad?"
-- Ocpi: "He's o"
+- Ocpi: "Working on the spaceship on the ground"
+- Osin: "Got it"
+
+- Osin jumps out the window
+
+- Oc
