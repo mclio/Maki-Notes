@@ -1079,4 +1079,5 @@
 
 - Tirok: "An enhancer"
 - Ocpi: "Come again?"
-- Tirok: ""
+- Tirok: "It's like when Kayos was coming back a 2nd time"
+- Tirok: "He got this dude named Soy"
