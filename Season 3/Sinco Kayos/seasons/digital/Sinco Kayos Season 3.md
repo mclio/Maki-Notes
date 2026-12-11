@@ -1065,7 +1065,7 @@ Sinco speeds out the HQ
 - Vola: "It sucked"
 - Vola: "I do miss some of my brothers and sisters from there"
 - Vola: "I think us originals, me, Sinco, Anger-Fuel."
-- Vola: "We need a unique label, so people know we're the original super-humans"
+- Vola: "We need a unique label, so people know we're the original Super Humans"
 - Tirok: "How about emerald-born?"
 - Vola: "Bit on the nose there"
 - Tirok: "Kayos-born"
