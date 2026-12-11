@@ -1273,4 +1273,8 @@
 
 - Osin grunts and flies back to North Nual
 - Osin and Vola bump into each other
-- Osin flops over and Vola h
+- Osin flops over and Vola has to grab him
+
+- Osin: "Dad can make a tracker for the liquid stuff"
+- Osin: "But he said it'll take a bit"
+- Vola: 
