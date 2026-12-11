@@ -893,3 +893,6 @@
 
 - Osin (internally): "..."
 - Osin (internally): "Why'd I say cute?"
+
+- Osin closes the door
+- Osin brings Anger-Fuel to his room and lays him dw
