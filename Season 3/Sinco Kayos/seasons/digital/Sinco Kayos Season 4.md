@@ -1277,4 +1277,6 @@
 
 - Osin: "Dad can make a tracker for the liquid stuff"
 - Osin: "But he said it'll take a bit"
-- Vola: 
+- Vola: "I'm fine with that"
+- Osin: "I'm not"
+- Vola: "Is there seriously nothing else you c"
