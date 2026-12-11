@@ -1113,4 +1113,5 @@
 
 - Osin: "Why would they have a nuke"
 - Ocpi: "I dunno"
-- Ocpi: "KSF"
+- Ocpi: "KSF had one in storage for decades"
+- Ocpi: ""
