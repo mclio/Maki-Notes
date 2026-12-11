@@ -1090,4 +1090,6 @@
 
 - Vola (on the beanbag, fidgeting with their fingers): "Called it"
 
-- Tirok: "We need to get a move on before they decid"
+- Tirok: "We need to get a move on before they decide they have enough"
+
+- Vola: "There haven't been any reports in the last 12"
