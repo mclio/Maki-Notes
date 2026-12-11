@@ -1031,4 +1031,5 @@
 # Part 135
 
 - Osin is flying down to Tirok when Tirok flies past him
-- Osin goes up following
+- Osin goes up following Tirok
+- 
