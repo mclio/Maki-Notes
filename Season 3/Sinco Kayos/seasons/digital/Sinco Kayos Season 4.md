@@ -949,3 +949,6 @@
 - Osin (whispering): "Oh, that's what I forgot to do last night..."
 - Osin (whispering): "Forgot to give her her clothes"
 - Osin (whispering): "But where did she even put them...?"
+- Osin (whispering): "I didn't see them anywhere..."
+
+- 
