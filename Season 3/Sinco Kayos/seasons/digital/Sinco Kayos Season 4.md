@@ -1113,3 +1113,12 @@
 - Ocpi: "We don't know how this Super Human liquid reacts to different elements"
 - Ocpi: "It could be a nuke-like reaction
 - Osin: "Okay fine I'll wait"
+
+- Sinco and Ocpi in Sincos room
+- Vola in their room
+- Osin skips over his room
+- The first guest room is empty, Tervi must be sleeping on the 5th floor beanbag again
+- Mexus is in the next guest room
+- The next guest room would be for Ocpi
+- Then the next Peno (since they're here)
+- But Peno isn't there
