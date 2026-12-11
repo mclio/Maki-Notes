@@ -1063,3 +1063,5 @@
 - Osin goes downstairs to the 1st floor training room
 - Vola is laying down, tired
 - Mexus is sitting in a corner, eyes closed
+
+- Osin: ""
