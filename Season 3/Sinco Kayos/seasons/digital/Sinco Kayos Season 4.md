@@ -1067,4 +1067,6 @@
 - Osin goes back upstairs, this time to the 4th floor
 - Osin enters his room and sits on the ground besides his bed
 
-- ??? (whispering): "You've"
+- ??? (whispering): "You've got a nice bed bro"
+
+- Osin looks behind him and Anger-Fuel is awake, staring at him with a smirk
