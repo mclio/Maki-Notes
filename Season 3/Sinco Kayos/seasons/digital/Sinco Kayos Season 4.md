@@ -813,4 +813,5 @@
 - Cloths and dead skin is almost everywhere 
 
 - Osin notices something in the distance
-- Anger-Fuels 
+- Anger-Fuels jacket
+- Osin's even more furious
