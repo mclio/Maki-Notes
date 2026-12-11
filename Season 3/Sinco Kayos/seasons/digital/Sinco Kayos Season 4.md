@@ -933,5 +933,6 @@
 
 - Peno lifts themselves up
 - The cover falls off their chest and Mexus is startled by this
-- Osin just slightly looks away in awkwardness
-- 
+- Peno shrugs
+
+- Peno: "I've gone "
