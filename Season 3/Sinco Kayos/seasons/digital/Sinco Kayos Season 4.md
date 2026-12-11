@@ -1482,4 +1482,4 @@ The Sou-het village is usually where I get ingredients
 - At 10 pm, Tirok finishes the Super Human Energy Liquid (SHEL) Tracker
 
 - The closest reading is in North Nual
-- Osin, Vola, Muxen, and Anger-Fuel are going to North Nual to end this
+- Osin, Vola, Mexus, and Anger-Fuel are going to North Nual to end this
