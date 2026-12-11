@@ -1181,4 +1181,6 @@
 
 - She's still there
 
-- He closes the d
+- He closes the door
+- He walks over to the stairs
+- 
