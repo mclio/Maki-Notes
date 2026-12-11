@@ -1041,4 +1041,5 @@
 
 - Tirok: "This"
 - Ocpi: "The fuck is that?"
+- Tirok: "That's what I'm hoping we can figure out"
 - 
