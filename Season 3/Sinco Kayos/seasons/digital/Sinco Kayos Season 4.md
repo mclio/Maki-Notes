@@ -1203,4 +1203,5 @@
 
 # Part 138
 
-- 
+- Osin and Vola arrive in South Nual
+- O
