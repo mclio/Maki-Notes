@@ -1294,4 +1294,4 @@
 - Osin (frustrated): "Even better"
 
 - Osin wiggles himself out of Volas arms and falls to the ground
-- Osin proceeds to fly at the 
+- Osin proceeds to fly at the last second and heads back to the HQ
