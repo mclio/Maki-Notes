@@ -1093,3 +1093,6 @@
 - Tirok: "We need to get a move on before they decide they have enough"
 
 - Vola: "There haven't been any reports since yesterday"
+- Vola: "Unless they're moving more quieter then it may already be time"
+
+- Ocpi
