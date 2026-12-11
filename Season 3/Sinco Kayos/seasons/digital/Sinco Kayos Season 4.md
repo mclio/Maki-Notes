@@ -1007,5 +1007,5 @@
 - Ocpi: "Peno Pera?"
 - Peno: "...Yes"
 - Ocpi: "I see"
-- Ocpi: "I heard about you on the news"
+- Ocpi: "I heard about you and Bery on the news back when I was like a teenager"
 - Ocpi: ""
