@@ -1169,3 +1169,6 @@
 - Tirok: "This shit is annoying"
 - Osin: "I see"
 - Osin: "Well you enjoy that"
+- Tirok: "I won't"
+
+- Osin flies back 
