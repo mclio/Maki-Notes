@@ -774,4 +774,5 @@
 - Osin (whispering): "Did Mexus put you in here?"
 
 - Peno nods
-- Osin 
+
+- Osin (whispering): "Ah..."
