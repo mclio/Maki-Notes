@@ -1047,4 +1047,4 @@
 - Peno: "Are they all blue?"
 - Osin: "From what I saw"
 - Peno: "Weird"
-- Osin: "Kayos Emerald "
+- Osin: "Kayos energy is majority "
