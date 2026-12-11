@@ -1182,5 +1182,8 @@
 - She's still there
 
 - He closes the door
-- He walks over to the stairs
-- 
+- He walks over to the stairs and goes to the 5th floor
+
+- Osin lays on the floor
+
+- Osin ()
