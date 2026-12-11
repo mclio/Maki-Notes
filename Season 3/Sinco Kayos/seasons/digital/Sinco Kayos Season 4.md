@@ -1046,4 +1046,5 @@
 - Ocpi: "I see"
 - Peno: "Are they all blue?"
 - Osin: "From what I saw"
-- Peno
+- Peno: "Weird"
+- Osin: "Kayos Emerald "
