@@ -745,4 +745,6 @@
 # Part 130
 
 - It's late at night
-- Tirok is still working on the Space S
+- Tirok is still working on the space ship
+- Osin's up just chilling
+- He
