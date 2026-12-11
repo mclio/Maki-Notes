@@ -1500,3 +1500,9 @@ The Sou-het village is usually where I get ingredients
 - Osin: "You've got your powers fully, right?"
 - Anger-Fuel: "Yeah"
 - Osin: "When you're done join us"
+- Anger-Fuel: "Bet"
+- Vola: "Go time?"
+- Osin: "Go time"
+
+- All 3 of them jump out the greenery
+- 
