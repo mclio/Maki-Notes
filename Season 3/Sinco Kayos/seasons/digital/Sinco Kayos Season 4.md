@@ -1022,6 +1022,8 @@
 - Ocpi: "Working on the spaceship on the ground"
 - Osin: "Got it"
 
-- Osin jumps out the window
+- Osin jumps out the window and starts to 
 
-- Oc
+- Peno: "Is that why it's glassless?"
+- Sinco: "Yep"
+- Peno:
