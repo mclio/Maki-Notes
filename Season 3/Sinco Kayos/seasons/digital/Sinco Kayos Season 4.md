@@ -1186,4 +1186,4 @@
 
 - Osin lays on the floor
 
-- Osin ()
+- Osin (internally): "This is boring"
