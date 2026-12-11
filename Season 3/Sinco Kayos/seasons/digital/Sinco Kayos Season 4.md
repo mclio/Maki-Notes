@@ -1133,6 +1133,7 @@
 - She's asleep, laying on the bed naked without a cover over her
 
 - Osin slowly and gently closes the door
+- Osin heads to his room and 
 
 - Sinco sleep
 - Vola upstairs
