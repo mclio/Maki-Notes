@@ -1272,4 +1272,5 @@
 - Tirok: "Can't stay on go forever"
 
 - Osin grunts and flies back to North Nual
-- Osin 
+- Osin and Vola bump into each other
+- Osin flops over and Vola h
