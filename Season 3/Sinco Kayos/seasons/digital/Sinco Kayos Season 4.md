@@ -1064,4 +1064,4 @@
 - Vola is laying down, tired
 - Mexus is sitting in a corner, eyes closed
 
-- Osin: ""
+- Osin goes back upstairs, this time to the 4th floor
