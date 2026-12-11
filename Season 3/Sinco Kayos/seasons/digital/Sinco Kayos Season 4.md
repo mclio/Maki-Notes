@@ -752,5 +752,5 @@
 
 - Sinco and Ocpi in Sincos room
 - Vola in their room
-- The fir
+- The first guest room is empty, Tervi must be sleeping on the 5th floor beanbag again
 - Mexus is in the next guest room
