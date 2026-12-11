@@ -1042,4 +1042,4 @@
 - Tirok: "This"
 - Ocpi: "The fuck is that?"
 - Tirok: "That's what I'm hoping we can figure out"
-- Osin: "All w"
+- Osin: "All we know so far is that it's probably taken from the"
