@@ -904,8 +904,8 @@
 - Minutes have passed
 - Everyone's starting to truly get up
 
-
 - Ocpi is looking out the 5th floor window watching Tirok work
+- Sinco's just chilling on the 5th floor
 - Tervi was trying to be secretive about what they were doing but it's very obvious
 	- They're reading a non-English erotic comic
 	- When this was pointed out they embarrassingly ran to their assigned guest bed room
