@@ -1486,7 +1486,7 @@ The Sou-het village is usually where I get ingredients
 
 # Part 143
 
-- Osin, Vola and Anger-Fuel arrive in North Nual hiding
+- Osin, Vola and Anger-Fuel arrive in North Nual hiding in the greenery
 - Mexus is falling behind because he's walking to conserve his stamina
 
 - There are several barrels scattered around a central area
@@ -1497,5 +1497,6 @@ The Sou-het village is usually where I get ingredients
 - Anger-Fuel: "What's the plan big red?"
 - Osin: "Me and Vola go for the hatch"
 - Osin: "You do what you do best and blow shit up"
-- Osin: "You've got your powers right?"
+- Osin: "You've got your powers fully, right?"
 - Anger-Fuel: "Yeah"
+- Osin: "When you're done "
