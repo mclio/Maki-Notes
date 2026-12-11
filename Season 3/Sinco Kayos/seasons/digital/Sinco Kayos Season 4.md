@@ -1164,4 +1164,5 @@
 
 - Osin arrives on the ground
 
-- Osin: "How's"
+- Osin: "How's it going"
+- Tirok: "I miss the times before Kayos where these resources were jst"
