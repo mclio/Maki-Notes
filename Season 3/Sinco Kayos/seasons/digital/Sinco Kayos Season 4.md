@@ -1291,4 +1291,7 @@
 
 - Vola: "Well I know I'm going to sleep again so"
 - Vola: "You'll be on your own"
-- Osin (in a restrained tone): "Even better"
+- Osin (frustrated): "Even better"
+
+- Osin wiggles himself out of Volas arms and falls to the ground
+- Osin proceeds to fly at the 
