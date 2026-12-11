@@ -769,3 +769,9 @@
 
 - Osin (internally): "What"
 
+- Osin walks in
+
+- Osin (whispering): "Did Mexus put you in here?"
+
+- Peno nods
+- Osin 
