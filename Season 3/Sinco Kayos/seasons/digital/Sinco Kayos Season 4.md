@@ -1114,4 +1114,5 @@
 - Osin: "Why would they have a nuke"
 - Ocpi: "I dunno"
 - Ocpi: "KSF had one in a secret storage for decades"
-- Ocpi: "What's stopping them from just having one now"
+- Ocpi: "What's stopping them from just having one out now"
+- Ocpi: "Especially "
