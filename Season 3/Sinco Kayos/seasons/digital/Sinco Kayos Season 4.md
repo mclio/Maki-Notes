@@ -1075,8 +1075,8 @@
 # Part 136
 
 - It's afternoon now
-- Tirok & Ocpi are still trying to figure out the purpose of the container
+- Tirok & Ocpi are still trying to figure out the purpose of the Super Human Harvest Container
 
-- Tirok: "It's an enhancer"
+- Tirok: "An enhancer"
 - Ocpi: "Come again?"
 - Tirok: ""
