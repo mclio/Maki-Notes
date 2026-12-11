@@ -1196,4 +1196,6 @@
 
 - Osin starts to get up
 - Vola jumps out the 5th floor window
-- Osin jumps out the 5th fl
+- Osin jumps out the 5th floor window
+
+- Osin flies 
