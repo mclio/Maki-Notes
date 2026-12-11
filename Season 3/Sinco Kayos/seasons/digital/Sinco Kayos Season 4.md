@@ -853,4 +853,6 @@
 
 # Part 132
 
+- Osin arrives in South Nual and is looking downward
+
 - 
