@@ -854,7 +854,7 @@
 # Part 132
 
 - Osin arrives in South Nual and is looking downward
-- 2 trucks are driving on a road towards a factory
+- 2 trucks are driving on a road towards a factory with tubes of a blue liquid
 - Osin dives straight into one of them
 
 - The front truck gets torn through by Osin
