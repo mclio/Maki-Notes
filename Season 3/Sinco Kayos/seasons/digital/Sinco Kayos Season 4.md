@@ -1060,4 +1060,6 @@
 - Osin: "..."
 - Osin: "Hm"
 
-- Osin goes downstair
+- Osin goes downstairs to the 1st floor training room
+- Vola is laying down, tired
+- Mexus is 
