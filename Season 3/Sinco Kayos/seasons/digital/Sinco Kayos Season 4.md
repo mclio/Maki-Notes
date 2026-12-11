@@ -1486,4 +1486,4 @@ The Sou-het village is usually where I get ingredients
 
 # Part 143
 
-- The group arrives in North Nual, hiding in 
+- The group arrives in North Nual hiding away
