@@ -1088,4 +1088,4 @@
 - Tirok: "They must be making some concoction that can give them a whole lot of power"
 - Ocpi: "Oh shit"
 
-- Vola (on the beanbag, fidgeting): ""
+- Vola (on the beanbag, fidgeting with their fingers): "Told ya"
