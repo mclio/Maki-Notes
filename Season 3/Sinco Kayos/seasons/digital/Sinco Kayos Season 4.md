@@ -815,3 +815,5 @@
 - Osin notices something in the distance
 - Anger-Fuels jacket
 - Osin's even more furious
+
+- Osin flies straight to 
