@@ -1004,4 +1004,6 @@
 
 - Ocpi: "I'm assuming you're Peno?"
 - Peno: "Yes"
-- Ocpi: "Peno "
+- Ocpi: "Peno Pera?"
+- Peno: "...Yes"
+
