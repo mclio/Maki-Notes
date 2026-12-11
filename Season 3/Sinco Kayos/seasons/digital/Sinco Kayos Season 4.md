@@ -1117,8 +1117,8 @@
 - Sinco sleep
 - Vola upstairs
 - Osin not in his room
-- Tervi locked
-- Mexus is in the next guest room
+- Tervi locked themselves in their room
+- Mexus sleep
 - The next guest room would be for Ocpi
 - Then the next Peno (since they're here)
 - But Peno isn't there
