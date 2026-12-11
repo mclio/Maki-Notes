@@ -1518,3 +1518,4 @@ The Sou-het village is usually where I get ingredients
 - Osin speeds past the gunman and runs back
 - Osin hits 2 gunmen on his way back
 - Vola walks forward and just jabs at any gunmen in front of them
+- Both Osin and Vola have to dodge all the gunfire to avoid getting their power severed
