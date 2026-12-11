@@ -1156,4 +1156,5 @@
 - Tirok is working on the spaceship
 - Mexus is on the 5th floor
 - Peno is presumably sleep
-- 
+
+- Osin finishes eating and goes up
