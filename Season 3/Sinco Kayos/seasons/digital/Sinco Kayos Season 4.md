@@ -854,6 +854,5 @@
 # Part 132
 
 - Osin arrives in South Nual and is looking downward
-
 - 2 trucks are driving on a road towards a factory
 - 
