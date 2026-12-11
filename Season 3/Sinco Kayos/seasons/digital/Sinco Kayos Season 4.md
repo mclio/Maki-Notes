@@ -973,4 +973,5 @@
 - Ocpi is currently scolding Sinco for talking about other peoples (Tervis) business
 
 - Sinco: "It's not my fault!"
-- Sinco: "It's not my fault!"
+- Sinco: "I didn't know what it was"
+- Ocpi: "You've been alive for 8 years and not discovered e"
