@@ -816,7 +816,8 @@
 - Anger-Fuels jacket
 - Osin's even more furious
 
-- Osin flies straight to The Order Bringers HQ
-- Tervi is sleep
-- Osin runs downstairs 
-- 
+- Osin flies straight to the Order Bringers HQ
+- Tervi is sleep on the 5th floor beanbag still
+- Osin runs downstairs to Penos guest bedroom
+
+- Peno's sitting there nak
