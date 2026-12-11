@@ -849,4 +849,4 @@
 - Osin (internally): "Wow"
 - Osin (internally): "That's an ability I'm sure several people wish they had"
 
-- Osin phases out of the 4th floor wall and immediately starts flying to Nilem Village
+- Osin phases out of the 4th floor wall and immediately starts flying to Nilem Village as fast as he can
