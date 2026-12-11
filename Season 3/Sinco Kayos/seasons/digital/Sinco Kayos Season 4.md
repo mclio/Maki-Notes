@@ -940,6 +940,8 @@
 - Mexus: "..."
 - Osin: "Are you okay?"
 - Peno (whispering): "Not by a normal persons standards"
-- Mexus (embarassed): "Can you... get dressed please?"
+- Mexus (embarrassed): "Can you... get dressed please?"
 
-- Peno nods and gets up out of th
+- Peno nods and gets up out of the bed
+- Peno leaves the room, Osin and Mexus get out of her way so she can
+- Peno walks 
