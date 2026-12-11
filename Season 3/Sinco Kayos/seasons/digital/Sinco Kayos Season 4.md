@@ -1214,5 +1214,8 @@
 - Osin: "I'll try to find the higher-ups, you go for the working class"
 - Vola: "Either way works for me"
 
-- Vola begins to battl
+- Vola begins to battle the soldiers
 - Osin charges towards every door he sees
+- He's looking for the door to the boss' room
+
+- He checks the last door in 
