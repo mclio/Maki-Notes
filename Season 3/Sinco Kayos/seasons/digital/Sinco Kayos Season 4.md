@@ -1055,4 +1055,7 @@
 - Osin: "It's fine"
 - Osin: "..."
 - Osin: "How come no one has tried to come and get you yet"
-- Peno: "They don't need me at the m"
+- Peno: "They don't need me at the moment"
+- Peno: "They'll get me when they need me'"
+- Ocpi: "They'll have to go through us"
+- Ocpi: "They'll have to go through us"
