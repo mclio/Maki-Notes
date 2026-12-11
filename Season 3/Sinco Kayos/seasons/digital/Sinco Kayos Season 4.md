@@ -812,4 +812,5 @@
 - No signs of any survivors
 - Cloths and dead skin is almost everywhere 
 
-- Osin 
+- Osin notices something in the distance
+- Anger-Fuels 
