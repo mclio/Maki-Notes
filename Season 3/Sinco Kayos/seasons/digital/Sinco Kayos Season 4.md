@@ -1300,4 +1300,79 @@
 
 - A few minutes have passed
 - Vola's sleep in their room
-- Osin's back in the HQ begrudgingly sitting on his bed bored
+- Osin's back in the HQ begrudgingly laying on his bed bored
+
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+
+Are you okay?
+
+- Osin (internally): "No"
+
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored"
+- Osin (internally): "Bored..."
+- Osin (internally): "..."
+- Osin (internally): "What?"
+
+Are you okay?
+
+- Osin (internally): "...No?"
+- Osin (internally): "Who the fuck are you?"
+
+Peno
+
+- Osin (internally): "How are you in my head"
+
+Telepathy
+
+- Osin (internally): "Jesus christ, what power do you NOT have?"
+- Osin (internally): "It seems like you have everything"
+
+No
+
+I have elemental powers, telepathy, and telekinesis
+
+And I can control my body to do things
+
+Like not feeling pain or sleeping while being up at the same time
+
+- Osin (internally): "..."
+- Osin (internally): "How did you find out about these?"
+
+Work and home life
+
+- Osin (internally): "..."
+- Osin (internally): "Can you control other bodies?"
+
+I wish
+
+- Osin (internally): "Dammit"
+
+Are you okay
+
+- Osin (internally): "I'm bored"
+
+Wanna sleep with me
+
+- Osin (internally): "Are you still naked?"
+
+Yes
+
+- Osin (internally): "Can you put something on first?"
+
+Yes
+
+- Osin (internally): "Then sure"
