@@ -1090,4 +1090,4 @@
 
 - Vola (on the beanbag, fidgeting with their fingers): "Called it"
 
-- Tirok: "Ma"
+- Tirok: "We need to get a move on before they decid"
