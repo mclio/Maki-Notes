@@ -951,4 +951,4 @@
 - Osin (whispering): "But where did she even put them...?"
 - Osin (whispering): "I didn't see them anywhere..."
 
-- 
+- Peno exits the room with her clothes 
