@@ -818,5 +818,5 @@
 
 - Osin flies straight to The Order Bringers HQ
 - Tervi is sleep
-- Osin runs downstairs
+- Osin runs downstairs 
 - 
