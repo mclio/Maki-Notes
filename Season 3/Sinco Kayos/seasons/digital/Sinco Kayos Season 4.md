@@ -1229,3 +1229,9 @@
 - Woman Worker (scared): "To..."
 - Woman Worker (scared): "North Nual..."
 - Osin: "Yeah should've seen that coming"
+- Osin: "Thanks"
+
+- Osin flies to Vola
+- Vola is toying with the soldiers while at the same time treating them seriously
+
+- Osin: "The boss is in North "
