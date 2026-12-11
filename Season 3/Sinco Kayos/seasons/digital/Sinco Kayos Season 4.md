@@ -924,3 +924,5 @@
 - Peno gives a thumbs up
 
 - Mexus: "Why're you asking if she got enough sleep?"
+- Osin: "When I was going to bed last night they were up"
+- Osin: "When I woke up and came to their room to ask about where K"
