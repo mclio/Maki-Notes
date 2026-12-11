@@ -1048,6 +1048,9 @@
 - Osin: "From what I saw"
 - Peno: "Weird"
 
+- Tirok and Ocpi begin trying to figure
+
 - Sinco: "What're they trying to do with it?"
 - Peno: "I never heard about it, sorry"
 - Osin: "It's fine"
+- 
