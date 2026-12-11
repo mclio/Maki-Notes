@@ -1280,7 +1280,11 @@
 - Vola: "I'm fine with that"
 - Osin: "I'm not"
 
-- Vola begins to slowly fly them over to the
+- Vola begins to slowly fly them over to the Order Bringers HQ
 
 - Vola: "Is there seriously nothing else you can do?"
 - Osin: "Unless there's some crime going on I don't know about"
+- Vola: "There's probably some crime going on"
+- Vola: "Just not at a big scale"
+
+- Osin 
