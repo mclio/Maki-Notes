@@ -1440,7 +1440,39 @@ The Sou-het village is usually where I get ingredients
 
 # Part 142
 
-- 7 minutes later
+- 10 minutes later
 
-- Osin, Vola & Peno are on the 5th floor eating pumpkin pie
-- Mexus already finished his slice and is sitting on the bean bag, eyes closed, maybe meditating?
+- Osin, Vola & Peno are on the 1st floor eating pumpkin pie
+- Mexus already finished his slice and is sitting on the floor with his eyes closed, maybe meditating?
+
+- Mexus has only had 1 slice
+- Peno just finished her second
+- Osin and Vola both have stuffed their face with 2 slices each
+- One slice remains
+
+- Osin and Vola rock paper scissors for the slice but keep drawing
+- Mexus gets up and just takes the slice
+
+- Vola: "Fuck"
+- Mexus (sarcastically): "Ha, ha"
+
+- Mexus heads upstairs
+
+- Osin: "Shit"
+- Peno: "Would you boys like another?"
+- Vola & Osin: "Yeah!"
+
+- Peno is about to say something when Anger-Fuel walks downstairs
+
+- A-F: "What're you all doing?"
+- Osin: "Pumpkin pie"
+- A-F: "Pumpkin pie?"
+- Osin: "Pumpkin pie"
+- A-F: "Can I get some?"
+- Osin: "I was about to go get more"
+- A-F: "Hell yeah"
+
+- Osin phases through the wall and flies to Sou-het
+- He almost immediately arrives at the grocery store
+- He buys 4 more pumpkin pies and flies back within a minute this time
+- 
