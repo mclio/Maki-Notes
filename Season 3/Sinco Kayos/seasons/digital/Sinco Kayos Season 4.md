@@ -859,18 +859,19 @@
 
 - The front truck gets torn through by Osin
 - The truck is split in half and is drifting off the road
-- The blue liquid tubes fall out and 5 break on the ground
+- The blue liquid containers fall out and 5 break on the ground
 - The second truck comes to an almost instant halt
 - Osin looks upward into the second trucks window
 - Anger-Fuel isn't there
 - Osin flies towards the front half of the first truck
 - Anger-Fuel's in the passenger seat, knocked out with the power sever device in their arm
 - Osin grabs Anger-Fuel
-- Osin grabs 
-- flies straight back to the Order Bringers HQ as fast as he can
+- Osin grabs one of the blue liquid containers
+- Osin flies straight back to the Order Bringers HQ as fast as he can
 
 - Moments later Osin is at New Nation and flies towards Tirok
 
 - Osin: "The stupid KLP people were trying to take him"
 - Osin: "I don't know why he was captured"
 - Osin: "But he's apparently special enough to not be treated like other super-humans"
+- Osin: "Also I "
