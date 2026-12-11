@@ -1040,6 +1040,6 @@
 - Tirok grabs the blue liquid container
 
 - Tirok: "This"
-- Ocpi: "The fuck is that?"
+- Ocpi: "What's that?"
 - Tirok: "That's what I'm hoping we can figure out"
-- Osin: "All we know so far is that it's probably taken from Super Humans"
+- Osin: "Current running theory is that it's probably taken from Super Humans"
