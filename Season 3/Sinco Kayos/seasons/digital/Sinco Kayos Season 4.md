@@ -1171,4 +1171,6 @@
 - Osin: "Well you enjoy that"
 - Tirok: "I won't"
 
-- Osin flies back 
+- Osin flies back to the HQ 5th floor and enters through the window
+- Mexus has left
+- Osin 
