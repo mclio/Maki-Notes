@@ -1074,9 +1074,9 @@
 
 # Part 136
 
-
+- It's afternoon now
+- Tirok & Ocpi are still trying to figure out the purpose of the container
 
 - Tirok: "It's an enhancer"
 - Ocpi: "Come again?"
-- Tirok: "
-- "
+- Tirok: ""
