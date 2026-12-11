@@ -744,4 +744,5 @@
 
 # Part 130
 
-- It's 
+- It's late at night
+- Tirok is still working on the 
