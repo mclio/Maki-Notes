@@ -1109,10 +1109,4 @@
 - Osin: "Then I'll go in and blow up their entire factory"
 - Tirok: "That could cause way more harm then good"
 - Tirok: "That explosion could go on for miles"
-- Ocpi: "Or maybe you accidentally activate some random nuke they have for some reason and now a quarter of the Earth is dead"
-
-- Osin: "Why would they have a nuke"
-- Ocpi: "I dunno"
-- Ocpi: "KSF had one in a secret storage for decades"
-- Ocpi: "What's stopping them from just having one out now"
-- Ocpi: "Especially "
+- Ocpi: "Or maybe just kills the Earth"
