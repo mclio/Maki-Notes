@@ -1013,3 +1013,5 @@
 - Peno (whisper): "Thank you"
 
 - Sinco: "What?"
+- Ocpi: "Mind your own business"
+- Sinco: "Okayyyyyyyy"
