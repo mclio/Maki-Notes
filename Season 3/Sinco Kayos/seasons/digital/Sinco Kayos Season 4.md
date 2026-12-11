@@ -837,5 +837,7 @@
 - Peno nods
 
 - Osin: "Where is the KLP base?"
+- Peno (whisper): "Nilem Village"
+- Osin: "Thanks"
 
-- Peno (whisper): ""
+- Osin is about to run out but stops 
