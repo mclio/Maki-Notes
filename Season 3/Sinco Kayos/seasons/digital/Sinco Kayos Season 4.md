@@ -919,6 +919,8 @@
 
 - Peno raises a hand and waves
 
-- Osin: "Did you sleep enough"
+- Osin: "Did you get enough sleep?"
 
-- Peno gives a thin
+- Peno gives a thumbs up
+
+- Mexus: "Why're you asking if she got enough sleep?"
