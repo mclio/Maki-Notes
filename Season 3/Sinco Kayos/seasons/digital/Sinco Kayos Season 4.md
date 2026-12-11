@@ -1058,4 +1058,6 @@
 - Peno: "They don't need me at the moment"
 - Peno: "They'll get me when they need me'"
 - Osin: "..."
-- Osin: "Interesting"
+- Osin: "Hm"
+
+- Osin goes downstair
