@@ -1097,6 +1097,6 @@
 
 - Ocpi: "Shit"
 
-- Osin walks upstairs
+- Osin walks upstairs with Anger-Fuel
 
-- Osin: "So then why did they gr"
+- Osin: "So then why did they grab Anger-Fuel instead of harvest"
