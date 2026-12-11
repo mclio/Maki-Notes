@@ -1074,4 +1074,9 @@
 
 # Part 136
 
-- Tirok & Ocpi are looking at the blue liquid
+
+
+- Tirok: "It's an enhancer"
+- Ocpi: "Come again?"
+- Tirok: "
+- "
