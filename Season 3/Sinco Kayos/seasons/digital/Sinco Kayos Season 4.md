@@ -1129,7 +1129,8 @@
 - A-F: "Pardon me for assuming"
 
 - Osin leads A-F to Ocpis room and A-F makes himself comfortable
-- Osin 
+- Osin goes to his room for a second but then goes to go check on Peno
+- She's asleep 
 
 - Sinco sleep
 - Vola upstairs
