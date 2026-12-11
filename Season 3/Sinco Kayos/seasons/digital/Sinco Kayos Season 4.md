@@ -1141,14 +1141,6 @@
 - Osin (whispering): "All good"
 
 - Osin leaves the room and gently closes the door
-
-
 - Osin heads to his room and goes to sleep
 
-- Sinco sleep
-- Vola upstairs
-- Osin not in his room
-- Tervi locked themselves in their room
-- Mexus sleep
-- Ocpi upstairs
-- Peno room
+# Part 1
