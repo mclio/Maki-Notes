@@ -756,9 +756,9 @@
 - The first guest room is empty, Tervi must be sleeping on the 5th floor beanbag again
 - Mexus is in the next guest room
 - The next guest room would be for Ocpi
-- Then the next Peno
+- Then the next Peno (since they're here)
 - But Peno isn't there
 
 - Osin (internally): "Oh god"
 
-- Osin is about to 
+- Osin is about to run back and che
