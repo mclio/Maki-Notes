@@ -1507,4 +1507,5 @@ The Sou-het village is usually where I get ingredients
 - All 3 of them jump out the greenery
 - Anger-Fuel blows up the barrels in front of them
 - Osin and Vola speed for the hatch
-- 4 gunmen attempt to fire at them only for their guns to get blwon up
+- 4 gunmen attempt to fire at them only for their guns to get blown up
+- 
