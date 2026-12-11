@@ -817,3 +817,4 @@
 - Osin's even more furious
 
 - Osin flies straight to The Order Bringers HQ
+- Tervi is sleep on th
