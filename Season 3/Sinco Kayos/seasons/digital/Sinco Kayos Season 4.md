@@ -1143,4 +1143,7 @@
 - Osin leaves the room and gently closes the door
 - Osin heads to his room and goes to sleep
 
-# Part 1
+# Part 137
+
+- March 6th, 3 AKA
+- 
