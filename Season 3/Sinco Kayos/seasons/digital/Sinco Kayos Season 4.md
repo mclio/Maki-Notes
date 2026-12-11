@@ -1492,4 +1492,7 @@ The Sou-het village is usually where I get ingredients
 - There are several barrels scattered around a central area
 - Several trucks are parked in random parts around the same area
 - Several gunmen are scattered in the same area
+- They're protecting something that's currently out of sight
+
+- Anger-Fuel: "What's the plan big red?"
 - 
