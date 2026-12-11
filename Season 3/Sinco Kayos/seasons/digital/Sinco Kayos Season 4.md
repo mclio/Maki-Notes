@@ -936,4 +936,7 @@
 - Peno shrugs
 
 - Peno (whispering): "I've gone 8 days without sleep before"
-- Osin: ""
+- Osin: "..."
+- Mexus: "..."
+- Osin: "Are you okay?"
+- Peno (whispering): "I've gone 8 days without sleep before"
