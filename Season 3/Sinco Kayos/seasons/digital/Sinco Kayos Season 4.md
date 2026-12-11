@@ -637,7 +637,7 @@
 
 - Sinco: "..."
 - Sinco (concerned): "What do you mean by that?"
-- Ocpi: "KSF specifically bio-engineered you super-humans to have an immune system that could counteract almost everything it needed to"
+- Ocpi: "KSF specifically bio-engineered you Super Humans to have an immune system that could counteract almost everything it needed to"
 - Ocpi: "Which was mostly sicknesses and infections"
 - Osin: "What does that mean?"
 - Ocpi: "This isn't a normal sickness"
@@ -732,7 +732,7 @@
 - Peno flinches at Volas frustration
 - Mexus notices
 
-- Peno (more quiet whispering): "Super-Humans"
+- Peno (more quiet whispering): "Super Huma"
 - Mexus: "I say that's all we need to know for now"
 
 - Mexus gets up and helps Peno up

@@ -458,7 +458,7 @@
 - Tirok: "You wanna waste at minimum about a year in space?"  
 - Tirok: "That's all our tech can afford right now"  
 - Osin: "Wait\!"  
-- Osin: "Both me and Sinco are speedster Super Human"  
+- Osin: "Both me and Sinco are speedster Super Humans"  
 - Osin: "Can our power make a difference? Make some… super-fuel?"  
 - Osin: "Or something that can speed it up at all?"  
 - Tirok: "Maybe?"  
