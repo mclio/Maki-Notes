@@ -844,4 +844,7 @@
 
 - Osin: "Get some sleep okay?"
 
-- Peno nods and flops on the bed, immediately 
+- Peno nods and flops on the bed, immediately sleep
+
+- Osin: "Wow"
+- Osin: "That's an ability I'm sure several people wish the"
