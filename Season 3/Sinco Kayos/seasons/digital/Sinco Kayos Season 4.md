@@ -1490,3 +1490,4 @@ The Sou-het village is usually where I get ingredients
 - Mexus is falling behind because he's walking to conserve his stamina
 
 - There are several barrels scattered around a central area
+- Several trucks are parked in random parts around the same ar
