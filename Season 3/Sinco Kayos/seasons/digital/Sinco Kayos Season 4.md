@@ -1191,4 +1191,4 @@
 - Osin hears a door open and close downstairs
 - Vola comes upstairs
 
-- Vola: ""
+- Vola: "Wanna go "
