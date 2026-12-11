@@ -1104,4 +1104,5 @@
 - Ocpi: "Or maybe a grudge"
 - Ocpi: "Maybe the big man didn't like that one of his employees decided to just leave"
 - Anger-Fuel: "Maybe"
-- Osin: "Whatever it is I wanna "
+- Osin: "Whatever it is I wanna take them down already"
+- Ocpi: "Volas powers still aren't fully back"
