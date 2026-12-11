@@ -1018,4 +1018,5 @@
 
 - Osin walks up the stairs
 
-- Osin: "Wh"
+- Osin: "Where's dad?"
+- Ocpi: "He's o"
