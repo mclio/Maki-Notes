@@ -176,7 +176,7 @@
 
 - Osin: "You tried"
 - Osin: "Perfect timing too!"
-- Osin: "We just got some super-human prisons made and we've been in need of testing"
+- Osin: "We just got some Super Human prisons made and we've been in need of testing"
 - Lerit: "God dammit"
 
 # Part 120
@@ -1042,4 +1042,4 @@
 - Tirok: "This"
 - Ocpi: "The fuck is that?"
 - Tirok: "That's what I'm hoping we can figure out"
-- Osin: "All we know so far is that it's probably taken from the"
+- Osin: "All we know so far is that it's probably taken from Super Humans"
