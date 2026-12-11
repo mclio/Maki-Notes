@@ -458,7 +458,7 @@
 - Tirok: "You wanna waste at minimum about a year in space?"  
 - Tirok: "That's all our tech can afford right now"  
 - Osin: "Wait\!"  
-- Osin: "Both me and Sinco are speedster super-humans"  
+- Osin: "Both me and Sinco are speedster Super Human"  
 - Osin: "Can our power make a difference? Make some… super-fuel?"  
 - Osin: "Or something that can speed it up at all?"  
 - Tirok: "Maybe?"  
@@ -467,7 +467,7 @@
 - Sinco: "If we had-"  
 - Sinco: "If…"  
 - Osin: "If we give our power and take a bien we have an infinite cycle"  
-- Osin (In a whisper): "Unethical but when has the world cared about the ethics of super-human experiments n' shit"
+- Osin (In a whisper): "Unethical but when has the world cared about the ethics of Super Humans experiments n' shit"
 
 - Vola nods  
 - Sinco scratches his head
@@ -480,7 +480,7 @@
 - Tirok created some bare bone machines that takes the energy of a being and injects bien when no energy comes out
 
 - Tirok: "Turns out there was already schematics for an energy taking machine on the internet"  
-- Vola: "Was it for super-humans"  
+- Vola: "Was it for Super Humans?"  
 - Tirok: "..."  
 - Tirok: "Yes…"
 
@@ -579,8 +579,8 @@
 
 - Kayos: "Sinco"  
 - Kayos: "Osin"  
-- Kayos: "Two of the finest sui generis"  
-- Kayos: "Or super-human (As this world calls you…)"  
+- Kayos: "Two of the finest Sui Generis"  
+- Kayos: "Or Super Human (As this world calls you…)"  
 - Kayos: "To have come from my power"
 
 - Kayos disappears from the city  
