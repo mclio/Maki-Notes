@@ -969,4 +969,5 @@
 
 # Part 134
 
-- Mexus 
+- Mexus has walked up to the 5th floor
+- Ocpi is currently scolding Sinco for talking about other peoples (Tervis) business
