@@ -1523,4 +1523,6 @@ The Sou-het village is usually where I get ingredients
 - Eventually Osin and Vola reach the end of the laboratory
 - Osin opens the door
 
-- 
+- Vola: "Prime?"
+
+- Osin: "Prime?"
