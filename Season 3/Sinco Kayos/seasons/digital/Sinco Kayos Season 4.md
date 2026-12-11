@@ -1149,6 +1149,7 @@
 - It's 1pm
 
 - Sinco's sleep with Ocpi
-- Osin's eatting on the 3rd floor
+- Osin's eating on the 3rd floor
 - Vola's sleep
+- No one knows what Tervi 
 - Tirok is working on the spaceship
