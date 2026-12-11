@@ -1254,4 +1254,6 @@
 
 - Vola: "Maybe it's an in progress relocation"
 - Osin: "Okay so now what?"
-- Osin: "Try to find some path that leads from the South Nua"
+- Osin: "Try to find some path that leads from the South Nual base to here?"
+- Vola: "We could"
+- Osin: "Hell no"
