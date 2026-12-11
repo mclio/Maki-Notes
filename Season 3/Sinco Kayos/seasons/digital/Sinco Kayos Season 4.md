@@ -1436,6 +1436,8 @@ The Sou-het village is usually where I get ingredients
 
 - Osin (internally): "On it!"
 
-- Osin phases through the floor and enters freefall
+- Osin phases through the 4 floors below him and enters freefall, starting to fly shortly afterward
 
 # Part 142
+
+- Vola
