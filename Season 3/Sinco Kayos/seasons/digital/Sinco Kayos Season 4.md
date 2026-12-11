@@ -954,3 +954,5 @@
 - Peno exits the room with her clothes and walks back into the guest room
 
 - Mexus (embarrassed): "I'm going to go"
+
+- Osin sticks around for a little bit
