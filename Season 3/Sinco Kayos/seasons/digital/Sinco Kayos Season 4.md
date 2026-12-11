@@ -808,4 +808,4 @@
 
 - Osin lands straight in the middle of the village, livid
 
--
+- He walks aroundo signs of any survives
