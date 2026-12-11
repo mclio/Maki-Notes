@@ -906,4 +906,6 @@
 - Ocpi is looking out the 5th floor window watching Tirok work
 - Tervi was trying to be secretive about what they were doing but it's very obvious
 	- They're reading a non-English erotic comic
-	- When this was pointed out they embar
+	- When this was pointed out they embarrassingly ran to their assigned guest bed room
+
+- Vola is on the 1st floor 
