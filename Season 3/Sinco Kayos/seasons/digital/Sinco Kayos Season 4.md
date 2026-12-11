@@ -1475,4 +1475,13 @@ The Sou-het village is usually where I get ingredients
 - Osin phases through the wall and flies to Sou-het
 - He almost immediately arrives at the grocery store
 - He buys 4 more pumpkin pies and flies back within a minute this time
-- 
+
+- By the end of the day everyone in the HQ (except Tirok) eventually got some pie
+	- Tirok doesn't need to eat and never programmed functionality into himself to process food
+
+# Part 143
+
+- March 8th, 3 AKA
+- Tirok has finished the Super Human Energy Liquid (SHEL) Tracker
+
+- Osin, Vola, Muxen, and Anger-Fuel are going to 
