@@ -907,7 +907,7 @@
 - Ocpi is looking out the 5th floor window watching Tirok work
 - Sinco's just chilling on the 5th floor
 - Tervi was trying to be secretive about what they were doing but it's very obvious
-	- They're reading a non-English erotic comic
+	- They're reading a non-English erotic comic (the cover gave it away, and them blushing at it)
 	- When this was pointed out they embarrassingly ran to their assigned guest bed room
 
 - Vola is on the 1st floor, their powers are coming back slowly and they're tryna make them come out faster by using them
