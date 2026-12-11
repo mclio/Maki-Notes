@@ -1106,7 +1106,7 @@
 - Anger-Fuel: "Maybe"
 - Osin: "Whatever it is I wanna take them down already"
 - Ocpi: "Volas powers still aren't fully back"
-- Osin: "Then I'll go in and blow up their entire factory"
+- Osin: "Then Me and Anger-Fuel go in and blow up their entire factory"
 - Tirok: "That could cause way more harm then good"
 - Tirok: "That explosion could go on for miles"
 - Ocpi: "Or maybe just kills the Earth"
