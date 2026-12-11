@@ -1247,4 +1247,9 @@
 
 - Vola and Osin fly out of the building and head north
 
-# 
+# Part 139
+
+- Vola and Osin arrive in North Nual
+- There's nothing there
+
+- Vola: ""
