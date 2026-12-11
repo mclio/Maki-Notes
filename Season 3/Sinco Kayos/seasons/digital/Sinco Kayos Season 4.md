@@ -1074,4 +1074,4 @@
 
 # Part 136
 
-- Tirok & Ocpi are looking at the blue
+- Tirok & Ocpi are looking at the blue liquid
