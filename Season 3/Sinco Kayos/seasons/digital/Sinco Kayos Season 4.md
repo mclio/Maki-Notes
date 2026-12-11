@@ -1175,5 +1175,10 @@
 - Mexus has left
 
 - Osin goes downstairs
-- Mexus just closed the door to h
-- Osin walk
+- Mexus just closed the door to his room
+- Osin walks over to Penos room
+- He creaks open the door
+
+- She's still there
+
+- He closes the d
