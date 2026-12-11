@@ -915,4 +915,8 @@
 - Mexus got up and went to Osins room to try and get Peno
 - He realizes he mixed up Osins room for a guest bedroom and Osin brought him to Penos room
 
-- 
+- Osin: "Peno?"
+
+- Peno raises a hand and waves
+
+- Osin: "It's time to get up"
