@@ -1528,4 +1528,5 @@ The Sou-het village is usually where I get ingredients
 - Vola: "Prime Card?"
 - Osin: "PRIME CARD?"
 
-- Prime Card: ""
+- Prime Card: "Vola!"
+- Prime Card: "Osin..."
