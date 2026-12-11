@@ -830,4 +830,6 @@
 - Osin: "Uhm..."
 - Osin: "Okay..."
 
-- Osin quick
+- Osin runs to his room in back, putting his cover over her
+
+- Osin: "I've got a "
