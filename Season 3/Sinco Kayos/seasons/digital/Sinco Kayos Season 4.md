@@ -1097,7 +1097,3 @@
 
 - Ocpi: "Shit"
 
-- On the 1st floor
-- Osin and Anger-Fuel are sparring
-
-- Vol
