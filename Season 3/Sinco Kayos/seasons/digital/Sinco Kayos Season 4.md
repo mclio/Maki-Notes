@@ -1225,4 +1225,7 @@
 
 - Osin: "Hey quick question"
 - Osin: "Where's your boss?"
-- Woman Worker (scared): "He relocated"
+- Woman Worker (scared): "He relocated..."
+- Woman Worker (scared): "To..."
+- Woman Worker (scared): "North Nual..."
+- Osin: "Yeah should've seen that coming"
