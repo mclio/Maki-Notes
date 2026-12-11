@@ -1006,4 +1006,6 @@
 - Peno: "Yes"
 - Ocpi: "Peno Pera?"
 - Peno: "...Yes"
-
+- Ocpi: "I see"
+- Ocpi: "I heard about you on the news"
+- Ocpi: ""
