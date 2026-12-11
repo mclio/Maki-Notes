@@ -977,4 +977,5 @@
 - Ocpi: "You've been alive for 8 years and not discovered erotica?"
 - Sinco: "No"
 - Ocpi: "How the hell did you pull that off?"
+- Ocpi: "By the time I was 8 there was rumors "
 - Sinco: ""
