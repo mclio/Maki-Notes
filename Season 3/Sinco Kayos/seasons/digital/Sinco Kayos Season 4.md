@@ -765,6 +765,7 @@
 - Maybe she's upstairs
 - As Osin passes his room he notices someone in his bed
 - He looks over
-- Peno is just sitting on his bae
+- Peno is just sitting on his bed, naked but with the cover over her
 
 - Osin (internally): "What"
+
