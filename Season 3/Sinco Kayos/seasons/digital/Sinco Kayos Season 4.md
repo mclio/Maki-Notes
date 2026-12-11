@@ -1117,14 +1117,15 @@
 - Osin goes downstairs
 - A-F follows shortly afterward
 
-- Anger-Fuel: "So where am I gonna sleep?"
+- A-F: "So where am I gonna sleep?"
 - Osin: "Maybe in Ocpis room?"
 - Osin: "So far all she has done is sleep with Sinco"
-- Anger-Fuel: "Oh?"
-- Anger-Fuel: "She sleeps with em?"
+- A-F: "Oh?"
+- A-F: "She sleeps with em?"
 - Osin: "He's sick and she watches him to make sure he's okay"
 - Osin: "They're not together"
 - Anger-Fuel: "Well damn"
+- Anger-Fuel: "Pardon me for assuming"
 
 - Sinco sleep
 - Vola upstairs
