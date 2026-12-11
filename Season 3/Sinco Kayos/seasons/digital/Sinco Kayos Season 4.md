@@ -911,4 +911,6 @@
 - Vola is on the 1st floor, their powers are coming back slowly and they're tryna make them come out faster by using them
 
 - Mexus got up and went to Osins room to try and get Peno
-- He realizes he 
+- He realizes he mixed up Osins room for a guest bedroom and Osin brought him to Penos room
+
+- 
