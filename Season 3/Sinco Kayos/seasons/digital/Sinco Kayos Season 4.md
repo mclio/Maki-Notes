@@ -820,4 +820,7 @@
 - Tervi is sleep on the 5th floor beanbag still
 - Osin runs downstairs to Penos guest bedroom
 
-- Peno's sitting there nak
+- Peno's sitting there naked, not even a cover over it
+- Osin pauses for a moment
+
+- 
