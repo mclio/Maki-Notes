@@ -1102,4 +1102,5 @@
 - Osin: "So then why did they grab Anger-Fuel instead of harvesting him"
 - Ocpi: "Must be something special about him"
 - Ocpi: "Or maybe a grudge"
-- Ocpi: "Or maybe a grudge"
+- Ocpi: "Maybe the big man didn't like that one of his employees decided to just leave"
+- 
