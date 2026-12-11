@@ -1510,6 +1510,9 @@ The Sou-het village is usually where I get ingredients
 - 4 gunmen attempt to fire at them only for their guns to get blown up
 - Vola rips open the hatch
 
-- Osin and Vola jump into an underground laboratory
+- Osin and Vola jump into a horizontally long underground laboratory
 - More barrels are inside the room
 - More gunmen are there
+- There's a door at the end
+
+- Osin speeds past the gunman and runs back
