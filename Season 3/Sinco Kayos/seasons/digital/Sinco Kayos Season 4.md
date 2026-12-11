@@ -1092,4 +1092,4 @@
 
 - Tirok: "We need to get a move on before they decide they have enough"
 
-- Vola: "There haven't been any reports in the last 12"
+- Vola: "There haven't been any reports since yesterday"
