@@ -1167,3 +1167,5 @@
 - Osin: "How's it going"
 - Tirok: "I miss the times before Kayos where these resources were more available"
 - Tirok: "This shit is annoying"
+- Osin: "I see"
+- Osin: "Well you enjoy that"
