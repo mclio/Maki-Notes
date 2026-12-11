@@ -935,4 +935,5 @@
 - The cover falls off their chest and Mexus is startled by this
 - Peno shrugs
 
-- Peno: "I've gone "
+- Peno (whispering): "I've gone 8 days without sleep before"
+- Osin: ""
