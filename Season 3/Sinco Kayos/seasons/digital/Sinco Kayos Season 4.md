@@ -1117,7 +1117,8 @@
 - Osin goes downstairs
 - A-F follows shortly afterward
 
-- A-F: "So where am I gonna sleep?"
+- A-F: "So where can I sleep?"
+- A-F: "I'm still tir?"
 - Osin: "Maybe in Ocpis room?"
 - Osin: "So far all she has done is sleep with Sinco"
 - A-F: "Oh?"
@@ -1127,7 +1128,7 @@
 - A-F: "Well damn"
 - A-F: "Pardon me for assuming"
 
-- Osin leads A-F
+- Osin leads A-F to Ocpis room
 
 - Sinco sleep
 - Vola upstairs
