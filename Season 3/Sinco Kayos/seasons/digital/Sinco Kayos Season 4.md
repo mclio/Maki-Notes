@@ -870,4 +870,4 @@
 
 - Osin: "The stupid KLP people were trying to take him"
 - Osin: "I don't know why he was captured"
-- Osin: ""
+- Osin: "But he's apparently special enough to not be treated like other super-humans"
