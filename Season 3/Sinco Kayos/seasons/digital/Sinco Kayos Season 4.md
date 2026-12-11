@@ -1489,4 +1489,4 @@ The Sou-het village is usually where I get ingredients
 - Osin, Vola and Anger-Fuel arrive in North Nual hiding
 - Mexus is falling behind because he's walking to conserve his stamina
 
-- There's a 
+- There are several barrels scattered aro
