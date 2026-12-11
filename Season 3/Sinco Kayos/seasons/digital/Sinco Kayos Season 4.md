@@ -1045,4 +1045,5 @@
 - Osin: "Current running theory is that it's harvested from Super Humans"
 - Ocpi: "I see"
 - Peno: "Are they all blue?"
-- Osin: "Fr"
+- Osin: "From what I saw"
+- Peno
