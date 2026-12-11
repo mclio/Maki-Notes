@@ -1032,4 +1032,7 @@
 
 - Osin is flying down to Tirok when Tirok flies past him
 - Osin goes up following Tirok
-- 
+- Both enter via the 5th floor window
+
+- Tirok: "Hey Ocpi, wanna help me with this?"
+- Ocpi: ""
