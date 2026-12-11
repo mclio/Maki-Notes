@@ -1207,4 +1207,4 @@
 - Osin sees the same factory from yesterday and dives straight into it
 - Vola follows
 
-- As Osin di
+- As Osin dives in the factory cannot handle his speed and the wind from his dive-in cause 
