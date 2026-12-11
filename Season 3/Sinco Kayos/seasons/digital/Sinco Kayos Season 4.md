@@ -1241,4 +1241,8 @@
 - Vola: "All right then"
 
 - Vola stomps on the ground with all their power and the ground cracks and shakes
-- All the soldiers fall from the 
+- All the soldiers fall from the shaking
+
+- Vola: "Go time"
+
+- Vola and Osin fly out of the building and head north
