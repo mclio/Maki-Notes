@@ -1111,4 +1111,5 @@
 - Tirok: "That explosion could go on for miles"
 - Ocpi: "Or maybe just kill the Earth"
 - Ocpi: "We don't know how this Super Human liquid reacts to different elements"
-- Ocpi: "It could be a nuke-like reaction"
+- Ocpi: "It could be a nuke-like reaction
+- Osin: "Okay fine I'll wait"
