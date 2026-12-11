@@ -1148,4 +1148,6 @@
 - March 6th, 3 AKA
 - It's 1pm
 
+- Sinco's sleep (still)
 - Vola's sleep
+- Tirok is working on the spaceship
