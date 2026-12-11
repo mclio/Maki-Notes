@@ -816,4 +816,4 @@
 - Anger-Fuels jacket
 - Osin's even more furious
 
-- Osin flies straight to 
+- Osin flies straight to The Order Bringers HQ
