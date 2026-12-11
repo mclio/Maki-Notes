@@ -1151,7 +1151,8 @@
 - Sinco's sleep with Ocpi
 - Osin's eating on the 3rd floor
 - Vola's sleep
-- Anger-Fuel's 
+- Anger-Fuel's sleep
 - No one knows what Tervi is doing in their room, probably sleep
 - Tirok is working on the spaceship
 - Mexus is on the 5th floor
+- Peno is presumably sleep
