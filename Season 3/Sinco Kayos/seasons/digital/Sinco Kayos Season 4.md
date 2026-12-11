@@ -840,4 +840,8 @@
 - Peno (whisper): "Nilem Village"
 - Osin: "Thanks"
 
-- Osin is about to run out but stops 
+- Osin is about to run out but stops at the door
+
+- Osin: "Get some sleep okay?"
+
+- Peno nods and flops on the bed, immediately 
