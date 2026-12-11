@@ -862,4 +862,7 @@
 - The second truck comes to an almost instant halt
 - Osin looks upward into the second trucks window
 - Anger-Fuel isn't there
-- Osin fl
+- Osin flies towards the front half of the first truck
+- Anger-Fuel isn't in there
+- Osin flies into the factory the trucks were trying to enter
+- 
