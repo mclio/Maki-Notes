@@ -1224,4 +1224,5 @@
 - He looks over and sees a woman worker cowering in fear
 
 - Osin: "Hey quick question"
-- Osin: "whe"
+- Osin: "Where's your boss?"
+- Woman Worker (scared): "He relocated"
