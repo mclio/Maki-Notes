@@ -1204,4 +1204,6 @@
 # Part 138
 
 - Osin and Vola arrive in South Nual
-- O
+- Osin sees the same factory from yesterday and dives straight into it
+
+- 
