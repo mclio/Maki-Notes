@@ -1130,15 +1130,15 @@
 
 - Osin leads A-F to Ocpis room and A-F makes himself comfortable
 - Osin goes to his room for a second but then goes to go check on Peno
-- She's asleep, laying on the bed naked without a cover over her
+- She (looks) asleep, curlled on the bed naked without a cover over her
 
 - Osin (internally): "Of course"
 
 - Osin walks towards the bed, grabs a cover and puts it over her
 
 - Peno (whispering): "Thank you"
-- Peno (whispering): "I got a lil bit comfortable and I don't"
-- Osin (whispering): "You're welcome"
+- Peno (whispering): "I got a lil bit comfortable and I don't wanna move"
+- Osin (whispering): "All good"
 
 - Osin slowly and gently closes the door
 
