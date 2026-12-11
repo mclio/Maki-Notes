@@ -956,4 +956,5 @@
 
 - Mexus (embarrassed): "I'm going to go"
 
-- Osin sticks around for a little bit
+
+- Osin sticks around for a little bit longer while Mexus heads for the stairs
