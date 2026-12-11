@@ -1117,7 +1117,9 @@
 - Osin goes downstairs
 - A-F follows shortly afterward
 
-- Anger-Fuel
+- Anger-Fuel: "So where am I gonna sleep?"
+- Osin: "Maybe in Ocpis room?"
+- Osin: "So far all she has done is sleep wit"
 
 - Sinco sleep
 - Vola upstairs
