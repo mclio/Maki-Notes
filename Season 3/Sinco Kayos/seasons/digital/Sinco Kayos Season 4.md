@@ -902,4 +902,5 @@
 # Part 133
 
 - Minutes have passed
-- Everyone's starting to truly get get
+- Everyone's starting to truly get up
+- Ocpi is looking out the 5th floor window watching 
