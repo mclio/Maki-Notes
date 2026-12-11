@@ -1048,7 +1048,7 @@
 - Osin: "From what I saw"
 - Peno: "Weird"
 
-- Tirok and Ocpi begin trying to figure
+- Tirok and Ocpi begin trying to figure out any information they can gather from the blue liquid container
 
 - Sinco: "What're they trying to do with it?"
 - Peno: "I never heard about it, sorry"
