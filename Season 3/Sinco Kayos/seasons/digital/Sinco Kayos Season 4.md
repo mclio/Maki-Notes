@@ -869,4 +869,5 @@
 - Moments later Osin is at New Nation and flies towards Tirok
 
 - Osin: "The stupid KLP people were trying to take him"
-- Osin: "I don't know what they were going to do with him since they didn't "
+- Osin: "I don't know why he was captured"
+- Osin: ""
