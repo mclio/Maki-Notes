@@ -1154,7 +1154,9 @@
 - Anger-Fuel's sleep
 - No one knows what Tervi is doing in their room, probably sleep
 - Tirok is working on the spaceship
-- Mexus is on the 5th floor
+- Mexus is on the 5th floor, looking at the clouds
 - Peno is presumably sleep
 
-- Osin finishes eating and goes up to the 5th
+- Osin finishes eating and goes up to the 5th floor
+- Osin jumps out the window and starts flying down
+- Mexus just stared at him
