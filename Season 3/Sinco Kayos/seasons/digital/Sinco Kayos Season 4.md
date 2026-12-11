@@ -757,4 +757,8 @@
 - Mexus is in the next guest room
 - The next guest room would be for Ocpi
 - Then the next Peno
-- But 
+- But Peno isn't there
+
+- Osin (internally): "Oh god"
+
+- Osin runs to 
