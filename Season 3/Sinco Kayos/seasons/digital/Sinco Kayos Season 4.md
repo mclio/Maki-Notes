@@ -979,6 +979,6 @@
 - Ocpi: "How the hell did you pull that off?"
 - Ocpi: "By the time I was 9 there were kids in school secretly sharing erotica"
 - Sinco: "I was born a super-human"
-- Ocpi: "Touche"
+- Ocpi: "Touché"
 
-- Mexus (embarrassed): "Is there just "
+- Mexus (embarrassed): "What the hell is going on in this towe"
