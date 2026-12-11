@@ -882,4 +882,6 @@
 
 - Osin obliges 
 - He flies to the 5th floor and places the blue liquid container on a 5th floor desk
-- He phases 
+- He goes downstairs to the 4th floor and opens the door to Sincos room
+
+- 
