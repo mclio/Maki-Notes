@@ -1496,7 +1496,7 @@ The Sou-het village is usually where I get ingredients
 
 - Anger-Fuel: "What's the plan big red?"
 - Osin: "Me and Vola go for the hatch"
-- Osin: "You do what you do best and blow shit up"
+- Osin: "You do what you do best and blow shit up, especially the gunmen"
 - Osin: "You've got your powers fully, right?"
 - Anger-Fuel: "Yeah"
-- Osin: "When you're done "
+- Osin: "When you're done join us"
