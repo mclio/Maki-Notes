@@ -1072,3 +1072,6 @@
 - Osin looks behind him and Anger-Fuel is awake, staring at him with a smirk
 - Osin gives him a hug
 
+# Part 136
+
+- 
