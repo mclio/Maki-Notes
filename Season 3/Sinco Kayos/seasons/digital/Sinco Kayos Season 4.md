@@ -1132,7 +1132,7 @@
 - Osin goes to his room for a second but then goes to go check on Peno
 - She's asleep, laying on the bed naked without a cover over her
 
-- Osin (internally): ""
+- Osin slowly and gently closes the door
 
 - Sinco sleep
 - Vola upstairs
