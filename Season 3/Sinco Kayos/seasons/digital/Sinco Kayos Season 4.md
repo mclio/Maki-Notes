@@ -1114,11 +1114,15 @@
 - Ocpi: "It could be a nuke-like reaction
 - Osin: "Okay fine I'll wait"
 
+- Osin goes downstairs
+- A-F follows shortly afterward
+
+- Anger-Fuel
+
 - Sinco sleep
 - Vola upstairs
 - Osin not in his room
 - Tervi locked themselves in their room
 - Mexus sleep
-- The next guest room would be for Ocpi
-- Then the next Peno (since they're here)
-- But Peno isn't there
+- Ocpi upstairs
+- Peno room
