@@ -1269,4 +1269,7 @@
 - Tirok: "It'll take a bit though"
 - Osin: "Oh come on"
 - Tirok: "Things take time Osin"
-- Tirok: "Can't "
+- Tirok: "Can't stay on go forever"
+
+- Osin grunts and flies back to North Nual
+- Osin 
