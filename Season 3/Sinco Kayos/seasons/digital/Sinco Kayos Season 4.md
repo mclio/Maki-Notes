@@ -1107,4 +1107,5 @@
 - Osin: "Whatever it is I wanna take them down already"
 - Ocpi: "Volas powers still aren't fully back"
 - Osin: "Then I'll go in and blow up their entire factory"
-- Tirok:
+- Tirok: "That could cause way more harm then good"
+- Tirok: "That explosion could go on for miles"
