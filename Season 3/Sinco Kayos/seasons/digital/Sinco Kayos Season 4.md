@@ -998,4 +998,4 @@
 - And Mexus walks down the stairs
 
 - Peno: "What happened?"
-- Ocpi: "He"
+- Ocpi: "He can't handle the "
