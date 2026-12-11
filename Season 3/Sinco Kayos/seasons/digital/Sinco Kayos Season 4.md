@@ -908,4 +908,6 @@
 	- They're reading a non-English erotic comic
 	- When this was pointed out they embarrassingly ran to their assigned guest bed room
 
-- Vola is on the 1st floor 
+- Vola is on the 1st floor, their powers are coming back slowly and they're tryna make them come out faster by using them
+
+-
