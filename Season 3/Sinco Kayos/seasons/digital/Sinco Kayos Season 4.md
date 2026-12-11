@@ -1509,5 +1509,6 @@ The Sou-het village is usually where I get ingredients
 - Osin and Vola speed for the hatch
 - 4 gunmen attempt to fire at them only for their guns to get blown up
 - Vola rips open the hatch
+
 - Osin and Vola jump into an underground laboratory
-- Mo
+- More barrels are 
