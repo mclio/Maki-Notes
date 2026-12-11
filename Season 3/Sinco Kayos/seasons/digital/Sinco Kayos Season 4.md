@@ -752,4 +752,5 @@
 
 - Sinco and Ocpi in Sincos room
 - Vola in their room
-- Tervi is probably on the 5th floor s
+- Tervi is probably on the 5th floor sleeping on their beanbag
+- 
