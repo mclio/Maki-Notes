@@ -1148,6 +1148,7 @@
 - March 6th, 3 AKA
 - It's 1pm
 
-- Sinco's sleep (still)
+- Sinco's sleep with Ocpi
+- Osin's eatting on the 3rd floor
 - Vola's sleep
 - Tirok is working on the spaceship
