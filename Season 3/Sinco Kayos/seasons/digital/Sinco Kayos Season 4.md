@@ -974,4 +974,7 @@
 
 - Sinco: "It's not my fault!"
 - Sinco: "I didn't know what it was"
-- Ocpi: "You've been alive for 8 years and not discovered e"
+- Ocpi: "You've been alive for 8 years and not discovered erotica?"
+- Sinco: "No"
+- Ocpi: "How the hell did you pull that off?"
+- Sinco: ""
