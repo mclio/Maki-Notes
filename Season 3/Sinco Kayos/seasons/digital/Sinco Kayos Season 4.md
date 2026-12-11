@@ -761,4 +761,5 @@
 
 - Osin (internally): "Oh god"
 
-- Osin is about to run back and che
+- Osin walks to the stairs
+- Maybe she's up
