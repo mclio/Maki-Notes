@@ -806,4 +806,6 @@
 - Osin arrives very soon after leaving The Order Bringers HQ
 - It's on fire
 
-- Osin lands straight in the middle of the villiage, livid
+- Osin lands straight in the middle of the village, livid
+
+-
