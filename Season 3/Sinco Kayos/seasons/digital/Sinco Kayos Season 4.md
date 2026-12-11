@@ -1097,3 +1097,6 @@
 
 - Ocpi: "Shit"
 
+- Osin walks upstairs
+
+- Osin: "So then why did they gr"
