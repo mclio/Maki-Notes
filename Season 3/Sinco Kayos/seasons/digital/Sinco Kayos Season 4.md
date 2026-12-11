@@ -1043,3 +1043,6 @@
 - Ocpi: "What's that?"
 - Tirok: "That's what I'm hoping we can figure out"
 - Osin: "Current running theory is that it's harvested from Super Humans"
+- Ocpi: "I see"
+- Peno: "Are they all blue?"
+- Osin: "Fr"
