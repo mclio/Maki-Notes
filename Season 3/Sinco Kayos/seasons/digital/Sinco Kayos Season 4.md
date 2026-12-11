@@ -800,3 +800,5 @@
 - March 5th, 3 AKA
 - Day is here
 
+- Osin decides to head to East Second Devi
+- It's about 
