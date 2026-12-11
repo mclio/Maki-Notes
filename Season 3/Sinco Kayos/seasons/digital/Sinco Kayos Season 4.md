@@ -1095,4 +1095,8 @@
 - Vola: "There haven't been any reports since yesterday"
 - Vola: "Unless they're moving more quieter then it may already be time"
 
-- Ocpi
+- Ocpi: "Shit"
+
+- Downstairs on the 4th floor
+- Sinco is sleep
+- 
