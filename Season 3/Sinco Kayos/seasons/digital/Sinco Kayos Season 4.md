@@ -1157,4 +1157,4 @@
 - Mexus is on the 5th floor
 - Peno is presumably sleep
 
-- Osin finishes eating and goes up
+- Osin finishes eating and goes up to the 5th
