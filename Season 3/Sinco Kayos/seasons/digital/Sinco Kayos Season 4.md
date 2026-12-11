@@ -1119,7 +1119,9 @@
 
 - Anger-Fuel: "So where am I gonna sleep?"
 - Osin: "Maybe in Ocpis room?"
-- Osin: "So far all she has done is sleep wit"
+- Osin: "So far all she has done is sleep with Sinco"
+- Anger-Fuel: "Oh?"
+- Osin: "Sinco's sick and she watches him to make sure"
 
 - Sinco sleep
 - Vola upstairs
