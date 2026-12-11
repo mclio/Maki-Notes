@@ -776,3 +776,16 @@
 - Peno nods
 
 - Osin (whispering): "Ah..."
+- Osin (whispering): "Well, sorry to say but this is my room"
+
+- Peno gets up and lets go of the cover
+- Osin covers his eyes
+- Osin waits for Peno to leave
+
+- Peno (whispering): "Sorry"
+- Osin (whispering): "All good"
+
+- Osin hears Peno leave
+- He stops covering his eyes
+- He peeps out the room and sees Peno walking to one of the empty rooms
+- Osin heads to bed
