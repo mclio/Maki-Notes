@@ -903,6 +903,8 @@
 
 - Minutes have passed
 - Everyone's starting to truly get up
+
+
 - Ocpi is looking out the 5th floor window watching Tirok work
 - Tervi was trying to be secretive about what they were doing but it's very obvious
 	- They're reading a non-English erotic comic
