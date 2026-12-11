@@ -1134,7 +1134,11 @@
 
 - Osin (internally): "Of course"
 
-- Osin wa
+- Osin walks towards the bed, grabs a cover and puts it over her
+
+- Peno (whispering): "Thank you"
+- 
+
 - Osin slowly and gently closes the door
 
 
