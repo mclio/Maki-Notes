@@ -876,8 +876,10 @@
 - Osin: "But he's apparently special enough to not be treated like other super-humans"
 - Osin: "Also I grabbed one of these blue liquid containers they took"
 - Osin: "I'm assuming this is what they harvest out of super-humans"
-- Tirok: "Put it on my desk on the 5th floor, I'll eventually get to it"
+- Tirok: "Put it on a desk on the 5th floor, I'll eventually get to it"
 - Tirok: "Bring Anger-Fuel to Ocpi"
 - Tirok: "She can help figure out if he's okay"
 
 - Osin obliges 
+- He flies to the 5th floor and places the blue liquid container on a 5th floor desk
+- He phases 
