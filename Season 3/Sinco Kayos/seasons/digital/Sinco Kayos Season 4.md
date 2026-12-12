@@ -1939,4 +1939,4 @@ The Sou-het village is usually where I get ingredients
 - Mexus: "I thought it was a hallucination cause I hadn't slept in a while"
 - Sinco (tired): "Nope..."
 - Sinco (tired): "He can teleport..."
-- Sinco (tired): "It's very annoying"
+- Sinco (tired): "It's very annoying..."
