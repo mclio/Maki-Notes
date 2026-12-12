@@ -1943,4 +1943,8 @@ The Sou-het village is usually where I get ingredients
 - Sinco (tired): "He can teleport..."
 - Sinco (tired): "It's very annoying..."
 
-- Sinco looks over at
+- Sinco looks over at Osin
+
+- Sinco (tired): "Next time you're more powerful then everyone..."
+- Sinco (tired): "Please make sure you finish the job"
+- Osin: 
