@@ -1639,4 +1639,6 @@ The Sou-het village is usually where I get ingredients
 - Prime: "What useless transformations"
 - Prime (irritated): "You change your appearance and get boosts of power"
 
-- Prime (): "No change can last forever"
+- Prime loo
+
+- Prime (seriously): "No change can last forever"
