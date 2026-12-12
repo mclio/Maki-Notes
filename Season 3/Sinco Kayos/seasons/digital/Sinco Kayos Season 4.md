@@ -1880,3 +1880,5 @@ The Sou-het village is usually where I get ingredients
 - Prime tackles Sinco and they fly into the sky
 
 - Prime: "WHY DON'T YOU SHOW OFF THAT GOLDEN FORM AGAIN?"
+
+- Sinco: ""
