@@ -1880,4 +1880,8 @@ The Sou-het village is usually where I get ingredients
 - Prime tackles Sinco and they fly into the sky
 
  - Sinco begins to glow golden
- - P
+ - Prime notices but it's too late
+ - An explosion of light emerges from Sinco
+
+- Sinco has entered his golden form
+- 
