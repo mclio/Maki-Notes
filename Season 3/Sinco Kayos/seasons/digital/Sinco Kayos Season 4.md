@@ -1952,4 +1952,4 @@ The Sou-het village is usually where I get ingredients
 - Vola flies in from above
 
 - Vola: "We're fucked aren't we?"
-- Sinco (tired), Osin (aggit) and Mexus: "Yes"
+- Sinco (tired), Osin (agitated) and Mexus: "Yes"
