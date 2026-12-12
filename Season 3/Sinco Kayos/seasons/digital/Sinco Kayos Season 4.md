@@ -1923,4 +1923,7 @@ The Sou-het village is usually where I get ingredients
 - Osin (tired of this shit): "Fuck you"
 - Sinco (tired): "He's not entirely wrong..."
 - Osin (tone: "bruh"): "FUCK YOU!!"
-- Z: "Well it's clear our plans have to accel"
+- Z: "Well it's clear we can't move on yet"
+
+- Mexus fires an energy beam at Z 
+- 
