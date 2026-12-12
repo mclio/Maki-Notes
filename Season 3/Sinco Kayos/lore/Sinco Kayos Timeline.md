@@ -4,8 +4,8 @@
 
 BSSC - Before (Kayos) Solar System Creation
 ASSC - After (Kayos) Solar System Creation
-BME - Before Modern Era
-ME - Modern Era
+BME / BC / BCE - Before Modern Era
+ME / AD / BCE - Modern Era
 ASG - After Sui Generis
 AKA - After Kayos Attack
 
