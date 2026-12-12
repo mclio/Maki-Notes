@@ -1604,3 +1604,5 @@ The Sou-het village is usually where I get ingredients
 - A purple sparkle emerges from the hole to what was the lab
 - Osin transforms into Kayos Spark and flies in front of Anger-Fuel
 
+- Prime appears in front of him without warning
+- The wind bloww
