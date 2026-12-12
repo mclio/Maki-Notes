@@ -1536,6 +1536,10 @@ The Sou-het village is usually where I get ingredients
 # Part 1444
 
 - Osin: "How're you alive?"
+
+- Prime gets up from his desk
+
 - Prime: "You failed to actually make sure you killed me"
 - Prime: "And now after 41 months plus some change"
-- Prime: "I'm back, I'm getting strong"
+
+- Prime: "I'm back, I'm getting stronger"
