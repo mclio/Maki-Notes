@@ -1580,8 +1580,8 @@ The Sou-het village is usually where I get ingredients
 - Prime (seriously): "And Kayos fills up the reason for two of those"
 
 - Prime (pessimistically): "And the first one"
-- Prime (bleakly): "The one who caused it"
-- Prime (bleakly): "The one I have the biggest grudge for"
+- Prime (pessimistically): "The one who caused it"
+- Prime (pessimistically): "The one I have the biggest grudge for"
 
 - Anger-Fuel enters the underground lab from the hatch before
 
