@@ -1555,8 +1555,8 @@ The Sou-het village is usually where I get ingredients
 
 - Prime: "*Have I?*"
 
-- Prime lifts his ha
-- The lab begins to shake
+- Prime lifts his hands up, there's clear struggle as he does so
+- The lab begins to shake, more violently as Primes
 
 - Prime (whimsically): "I mean don't get me wrong"
 - Prime (whimsicaly): "I'm getting stronger"
