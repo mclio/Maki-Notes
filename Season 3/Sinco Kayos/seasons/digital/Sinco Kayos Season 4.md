@@ -1587,7 +1587,7 @@ The Sou-het village is usually where I get ingredients
 
 - Primes eyes turn into purple flames
 
-- Prime: "Is him"
+- Prime (sternly): "Is him"
 
 - Prime lifts a hand
 - Osin looks behind him
