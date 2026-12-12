@@ -1607,4 +1607,6 @@ The Sou-het village is usually where I get ingredients
 - Prime appears in front of him without warning
 - The wind hits Osin hard as he tries to hold onto A-F
 
-- Prime (): "Wait your turn."
+- Prime (bitter): "Wait your turn."
+
+- Prime swipes his hand and Osin is
