@@ -1637,4 +1637,6 @@ The Sou-het village is usually where I get ingredients
 - Vola tries to feint a punch and do a kick but they're frozen in mid air
 
 - Prime: "What useless transformations"
-- Prime (irritated): "You change your appearance and a"
+- Prime (irritated): "You change your appearance and get boosts of power"
+
+- Prime (): "No change can last forever"
