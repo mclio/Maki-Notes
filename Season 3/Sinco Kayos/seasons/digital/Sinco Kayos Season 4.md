@@ -1742,4 +1742,3 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco proceeds to perform a barrage of punches and kicks on Prime
 - The purple glow around Prime grows and gains a small blue tint
-
