@@ -1659,4 +1659,9 @@ The Sou-het village is usually where I get ingredients
 
 - Ocpi shakes her head back and forth
 
-- Ocpi: "N"
+- Ocpi: "No!"
+- Ocpi: "Sinco!"
+- Ocpi: "No!"
+- Ocpi: "You've been doing good these last few days"
+- Ocpi: "Hell you've been getting better!"
+- Ocpi:
