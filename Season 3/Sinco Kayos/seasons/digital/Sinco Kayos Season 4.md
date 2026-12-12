@@ -1560,4 +1560,6 @@ The Sou-het village is usually where I get ingredients
 - Prime: "I GIVE THE PERMISSIONS"
 - Prime: "AND I SEND OUT!"
 
-- 
+- Osin and Vola step back a bit
+
+- Vola: "
