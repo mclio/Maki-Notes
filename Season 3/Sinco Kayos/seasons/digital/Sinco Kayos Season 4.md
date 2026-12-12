@@ -1876,4 +1876,4 @@ The Sou-het village is usually where I get ingredients
 - Sinco lands in the ocean seconds after
 - The ocean parts once more, this time more then before
 - Sinco punches Prime in the face several times
-- 
+- Prime shoves himself into the ground
