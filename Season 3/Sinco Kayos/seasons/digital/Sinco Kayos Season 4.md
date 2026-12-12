@@ -1863,3 +1863,6 @@ The Sou-het village is usually where I get ingredients
 - Prime (tired): "I'll bring you back on the edge of death then"
 
 - Prime charges at Sinco
+- Sinco grabs Prime and spins him around
+- Sinco jumps up and slams Prime into the Moon
+- Pri
