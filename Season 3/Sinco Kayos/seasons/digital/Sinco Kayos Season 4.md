@@ -1860,7 +1860,7 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco (tired): "Sorry..."
 - Sinco (tired): "I made a promise to Ocpi to come back conscious..."
-- Prime (tired): "I'll bring you back on the edge of death then"
+- Prime (tired): "I'll bring you back to her on the edge of death then"
 
 - Prime charges at Sinco
 - Sinco grabs Prime and spins him around
@@ -1876,4 +1876,5 @@ The Sou-het village is usually where I get ingredients
 - Sinco lands in the ocean seconds after
 - The ocean parts once more, this time more then before
 - Sinco punches Prime in the face several times
-- Prime shoves himself into the ground
+- Prime shoves himself into the ground even more causing Sinco to falter
+- Prime 
