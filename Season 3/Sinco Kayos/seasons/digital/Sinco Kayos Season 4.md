@@ -1902,4 +1902,4 @@ The Sou-het village is usually where I get ingredients
 - Osin fires a beam at Prime aswell
 - Sinco floats confused for a second but fires a beam
 
-- The
+- The beams collide at the point Prime was knocked to 
