@@ -1885,3 +1885,4 @@ The Sou-het village is usually where I get ingredients
 - Sinco has entered his golden form
 
 - Prime (tired + irritated): "Your love of the colour yellow pisses me off"
+- Sinco (tired): "I hope I can "
