@@ -1785,3 +1785,5 @@ The Sou-het village is usually where I get ingredients
 - Osin: "Alright then, be boring"
 - Osin: "I'm gettin' me a power up"
 - ?????: "May I join?"
+
+- Osin and Vola look over and see Mexus
