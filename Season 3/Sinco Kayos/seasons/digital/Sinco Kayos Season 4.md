@@ -1759,4 +1759,4 @@ The Sou-het village is usually where I get ingredients
 
 - Prime gets agitated again
 
-- Prime: "Your tone always pissed me off"
+- Prime: "You've gotten too much confidence in the years since we last met'"
