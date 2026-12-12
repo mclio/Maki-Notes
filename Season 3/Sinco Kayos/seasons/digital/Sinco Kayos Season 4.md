@@ -1704,3 +1704,5 @@ The Sou-het village is usually where I get ingredients
 	- The head quarters shakes as a result
 
 - Ocpi (internally): "Please come back conscious"
+
+# Part 146
