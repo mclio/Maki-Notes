@@ -1733,7 +1733,11 @@ The Sou-het village is usually where I get ingredients
 - Prime: "I guess a minute isn't enough to remember the loser"
 - Sinco: "Ironic since you're the one here for revenge"
 
+- Primes face changes from confidence to agitation
+
 - Osin and Vola both fire full-power energy blasts at Prime
 - Prime is knocked back when Volas energy blast hits him
 - Osin and Vola are let go and start falling
 - Sinco goes from 0 to 1000 in an instant, charging straight into Prime
+
+- Sinco starts 
