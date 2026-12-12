@@ -1908,3 +1908,4 @@ The Sou-het village is usually where I get ingredients
 - The ocean glows white
 - All three of them stop firing a beam
 - Sinco de-transforms from his golden form
+- The ocean has a hole in it that
