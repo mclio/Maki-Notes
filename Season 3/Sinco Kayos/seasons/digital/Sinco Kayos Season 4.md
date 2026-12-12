@@ -1602,7 +1602,9 @@ The Sou-het village is usually where I get ingredients
 - Anger-Fuel is flying upward from the explosion, unconscious
 
 - A purple sparkle emerges from the hole to what was the lab
-- Osin transforms into Kayos Spark and flies behind Anger-Fuel, grabbing him
+- Osin transforms into Kayos Spark and flies behind A-F, grabbing him
 
 - Prime appears in front of him without warning
-- The wind hits Osin hard as he hold
+- The wind hits Osin hard as he tries to hold onto A-F
+
+- Prime (): "Wait your turn."
