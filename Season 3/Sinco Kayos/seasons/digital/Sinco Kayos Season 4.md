@@ -1693,5 +1693,4 @@ The Sou-het village is usually where I get ingredients
 - Ocpi: "Just come back conscious"
 - Sinco: "Will do ma'am"
 
-- Sinco starts phasing through the floor
-- The HQ shakes 
+- Sinco and Ocpi walk to the 5th floor
