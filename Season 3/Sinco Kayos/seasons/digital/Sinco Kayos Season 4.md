@@ -1658,10 +1658,14 @@ The Sou-het village is usually where I get ingredients
 - Ocpi (doozy): "W-"
 
 - Ocpi shakes her head back and forth
+- Sinco is about to walk out his room
 
 - Ocpi: "No!"
 - Ocpi: "Sinco!"
 - Ocpi: "No!"
+
+
+
 - Ocpi: "You've been doing good these last few days"
 - Ocpi: "Hell you've been getting better!"
 - Ocpi: "You cannot help them right now!"
@@ -1677,3 +1681,4 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco: "If using my power truly makes this worse"
 - Sinco: "Then so be it"
+- Sinco: "I'll just have to end it quick"
