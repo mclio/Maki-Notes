@@ -1709,4 +1709,6 @@ The Sou-het village is usually where I get ingredients
 
 # Part 147
 
-- Prime is simply acceler
+- Prime is simply accelerating upwards at a brisk pace
+- Vola and Osin are both charging towards him to attempt a strike
+- 
