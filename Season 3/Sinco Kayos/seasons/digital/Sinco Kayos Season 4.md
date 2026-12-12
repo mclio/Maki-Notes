@@ -1965,6 +1965,5 @@ The Sou-het village is usually where I get ingredients
 - Ocpi is working on a power suppression wristband (I wonder why lol)
 - Osin gets Anger-Fuel a bien comule (compression capsule) from storage and helps him drink it
 
-- Osin, Sinco and Ocpi ar
+- Osin, Sinco and Ocpi are all on the 5th floor
 
-- Osin
