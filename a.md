@@ -1,1 +1,0 @@
-as d e f v b 0 r d 0 0  as v 
