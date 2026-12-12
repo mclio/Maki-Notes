@@ -1858,4 +1858,4 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco stands up and cracks his back
 
-- Sin
+- Sinco (tired): ""
