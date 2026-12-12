@@ -1641,7 +1641,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime turns to look Vola in the eyes
 
-- Prime (seriously): "No change can last forever"
+- Prime (seriously): "It's merely a temporary adrenaline rush in all honesty"
 
 - Prime snaps and Vola is forced to the ground
 
