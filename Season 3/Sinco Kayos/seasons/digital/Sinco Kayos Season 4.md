@@ -1942,3 +1942,5 @@ The Sou-het village is usually where I get ingredients
 - Sinco (tired): "Nope..."
 - Sinco (tired): "He can teleport..."
 - Sinco (tired): "It's very annoying..."
+
+- Sinco looks over at
