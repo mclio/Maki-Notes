@@ -1960,13 +1960,14 @@ The Sou-het village is usually where I get ingredients
 - The group arrives back at The Order Bringers HQ
 - Tirok & Tervi are working on the space ship
 - Mexus goes to the training floor
-- Vola goes to bed
 - Sinco hangs out around Ocpi
 - Ocpi is working on a power suppression wristband (I wonder why lol)
 - Osin gets Anger-Fuel a bien comule (compression capsule) from storage and helps him drink it
 - Anger-Fuel gets healed but decides to just sleep
 - Osin goes to the training floor with Mexus
 
-- Sinco: "I don't think we're safe here"
+- Vola is with Sinco and Ocpi on the 5th floor
+
+- Vola: "I don't think we're safe here"
 - Ocpi: "Elaborate?"
-- Sinco: "Think about it"
+- Vola: "Think about it"
