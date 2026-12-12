@@ -1866,4 +1866,5 @@ The Sou-het village is usually where I get ingredients
 - Sinco grabs Prime and spins him around
 - Sinco jumps up and slams Prime into the Moon
 - Prime speeds behind Sinco, kicking him on the way
-- 
+- Sinco kicks Prime in the groin as he floats upward
+- Sinco charges at Prime
