@@ -1871,4 +1871,5 @@ The Sou-het village is usually where I get ingredients
 - Sinco spins Prime around several times at increasing speed and tosses him at Earth
 - Sinco quickly follows behind the Prime projectile
 
-- On 
+- On Earth, Prime lands in the ocean
+- It clears on impact and afterward slowly start
