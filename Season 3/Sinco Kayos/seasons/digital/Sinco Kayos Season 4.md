@@ -1562,4 +1562,6 @@ The Sou-het village is usually where I get ingredients
 
 - Osin and Vola step back a bit
 
-- Vola: "
+- Vola: "You sense that right?"
+- Osin: "Yep"
+- Osin: "You're clearly more able to h"
