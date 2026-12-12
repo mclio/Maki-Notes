@@ -1740,4 +1740,4 @@ The Sou-het village is usually where I get ingredients
 - Osin and Vola are let go and start falling
 - Sinco goes from 0 to 1000 in an instant, charging straight into Prime
 
-- Sinco starts 
+- Sinco proceeds t
