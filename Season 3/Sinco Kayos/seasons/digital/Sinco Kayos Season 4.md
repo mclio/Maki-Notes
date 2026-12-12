@@ -1753,7 +1753,8 @@ The Sou-het village is usually where I get ingredients
 - Prime lets go of Sinco
 - Sinco falls for a quick second before flying back upwards
 
-- Prime: "I'm going to be honest, I felt like I had too much"
+- Prime: "I'm going to be honest, I felt like I had too much,"
+- Prime: "Too much of the Super Human Energy that's all over the world now"
 - Prime: "Too much of the Super Human Energy that's all over the world now"
 - Sinco: "I'm sure it's a good beverage"
 - Sinco (mockingly): "For cheaters"
