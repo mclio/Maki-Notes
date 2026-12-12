@@ -1948,3 +1948,7 @@ The Sou-het village is usually where I get ingredients
 - Sinco (tired): "Next time you're more powerful then everyone..."
 - Sinco (tired): "Please make sure you finish the job"
 - Osin: "..."
+
+- Vola flies in from above
+
+- Vola: "We're fucked aren't we"
