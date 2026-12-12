@@ -1696,3 +1696,4 @@ The Sou-het village is usually where I get ingredients
 - Sinco and Ocpi walk to the 5th floor
 - Tirok's looking out a window
 - The both of them look out the window next to his
+- There's a white, p
