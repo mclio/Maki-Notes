@@ -32,3 +32,5 @@ AKA - After Kayos Attack
 53 ASG - [Sinco Kayos Season 1](../seasons/digital/Sinco%20Kayos%20Season%201.md) & [Sinco Kayos Season 2](../seasons/digital/Sinco%20Kayos%20Season%202.md)
 54 ASG / 1 AKA - [Sinco Kayos Season 3](../seasons/digital/Sinco%20Kayos%20Season%203.md)
 3 AKA - [Sinco Kayos Season 4](../seasons/digital/Sinco%20Kayos%20Season%204.md)
+
+53 ASG = 2026
