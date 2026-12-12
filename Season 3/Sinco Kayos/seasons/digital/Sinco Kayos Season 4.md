@@ -1645,5 +1645,8 @@ The Sou-het village is usually where I get ingredients
 
 # Part 145
 
-- Sinco senses something and gets up
-- He accidentally kn
+- Sinco senses something bad and gets up in a panic
+- He accidentally shoves Ocpi out the bed
+- Ocpi knocks her head on the floor
+
+- O
