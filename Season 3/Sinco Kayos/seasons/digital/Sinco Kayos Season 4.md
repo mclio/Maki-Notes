@@ -1874,4 +1874,5 @@ The Sou-het village is usually where I get ingredients
 - On Earth, Prime lands in the ocean
 - It parts on impact and afterward slowly starting to fill
 - Sinco lands in the ocean seconds after
-- The ocean parts once more, this time more then 
+- The ocean parts once more, this time more then before
+- 
