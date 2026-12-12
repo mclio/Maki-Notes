@@ -1730,4 +1730,5 @@ The Sou-het village is usually where I get ingredients
 - Prime turns to the glow and puts Osin and Vola in front of him
 - Sinco appears soon after, stopping a little bit before ramming into Prime
 
-
+- Prime: "I guess a minute isn't enough to remember the loser"
+- Sinco: "Ironic since you're the one here fo"
