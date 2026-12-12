@@ -1723,6 +1723,8 @@ The Sou-het village is usually where I get ingredients
 
 - Prime: "It's time for a nice drink..."
 
-- A green glow can be seen approaching the confron
+- A green glow can be seen approaching all 3 of them
 
-- Prime gets kicked in the face
+- Prime: "I had a feeling I was forgetting something"
+
+- Prime turns to the glow and put s Osin and Vola
