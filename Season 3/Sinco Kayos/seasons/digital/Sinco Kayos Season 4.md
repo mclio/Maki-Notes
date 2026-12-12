@@ -1642,3 +1642,8 @@ The Sou-het village is usually where I get ingredients
 - Prime (seriously): "No change can last forever"
 
 - Prime snaps and Vola is forced out of their Light form and to the ground
+
+# Part 145
+
+- Sinco senses something and gets up
+- He accidentally kn
