@@ -1965,4 +1965,8 @@ The Sou-het village is usually where I get ingredients
 - Ocpi is working on a power suppression wristband (I wonder why lol)
 - Osin gets Anger-Fuel a bien comule (compression capsule) from storage and helps him drink it
 - Anger-Fuel gets healed but decides to just sleep
-- Osin goes to the training floor 
+- Osin goes to the training floor with Mexus
+
+- Sinco: "I don't think we're safe here"
+- Ocpi: "Elaborate?"
+- Sinco: "Think about it"
