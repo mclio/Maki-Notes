@@ -1632,4 +1632,6 @@ The Sou-het village is usually where I get ingredients
 # Part 145
 
 - Vola charges at Prime
-- Vola quickly goes from their base form to Kayos Spar
+- Vola quickly goes from their base form to Kayos Spark to their Light form
+
+- Vola tries to feint a punch and do a kick but they're frozen in mid 
