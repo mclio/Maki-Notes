@@ -1778,7 +1778,7 @@ The Sou-het village is usually where I get ingredients
 - Anger-Fuels body lays on the ground, brutalized but thankfully still there and breathing
 - Osin hates looking at it
 
-- Osin finds 2 non-exploded barrel of SHEL
+- Osin finds 2 non-exploded barrels of SHEL
 
 - Vola: "Really?"
 - Osin: "You got any better ideas?"
