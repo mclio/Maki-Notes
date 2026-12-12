@@ -1846,4 +1846,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (tired): "Impressive..."
 - Prime (tired): "You've actually brought me to my limit"
-
+- Sinco (tired): "I'd say vice versa..."
+- Sinco (tired): "But I've honestly been feeling under the weather"
+- Prime (tired): "What?"
+- Prime (tired): "What"
