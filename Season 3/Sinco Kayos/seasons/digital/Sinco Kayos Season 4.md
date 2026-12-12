@@ -1564,4 +1564,7 @@ The Sou-het village is usually where I get ingredients
 
 - Vola: "You sense that right?"
 - Osin: "Yep"
-- Osin: "You're clearly more able to h"
+- Osin: "Kayos Spark isn't enough"
+
+- Prime: "Kayos."
+- Prime: "Kayos."
