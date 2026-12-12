@@ -1649,6 +1649,9 @@ The Sou-het village is usually where I get ingredients
 - He accidentally shoves Ocpi out the bed
 - Ocpi knocks her head on the floor
 
-- Ocpi: "Wha-"
-- Ocpi: "Wha happen?"
-- Sinco: "Osin "
+- Ocpi (doozy): "Wha-"
+- Ocpi (doozy): "Wha happen?"
+- Sinco: "Osin and them are in danger"
+- Ocpi (doozy): "W-"
+
+- Ocpi shakes her head back and forth
