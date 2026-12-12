@@ -1815,5 +1815,5 @@ The Sou-het village is usually where I get ingredients
 - Mexus jumps in the air and proceeds to fly
 
 - Mexus (clearly happy): "Yess..."
-
-- Osin: "Wai"
+- Osin: "Wait so what the fuck?"
+- Vola: "Maybe the barrel "
