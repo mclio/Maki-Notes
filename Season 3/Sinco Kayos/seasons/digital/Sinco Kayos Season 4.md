@@ -1845,7 +1845,7 @@ The Sou-het village is usually where I get ingredients
 - The Sinco and Prime fight briefly pauses
 
 - Prime (tired): "Impressive..."
-- Prime (tired): "You've actually brought me to my limit"
+- Prime (tired): "You've actually brought me to my limit..."
 - Sinco (tired): "I'd say vice versa..."
 - Sinco (tired): "But I've honestly been feeling under the weather for a while at this point"
 - Prime (tired and confused): "W-"
