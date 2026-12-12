@@ -1915,7 +1915,8 @@ The Sou-het village is usually where I get ingredients
 - Osin: "No..."
 
 - Osin, Mexus, and Sinco all look up
-- Z Card is floating above them holding Prime Card, with less scar 
+- Z Card is floating above them holding Prime Card, with more scar damage then Prime did
 
 - Z (sarcastically): "Thank god I was here"
 - Sinco (tired): "I had a feeling you weren't entirely gone"
+- Osin
