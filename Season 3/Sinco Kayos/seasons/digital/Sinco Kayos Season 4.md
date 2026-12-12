@@ -1594,4 +1594,5 @@ The Sou-het village is usually where I get ingredients
 
 - Osin: "ANGER-"
 
-- 
+- The lab blows up in a massive purple explosion
+- Osin and 
