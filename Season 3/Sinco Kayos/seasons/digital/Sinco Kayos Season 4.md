@@ -1717,4 +1717,4 @@ The Sou-het village is usually where I get ingredients
 - Both Osin and Vola land a kick on Prime
 	- Volas kick makes Prime shift backward by a microscopic amount
 
-- Prime: ""
+- Prime: "I believe "
