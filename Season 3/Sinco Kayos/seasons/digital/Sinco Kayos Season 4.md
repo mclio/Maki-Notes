@@ -1826,7 +1826,13 @@ The Sou-het village is usually where I get ingredients
 - Osin looks up
 
 - Osin: "Where's Sinco & Prime?"
-- Mexus
+
+- Mexus looks up and around
+
+- Mexus: "The moon"
+- Osin & Vola: "The what?"
+
+
 
 # Part 149
 
