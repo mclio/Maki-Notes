@@ -1601,6 +1601,8 @@ The Sou-het village is usually where I get ingredients
 - Primes eyes turn into blue flames
 
 - Prime (nonchalantly): "Is him"
+# Part 146
+
 
 - Prime lifts a hand
 - Osin looks behind him
@@ -1643,7 +1645,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime snaps and Vola is forced out of their Light form and to the ground
 
-# Part 145
+# Part 146
 
 - Sinco senses something bad and gets up in a panic
 - He accidentally shoves Ocpi out the bed
