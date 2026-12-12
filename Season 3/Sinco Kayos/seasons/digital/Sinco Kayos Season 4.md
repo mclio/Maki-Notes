@@ -1932,4 +1932,5 @@ The Sou-het village is usually where I get ingredients
 
 - Z teleports away
 
-- Mexus: ""
+- Mexus: "I think I've seen him before"
+- Osin: "What?"
