@@ -1570,10 +1570,10 @@ The Sou-het village is usually where I get ingredients
 
 - Vola: "You sense that right?"
 - Osin: "Yep"
-- Osin: "Kayos Spark isn't enough..."
+- Osin (whispering): "Kayos Spark won't be enough..."
 
-- Prime (in a bleak tone): "Kayos."
-- Prime (in the same bleak tone): "Oh Kayos."
+- Prime (in a bleak tone): "Kayos?"
+- Prime (in the same bleak tone): "Oh, Kayos."
 - Prime (bleakly): "The biggest pain in my ass."
 
 - Prime (bubbly, in a crazy person way): "I've had to reestablish the KSF THREE. TIMES."
