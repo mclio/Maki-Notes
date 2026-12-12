@@ -1816,4 +1816,5 @@ The Sou-het village is usually where I get ingredients
 
 - Mexus (clearly happy): "Yess..."
 - Osin: "Wait so what the fuck?"
-- Vola: "Maybe the barrel "
+- Vola: "Maybe you just gotta trial and error it"
+- Osin: "So what? Try and figure out "
