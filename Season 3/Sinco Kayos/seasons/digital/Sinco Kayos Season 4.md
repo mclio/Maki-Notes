@@ -1934,5 +1934,6 @@ The Sou-het village is usually where I get ingredients
 
 - Mexus: "I think I've seen him before"
 - Osin: "What? When?"
-- Mexus: "At the fight at "
+- Mexus: "At the fight in Lisof"
 - Mexus: "He was watching me when I was grabbing Peno and checking pockets for compression capsules"
+- Mexus: "I thought it was a hallusionation "
