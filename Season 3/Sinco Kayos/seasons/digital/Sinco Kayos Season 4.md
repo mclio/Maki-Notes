@@ -1652,6 +1652,11 @@ The Sou-het village is usually where I get ingredients
 - Ocpi (doozy): "Wha-"
 - Ocpi (doozy): "Wha happen?"
 - Sinco: "Osin and them are in danger"
+
+- Sinco starts to get up out the bed
+
 - Ocpi (doozy): "W-"
 
 - Ocpi shakes her head back and forth
+
+- Ocpi: "N"
