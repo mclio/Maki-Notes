@@ -1688,4 +1688,8 @@ The Sou-het village is usually where I get ingredients
 - Sinco: "I'll be back soon"
 - Sinco: "I promise"
 - Ocpi: "Just come back conscious"
-- Sinco: ""
+- Sinco: "Will do ma'am"
+
+- Ocpi pulls Sinco towards her and gives him a kiss on the forehead
+
+- Ocpi: ""
