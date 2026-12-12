@@ -1956,5 +1956,5 @@ The Sou-het village is usually where I get ingredients
 # Part 151
 
 - The group arrives back at The Order Bringers HQ
-- Sinco heads to bed
-- Osin gets Anger-Fuel a bien comule (compression capsule) and tries his bes
+- Osin gets Anger-Fuel a bien comule (compression capsule) and helps him drink it
+- Mexus goes to the 
