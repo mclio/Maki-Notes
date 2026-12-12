@@ -1634,4 +1634,7 @@ The Sou-het village is usually where I get ingredients
 - Vola charges at Prime
 - Vola quickly goes from their base form to Kayos Spark to their Light form
 
-- Vola tries to feint a punch and do a kick but they're frozen in mid 
+- Vola tries to feint a punch and do a kick but they're frozen in mid air
+
+- Prime (irritated): "What a useless transformation"
+- 
