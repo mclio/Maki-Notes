@@ -1560,17 +1560,17 @@ The Sou-het village is usually where I get ingredients
 - Prime begins to glow purple
 - The lab shakes more violently
 
-- Prime: "And I'm the leader now!"
-- Prime: "No more asking for permissions!"
-- Prime: "No more being sent out!"
-- Prime: "I GIVE THE PERMISSIONS"
-- Prime: "AND I SEND OUT!"
+- Prime (crazy tone): "And I'm the leader now!"
+- Prime (crazy tone): "No more asking for permissions!"
+- Prime (crazy tone): "No more being sent out!"
+- Prime (crazy tone): "I GIVE THE PERMISSIONS"
+- Prime (crazy tone): "AND I SEND OUT!"
 
 - Osin and Vola step back a bit
 
 - Vola: "You sense that right?"
 - Osin: "Yep"
-- Osin: "Kayos Spark isn't enough"
+- Osin: "Kayos Spark isn't enough..."
 
 - Prime (in a bleak tone): "Kayos."
 - Prime (in the same bleak tone): "Oh Kayos."
