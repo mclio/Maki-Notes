@@ -1609,4 +1609,6 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (bitter): "Wait your turn."
 
-- Prime swipes his hand and Osin is
+- Prime swipes his hand
+
+- Prime (bitter): "You're next"
