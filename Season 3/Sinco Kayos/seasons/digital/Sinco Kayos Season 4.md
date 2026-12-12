@@ -1975,8 +1975,9 @@ The Sou-het village is usually where I get ingredients
 - Vola: "They know where our HQ is"
 - Ocpi: "..."
 - Ocpi: "They haven't come yet..."
-- Sinco (tired): "They eventually will though"
-- Sinco: "We've stopped their plan of killing us for now"
-- Sinco: "We're only delaying the inevitable"
+- Sinco (tired): "They eventually will though..."
+- Sinco (tired): "We've stopped their plan of killing us for now..."
+- Sinco (tired): "We're only delaying the inevitable..."
 - Ocpi: "..."
-- Sinco: "You know I'm right..."
+- Sinco (tired): "You know I'm right..."
+- 
