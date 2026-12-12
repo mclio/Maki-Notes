@@ -1709,4 +1709,4 @@ The Sou-het village is usually where I get ingredients
 
 # Part 147
 
-- 
+- Prime is simply acceler
