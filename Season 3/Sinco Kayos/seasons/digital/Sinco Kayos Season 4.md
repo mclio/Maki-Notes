@@ -1697,4 +1697,7 @@ The Sou-het village is usually where I get ingredients
 - Tirok's looking out a window
 - The both of them look out the window next to his
 - There's a purple light in the distance slowly flying up
-- There's 2 other lights, one white and one silver that keep flying into the purple light and getting knocked backwards, repe
+- There's 2 other lights, one white and one silver that keep flying into the purple light and getting knocked backwards, repeating the cycle
+
+- Sinco climbs out the window and starts falling
+- 
