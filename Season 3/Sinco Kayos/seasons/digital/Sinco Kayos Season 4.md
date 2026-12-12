@@ -1686,4 +1686,6 @@ The Sou-het village is usually where I get ingredients
 - Ocpi: "..."
 
 - Sinco: "I'll be back soon"
-- 
+- Sinco: "I promise"
+- Ocpi: "Just come back conscious"
+- Sinco: ""
