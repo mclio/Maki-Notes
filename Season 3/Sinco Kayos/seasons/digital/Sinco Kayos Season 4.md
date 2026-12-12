@@ -1858,4 +1858,6 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco stands up and cracks his back
 
-- Sinco (tired): ""
+- Sinco (tired): "Sorry..."
+- Sinco (tired): "I made a promise to Ocpi to come back conscious..."
+
