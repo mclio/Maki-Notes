@@ -1553,6 +1553,8 @@ The Sou-het village is usually where I get ingredients
 - Prime: "I'm back."
 - Osin: "You've healed well"
 
+- Prime: "*Have I?*"
+
 - The lab begins to shake
 
 - Prime (whimsical): "I'm getting stronger"
