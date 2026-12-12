@@ -1718,4 +1718,7 @@ The Sou-het village is usually where I get ingredients
 	- Volas kick makes Prime shift backward by a microscopic amount
 
 - Prime: "I believe it's time for this short battle to conclude"
-- 
+
+- Prime grabs both Osin and Volas leg
+
+- Prime: "I believe it's time for this short battle to conclude"
