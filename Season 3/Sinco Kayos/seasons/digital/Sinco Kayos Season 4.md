@@ -1957,4 +1957,4 @@ The Sou-het village is usually where I get ingredients
 
 - The group arrives back at The Order Bringers HQ
 - Sinco heads to bed
-- Osin has Anger-Fuel
+- Osin gets Anger-Fuel a 
