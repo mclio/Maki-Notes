@@ -1613,4 +1613,5 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (bitter): "You're next"
 
-- Osin feels a massive pressure 
+- Osin feels a massive pressure hit him in the head, almost like an anvil fell on top of him
+- Osin falls straight into the ground, no time to think or escape the force
