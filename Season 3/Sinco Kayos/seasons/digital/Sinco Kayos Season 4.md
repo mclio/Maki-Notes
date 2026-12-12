@@ -1825,7 +1825,8 @@ The Sou-het village is usually where I get ingredients
 
 - Osin looks up
 
-- Osin: "Where's "
+- Osin: "Where's Sinco & Prime?"
+- Mexus
 
 # Part 149
 
