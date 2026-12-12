@@ -1598,6 +1598,9 @@ The Sou-het village is usually where I get ingredients
 
 - The lab blows up in a massive purple explosion
 - Osin and Vola manage to fly far upward towards the sky
+
 - Anger-Fuel is flying upward from the explosion, unconcious
 
-- A purple sparkle emerges from the 
+- A purple sparkle emerges from the hole to what was the lab
+- Osin transforms into Kayos Spark and flies in front of Anger-Fuel
+
