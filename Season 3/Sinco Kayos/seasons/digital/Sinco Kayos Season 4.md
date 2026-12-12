@@ -1855,4 +1855,7 @@ The Sou-het village is usually where I get ingredients
 - Prime (tired): "Whatever..."
 - Prime (tired): "I just hope that if it's contagious..."
 - Prime (tired): "I get to kill you, Osin, Vola, and Anger-Fuel before I die..."
-- Sinco (tired): ""
+
+- Sinco stands up and cracks his back
+
+- Sin
