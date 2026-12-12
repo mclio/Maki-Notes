@@ -1920,3 +1920,6 @@ The Sou-het village is usually where I get ingredients
 - Z (sarcastically): "Thank god I was here"
 - Sinco (tired): "I had a feeling you weren't entirely gone"
 - Z: "Well we can thank the careless Osin for that"
+- Osin: "FUCK YOU!"
+- Sinco (tired): "He's not entirely wrong..."
+- Osin: "FUCK YOU!"
