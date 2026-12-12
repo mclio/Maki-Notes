@@ -1922,4 +1922,5 @@ The Sou-het village is usually where I get ingredients
 - Z: "Well we can thank the careless Osin for that"
 - Osin (tired of this shit): "Fuck you"
 - Sinco (tired): "He's not entirely wrong..."
-- Osin (mix of agitation + confusion): "FUCK YOU!!"
+- Osin (tone: "bruh"): "FUCK YOU!!"
+- Z: "Well it's clear our plans have to accel"
