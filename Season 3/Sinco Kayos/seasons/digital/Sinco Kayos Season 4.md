@@ -1700,4 +1700,5 @@ The Sou-het village is usually where I get ingredients
 - There's 2 other lights, one white and one silver that keep flying into the purple light and getting knocked backwards, repeating the cycle
 
 - Sinco climbs out the window and starts falling
-- 
+- Sinco starts flying and in an instant is at his full speed flying towards the lights
+- The head quarters shakes 
