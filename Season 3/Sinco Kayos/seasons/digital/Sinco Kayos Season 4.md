@@ -1562,7 +1562,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (whimsical): "And I'm the leader now!"
 - Prime (whimsical with a bit of crazy): "No more asking for permissions!"
-- Prime (crazy tone): "No more being sent out!"
+- Prime (whimsical mixed with crazy): "No more being sent out!"
 - Prime (crazy tone): "I GIVE THE PERMISSIONS"
 - Prime (crazy tone): "AND I SEND OUT!"
 
@@ -1597,4 +1597,4 @@ The Sou-het village is usually where I get ingredients
 - Osin: "ANGER-"
 
 - The lab blows up in a massive purple explosion
-- Osin and 
+- Osin and Vola manage to fly 
