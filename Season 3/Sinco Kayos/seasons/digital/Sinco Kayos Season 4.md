@@ -1771,4 +1771,5 @@ The Sou-het village is usually where I get ingredients
 - Vola: "Pretty much"
 - Osin: "I got an idea"
 
-- Osin and Vola fly 
+- Osin and Vola fly downwards to the ground
+- Anger-Fuels body lays on the ground
