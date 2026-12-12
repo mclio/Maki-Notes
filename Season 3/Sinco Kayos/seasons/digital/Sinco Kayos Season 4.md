@@ -1958,9 +1958,13 @@ The Sou-het village is usually where I get ingredients
 - 10:10pm
 
 - The group arrives back at The Order Bringers HQ
-- Tirok & Tervi are working on the space shi
+- Tirok & Tervi are working on the space ship
 - Mexus goes to the training room
 - Vola goes to bed
 - Sinco hangs out around Ocpi
 - Ocpi is working on a power suppression wristband (I wonder why lol)
 - Osin gets Anger-Fuel a bien comule (compression capsule) from storage and helps him drink it
+
+- Osin, Sinco and Ocpi ar
+
+- Osin
