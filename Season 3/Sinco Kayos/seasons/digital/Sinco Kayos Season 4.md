@@ -1631,4 +1631,5 @@ The Sou-het village is usually where I get ingredients
 
 # Part 145
 
-- Vola transforms into their Light form and ch
+- Vola charges at Prime
+- Vola quickly goes from their 
