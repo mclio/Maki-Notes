@@ -1546,6 +1546,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime: "1252 days"
 - Vola (whispering): "That is so specific..."
+- Vola (whispering): "Why?"
 
 - Prime lifts his hands
 
