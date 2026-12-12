@@ -1783,3 +1783,4 @@ The Sou-het village is usually where I get ingredients
 - Vola: "The power sever gun"
 - Osin: "..."
 - Osin: "Alright then, be boring"
+- Osin: "I'm gettin"
