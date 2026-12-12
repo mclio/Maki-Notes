@@ -1576,7 +1576,7 @@ The Sou-het village is usually where I get ingredients
 - Prime (bleakly): "Oh Kayos."
 - Prime (bleakly): "The biggest pain in my ass."
 
-- Prime (bleakly): "I've had to reestablish the KSF THREE. TIMES."
+- Prime: "I've had to reestablish the KSF THREE. TIMES."
 - Prime (bleakly): "And Kayos fills up the reason for two of those"
 
 - Prime (bleakly): "And the first one"
