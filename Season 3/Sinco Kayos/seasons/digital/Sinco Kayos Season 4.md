@@ -1641,7 +1641,8 @@ The Sou-het village is usually where I get ingredients
 
 - Prime turns to look Vola in the eyes
 
-- Prime (seriously): "It's merely a temporary adrenaline rush in all honesty"
+- Prime (seriously): "In the next life"
+- Prime (seriously): "Try to actually "
 
 - Prime snaps and Vola is forced to the ground
 
