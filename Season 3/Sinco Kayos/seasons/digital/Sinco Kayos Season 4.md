@@ -1895,4 +1895,5 @@ The Sou-het village is usually where I get ingredients
 - Osin: "Sup"
 
 - Mexus nods
-- 
+
+- Prime (tired + i): ""
