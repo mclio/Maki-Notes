@@ -1757,4 +1757,6 @@ The Sou-het village is usually where I get ingredients
 - Sinco: "I'm sure it's a good beverage"
 - Sinco (mockingly): "For cheaters"
 
-- Prime 
+- Prime gets agitated again
+
+- Prime: "Not every success story can be "
