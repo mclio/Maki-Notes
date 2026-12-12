@@ -1555,4 +1555,5 @@ The Sou-het village is usually where I get ingredients
 - Prime begins to glow purple
 
 - Prime: "And I'm the leader now!"
-- Prime: "And I'm the leader now!"
+- Prime: "No more asking for permissions!"
+- Prime: "No more asking for permissions!"
