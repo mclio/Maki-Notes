@@ -1592,7 +1592,7 @@ The Sou-het village is usually where I get ingredients
 - Primes attention snaps towards Osin
 - His hands fall down and the lab stops shaking
 
-- Prime (sternly): "Excluding you Osin."
+- Prime (sternly): "Excluding you, Osin."
 
 - Anger-Fuel enters the underground lab from the hatch before
 
