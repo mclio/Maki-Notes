@@ -1778,4 +1778,7 @@ The Sou-het village is usually where I get ingredients
 
 - Osin finds 2 non-exploded barrel of SHEL
 
-- Osin: ""
+- Vola: "Really?"
+- Osin: "You got any better ideas?"
+- Vola: "The power sever gun"
+- Osin: "..."
