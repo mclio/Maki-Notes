@@ -1842,5 +1842,8 @@ The Sou-het village is usually where I get ingredients
 # Part 149
 
 - On the moon
+- The Sinco and Prime fight briefly pauses
 
-- The Sinco an
+- Prime (tired): "Impressive..."
+- Prime (tired): "You've actually brought me to my limit"
+
