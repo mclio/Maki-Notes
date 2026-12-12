@@ -1801,4 +1801,5 @@ The Sou-het village is usually where I get ingredients
 
 - A giant green, purple, blue, and yellow explosion emerges in the sky
 
-- Osin: ""
+- Osin: "It'd be nice to wish this dude dead"
+- Vola: "You're telling me"
