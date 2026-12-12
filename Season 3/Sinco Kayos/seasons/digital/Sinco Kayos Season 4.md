@@ -1587,7 +1587,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (pessimistically): "And the first one"
 - Prime (pessimistically): "The one who caused it"
-- Prime (pessimistically): "The one who I have the biggest grudge for"
+- Prime (pessimistically): "The one who I have the biggest grudge for-"
 
 - Primes attention snaps towards Osin
 - His hands fall down and the lab stops shaking
@@ -1600,7 +1600,7 @@ The Sou-het village is usually where I get ingredients
 
 - Primes eyes turn into blue flames
 
-- Prime (nonchalantly): "Is him"
+- Prime (nonchalantly): "-is him"
 
 # Part 145
 
