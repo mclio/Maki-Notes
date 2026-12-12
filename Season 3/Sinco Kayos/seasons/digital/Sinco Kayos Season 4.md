@@ -1615,4 +1615,5 @@ The Sou-het village is usually where I get ingredients
 
 - Osin feels a massive pressure go through him and stays
 - Osin tries to resist but fails
-- Osin falls straight into the ground, no time to think or escape the force
+- Osin falls straight into the ground
+- No time to think or escape the force
