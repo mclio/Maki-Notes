@@ -1913,3 +1913,6 @@ The Sou-het village is usually where I get ingredients
 
 - ?: "Oh, how close but far"
 - Osin: "No..."
+
+- Osin, Mexus, and Sinco all look up
+- Z card is floating above them holding Prime Card
