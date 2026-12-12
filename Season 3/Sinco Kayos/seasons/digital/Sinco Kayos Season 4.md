@@ -1701,4 +1701,6 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco climbs out the window and starts falling
 - Sinco starts flying and in an instant is at his full speed flying towards the lights
-- The head quarters shakes 
+	- The head quarters shakes as a result
+
+- Ocpi (internally): "Please come back conscious"
