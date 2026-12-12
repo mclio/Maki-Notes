@@ -1546,17 +1546,18 @@ The Sou-het village is usually where I get ingredients
 
 - Prime: "I'm back."
 
-
 - The lab begins to shake
 
 - Prime: "I'm getting stronger"
 - Prime: "More powerful!"
 
 - Prime begins to glow purple
+- The lab shakes more violently
 
 - Prime: "And I'm the leader now!"
 - Prime: "No more asking for permissions!"
 - Prime: "No more being sent out!"
-- Prime: "I GIVE THE PERMISSIONS."
+- Prime: "I GIVE THE PERMISSIONS"
 - Prime: "AND I SEND OUT!"
 
+- 
