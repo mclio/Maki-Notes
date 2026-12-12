@@ -1532,3 +1532,7 @@ The Sou-het village is usually where I get ingredients
 - Prime Card: "Osin..."
 
 - Prime: "Oh how it's so great I get to hurt you both again."
+
+# Part 1444
+
+- Osin: "How're you alive?"
