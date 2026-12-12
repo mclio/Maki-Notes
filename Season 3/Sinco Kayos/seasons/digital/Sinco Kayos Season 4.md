@@ -1554,14 +1554,14 @@ The Sou-het village is usually where I get ingredients
 
 - The lab begins to shake
 
-- Prime: "I'm getting stronger"
-- Prime (whimsically): "More powerful!"
+- Prime (whimsical): "I'm getting stronger"
+- Prime (whimsical): "More powerful!"
 
 - Prime begins to glow purple
 - The lab shakes more violently
 
-- Prime (crazy tone): "And I'm the leader now!"
-- Prime (crazy tone): "No more asking for permissions!"
+- Prime (whimsical): "And I'm the leader now!"
+- Prime (whimsical with a bit of crazy): "No more asking for permissions!"
 - Prime (crazy tone): "No more being sent out!"
 - Prime (crazy tone): "I GIVE THE PERMISSIONS"
 - Prime (crazy tone): "AND I SEND OUT!"
