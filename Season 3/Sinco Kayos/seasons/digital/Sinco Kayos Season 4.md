@@ -1835,7 +1835,7 @@ The Sou-het village is usually where I get ingredients
 - Everyone looks at the moon
 
 - The moon is cracking
-- There are green and purple stars circling around it at 
+- There are green and purple stars circling around it at rapid speeds
 
 # Part 149
 
