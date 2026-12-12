@@ -1575,4 +1575,5 @@ The Sou-het village is usually where I get ingredients
 - Prime: "Kayos."
 - Prime: "Oh Kayos."
 - Prime: "The biggest thorn in my ass"
-- Prime: "I've had to reestablish this company twice cause of ch"
+- Prime: "I've had to reestablish the KSF three times"
+- Prime: "And Kayos made m"
