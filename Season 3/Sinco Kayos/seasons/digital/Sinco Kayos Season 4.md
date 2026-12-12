@@ -1837,8 +1837,6 @@ The Sou-het village is usually where I get ingredients
 - The moon is cracking
 - There are green and purple stars circling around it at rapid speeds
 
-- Osin: ""
-
 # Part 149
 
 
