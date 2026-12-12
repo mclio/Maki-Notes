@@ -1906,6 +1906,10 @@ The Sou-het village is usually where I get ingredients
 
 - The beams collide at the point Prime was knocked to
 - The ocean glows white
-- All three of them stop firing a beam
+
+- All three of them stop firing their beams
 - Sinco de-transforms from his golden form
-- The ocean has a hole in it that
+- The ocean has a hole in it that slowly fills as the white glow dissipates
+
+- Osi
+ 
