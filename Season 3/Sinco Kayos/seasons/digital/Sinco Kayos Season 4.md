@@ -1805,4 +1805,6 @@ The Sou-het village is usually where I get ingredients
 - Vola: "You're telling me"
 
 - Mexus grabs one of the SHEL barrels and proceeds to chug it
-- Osin proceeds to do the same with the other barrel he grbabed
+- Osin proceeds to do the same with the other barrel he grabbed
+
+
