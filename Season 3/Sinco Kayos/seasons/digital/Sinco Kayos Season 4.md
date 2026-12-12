@@ -1542,9 +1542,10 @@ The Sou-het village is usually where I get ingredients
 - Prime: "You failed to actually make sure you killed me"
 - Prime: "And now after..."
 
-- Prime pulls something o
+- Prime pulls something out of a pocket and proceeds to put it back
 
 - Prime: "1252 days"
+- Vola (whispering): "That is so specific..."
 
 - Prime lifts his hands
 
