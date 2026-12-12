@@ -1759,4 +1759,4 @@ The Sou-het village is usually where I get ingredients
 
 - Prime gets agitated again
 
-- Prime: "Not every success story can be "
+- Prime: "I'm going to hurt you so b"
