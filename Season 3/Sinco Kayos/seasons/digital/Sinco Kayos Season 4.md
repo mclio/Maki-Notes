@@ -1572,7 +1572,7 @@ The Sou-het village is usually where I get ingredients
 - Osin: "Yep"
 - Osin: "Kayos Spark isn't enough"
 
-- Prime (bleakly): "Kayos."
+- Prime (in a bleak tone): "Kayos."
 - Prime (bleakly): "Oh Kayos."
 - Prime (bleakly): "The biggest pain in my ass."
 
