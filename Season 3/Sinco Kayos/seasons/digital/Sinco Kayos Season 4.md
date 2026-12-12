@@ -1589,6 +1589,11 @@ The Sou-het village is usually where I get ingredients
 - Prime (pessimistically): "The one who caused it"
 - Prime (pessimistically): "The one who I have the biggest grudge for"
 
+- Primes attention snaps towards Osin
+- His hands
+
+- Prime (sternly): "Besides you Osin"
+
 - Anger-Fuel enters the underground lab from the hatch before
 
 - Anger-Fuel: "The fuck is going on here?"
