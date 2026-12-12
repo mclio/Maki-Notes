@@ -1887,4 +1887,7 @@ The Sou-het village is usually where I get ingredients
 - Prime (tired + irritated): "Your love of the colour yellow pisses me off"
 - Sinco (tired): "I'm about to make it piss you off more"
 
-- Prime gets hit with an energy blast, brief
+- Prime gets hit with an energy blast, briefly stunned
+- Both Sinco and Prime look over
+
+- Mexus: ""
