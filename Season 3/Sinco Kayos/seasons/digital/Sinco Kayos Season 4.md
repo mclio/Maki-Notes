@@ -1955,7 +1955,7 @@ The Sou-het village is usually where I get ingredients
 
 # Part 151
 
-- 10:05
+- 10:10pm
 
 - The group arrives back at The Order Bringers HQ
 - Osin gets Anger-Fuel a bien comule (compression capsule) and helps him drink it
