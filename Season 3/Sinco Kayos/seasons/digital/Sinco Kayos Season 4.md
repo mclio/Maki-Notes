@@ -1919,4 +1919,4 @@ The Sou-het village is usually where I get ingredients
 
 - Z (sarcastically): "Thank god I was here"
 - Sinco (tired): "I had a feeling you weren't entirely gone"
-- Osin
+- Z: "Well we can thank the careless Osin for that"
