@@ -1898,5 +1898,4 @@ The Sou-het village is usually where I get ingredients
 
 - Prime charges at Osin
 - Mexus grabs Primes face and throws Prime into the ocean
-
-- 
+- Mexus fires an energy beam that 
