@@ -1856,11 +1856,11 @@ The Sou-het village is usually where I get ingredients
 - Prime (tired): "I just hope that if it's contagious..."
 - Prime (tired): "I get to kill you, Osin, Vola, and Anger-Fuel before I die..."
 
-- Sinco stands up and cracks his back
+- Sinco stands up and cracks his neck and back
 
 - Sinco (tired): "Sorry..."
 - Sinco (tired): "I made a promise to Ocpi to come back conscious..."
-- Prime (tired): "I'll bring you back to her on the edge of death then"
+- Prime (tired): "Then I'll bring you back to her on the edge of death"
 
 - Prime charges at Sinco
 - Sinco grabs Prime and spins him around
