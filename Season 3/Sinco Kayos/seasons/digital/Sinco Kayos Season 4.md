@@ -1890,4 +1890,8 @@ The Sou-het village is usually where I get ingredients
 - Prime gets hit with an energy blast, briefly stunned
 - Both Sinco and Prime look over
 
-- Mexus: ""
+- Osin and Mexus have arrived on the scene
+
+- Osin: "Sup"
+
+- 
