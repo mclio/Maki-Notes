@@ -1721,4 +1721,6 @@ The Sou-het village is usually where I get ingredients
 
 - Prime grabs both Osin and Volas leg
 
-- Prime: "I believe it's time for this short battle to conclude"
+- Prime: "It's time for a nice drink..."
+
+- Prime gets kicked in the face
