@@ -1817,4 +1817,6 @@ The Sou-het village is usually where I get ingredients
 - Mexus (clearly happy): "Yess..."
 - Osin: "Wait so what the fuck?"
 - Vola: "Maybe you just gotta trial and error it"
-- Osin: "So what? Try and figure out "
+- Osin: "So what?"
+- Osin: "Try and figure out what powers I gained through random experimentation?"
+- Vola: "I mean we did that with the Kayos Emeral"
