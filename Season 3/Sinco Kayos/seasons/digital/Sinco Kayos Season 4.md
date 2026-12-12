@@ -1963,4 +1963,4 @@ The Sou-het village is usually where I get ingredients
 - Vola goes to bed
 - Sinco hangs out around Ocpi and Tirok
 
-- Ocpi 
+- Ocpi and Tirok
