@@ -1731,4 +1731,6 @@ The Sou-het village is usually where I get ingredients
 - Sinco appears soon after, stopping a little bit before ramming into Prime
 
 - Prime: "I guess a minute isn't enough to remember the loser"
-- Sinco: "Ironic since you're the one here fo"
+- Sinco: "Ironic since you're the one here for revenge"
+
+- Osin and Vola both fire a full-p energy blast at prime
