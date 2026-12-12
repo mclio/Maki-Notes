@@ -1542,4 +1542,12 @@ The Sou-het village is usually where I get ingredients
 - Prime: "You failed to actually make sure you killed me"
 - Prime: "And now after 41 months plus some change"
 
-- Prime: "I'm back, I'm getting stronger"
+- Prime lifts his hands
+
+- Prime: "I'm back."
+
+
+- The lab begins to shake
+
+- Prime: "I'm getting stronger"
+- Prime: "I'm getting stronger"
