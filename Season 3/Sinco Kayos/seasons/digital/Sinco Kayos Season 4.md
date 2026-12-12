@@ -1982,3 +1982,4 @@ The Sou-het village is usually where I get ingredients
 - Sinco (tired): "You know I'm right..."
 - Ocpi: "..."
 - Ocpi: "..."
+- Ocpi: "I know..."
