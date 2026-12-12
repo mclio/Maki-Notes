@@ -1599,3 +1599,7 @@ The Sou-het village is usually where I get ingredients
 - The lab blows up in a massive purple explosion
 - Osin and Vola manage to fly far upward
 - Anger-Fuel is flying upward from the explosion
+
+- Anger-Fuel is unconcious
+
+- A purple sparkle emerges from the 
