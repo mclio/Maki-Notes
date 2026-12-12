@@ -1642,7 +1642,7 @@ The Sou-het village is usually where I get ingredients
 - Prime turns to look Vola in the eyes
 
 - Prime (seriously): "In the next life"
-- Prime (seriously): "Try to actually "
+- Prime (seriously): "Try to actually work for your power instead of relying on a boost"
 
 - Prime snaps and Vola is forced to the ground
 
