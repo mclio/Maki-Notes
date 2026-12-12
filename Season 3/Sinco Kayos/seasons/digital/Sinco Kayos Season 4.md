@@ -1643,7 +1643,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (seriously): "No change can last forever"
 
-- Prime snaps and Vola is forced out of their Light form and to the ground
+- Prime snaps and Vola is forced to the ground
 
 # Part 146
 
