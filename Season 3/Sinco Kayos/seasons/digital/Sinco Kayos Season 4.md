@@ -1936,4 +1936,7 @@ The Sou-het village is usually where I get ingredients
 - Osin: "What? When?"
 - Mexus: "At the fight in Lisof"
 - Mexus: "He was watching me when I was grabbing Peno and checking pockets for compression capsules"
-- Mexus: "I thought it was a hallusionation "
+- Mexus: "I thought it was a hallucination cause I hadn't slept in a while"
+- Sinco (tired): "Nope..."
+- Sinco (tired): "He can teleport..."
+- Sinco (tired): "It's very annoying"
