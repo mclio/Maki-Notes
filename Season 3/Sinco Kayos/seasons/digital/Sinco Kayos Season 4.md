@@ -1860,4 +1860,6 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco (tired): "Sorry..."
 - Sinco (tired): "I made a promise to Ocpi to come back conscious..."
+- Prime (tired): "I'll bring you back on the edge of death then"
 
+- Prime charges at Sinco
