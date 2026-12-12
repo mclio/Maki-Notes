@@ -1576,4 +1576,8 @@ The Sou-het village is usually where I get ingredients
 - Prime: "Oh Kayos."
 - Prime: "The biggest thorn in my ass"
 - Prime: "I've had to reestablish the KSF three times"
-- Prime: "And Kayos made m"
+- Prime: "And Kayos fills up the reason for two of those"
+- Prime: "And the first one"
+- Prime: "The one I have the biggest grudge for"
+
+- Anger-Fuel 
