@@ -1765,5 +1765,6 @@ The Sou-het village is usually where I get ingredients
 # Part 148
 
 - Sinco and Prime charge at each other and start brawling
-
 - Osin and Vola are watching from below
+
+- 
