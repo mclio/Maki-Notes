@@ -1629,8 +1629,6 @@ The Sou-het village is usually where I get ingredients
 - Osin falls straight into the ground
 - No time to think or escape the force
 
-# Part 145
-
 - Vola charges at Prime
 - Vola quickly goes from their base form to Kayos Spark to their Light form
 
@@ -1644,4 +1642,3 @@ The Sou-het village is usually where I get ingredients
 - Prime (seriously): "No change can last forever"
 
 - Prime snaps and Vola is forced out of their Light form and to the ground
-- 
