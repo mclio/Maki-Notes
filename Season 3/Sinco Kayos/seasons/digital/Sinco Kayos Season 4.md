@@ -1628,3 +1628,7 @@ The Sou-het village is usually where I get ingredients
 - Osin tries to resist but fails
 - Osin falls straight into the ground
 - No time to think or escape the force
+
+# Part 145
+
+- 
