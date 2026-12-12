@@ -1896,7 +1896,9 @@ The Sou-het village is usually where I get ingredients
 
 - Mexus nods
 
-- Prime (tired): ""
+- Prime (tired): "Eugh..."
+
+# Part 150
 
 - Prime charges at Osin
 - Mexus grabs Primes face and throws Prime into the ocean
