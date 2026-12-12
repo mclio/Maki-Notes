@@ -1711,4 +1711,4 @@ The Sou-het village is usually where I get ingredients
 
 - Prime is simply accelerating upwards at a brisk pace
 - Vola and Osin are both charging towards him to attempt a strike
-- 
+- Prime swipes his hand and they're knocked back
