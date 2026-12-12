@@ -1573,11 +1573,11 @@ The Sou-het village is usually where I get ingredients
 - Osin: "Kayos Spark isn't enough"
 
 - Prime (in a bleak tone): "Kayos."
-- Prime (bleakly): "Oh Kayos."
+- Prime (in the same bleak tone): "Oh Kayos."
 - Prime (bleakly): "The biggest pain in my ass."
 
 - Prime: "I've had to reestablish the KSF THREE. TIMES."
-- Prime (bleakly): "And Kayos fills up the reason for two of those"
+- Prime: "And Kayos fills up the reason for two of those"
 
 - Prime (bleakly): "And the first one"
 - Prime (bleakly): "The one who caused it"
