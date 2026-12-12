@@ -1746,5 +1746,10 @@ The Sou-het village is usually where I get ingredients
 - Prime grabs one of Sincos legs
 
 - Prime: "Good job Sinco!"
+- Prime: "You've grown!"
 
-- 
+- Prime grabs Sinco other leg and kicks him in the groin
+- Prime lets go of Sinco
+- Sinco falls for a quick second before fly
+
+- Prime: "You've grown!"
