@@ -1578,6 +1578,20 @@ The Sou-het village is usually where I get ingredients
 - Prime: "I've had to reestablish the KSF three times"
 - Prime: "And Kayos fills up the reason for two of those"
 - Prime: "And the first one"
+- Prime: "The one who caused it"
 - Prime: "The one I have the biggest grudge for"
 
-- Anger-Fuel 
+- Anger-Fuel enters the underground lab from the hatch before
+
+- Anger-Fuel: "The fuck is going on here?"
+
+- Primes eyes turn into purple flames
+
+- Prime: "Is him"
+
+- Prime lifts a hand
+- Osin looks behind him
+
+- Osin: "ANGER-"
+
+- 
