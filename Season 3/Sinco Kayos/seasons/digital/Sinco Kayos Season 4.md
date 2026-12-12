@@ -1794,4 +1794,4 @@ The Sou-het village is usually where I get ingredients
 - Vola: "?"
 - Mexus: "Here"
 
-- Mexus tosses Vola a 
+- Mexus tosses Vola one of the
