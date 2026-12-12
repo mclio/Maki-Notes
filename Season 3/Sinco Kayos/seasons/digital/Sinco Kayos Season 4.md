@@ -1769,3 +1769,6 @@ The Sou-het village is usually where I get ingredients
 
 - Osin: "So can we both agree we're useless right now?"
 - Vola: "Pretty much"
+- Osin: "I got an idea"
+
+- Osin and Vola
