@@ -1832,7 +1832,10 @@ The Sou-het village is usually where I get ingredients
 - Mexus: "The moon"
 - Osin & Vola: "The what?"
 
+- Everyone looks at the moon
 
+- The moon is cracking
+- There are green and purple stars circling around it at 
 
 # Part 149
 
