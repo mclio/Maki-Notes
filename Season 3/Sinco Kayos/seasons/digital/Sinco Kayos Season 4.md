@@ -1727,4 +1727,7 @@ The Sou-het village is usually where I get ingredients
 
 - Prime: "I had a feeling I was forgetting something"
 
-- Prime turns to the glow and put s Osin and Vola
+- Prime turns to the glow and puts Osin and Vola in front of him
+- Sinco appears soon after, stopping a little bit before ramming into Prime
+
+
