@@ -1553,9 +1553,9 @@ The Sou-het village is usually where I get ingredients
 
 - Primes eyes flash blue for a second
 
-- Prime: "*Oh yeah?*"
+- Prime: "*Oh yeah.*"
 
-- Prime lifts his hands up, there's clear struggle as he does so
+- Prime lifts his hands up slowly and dr
 - The lab begins to shake, more violently as Primes hands go more up
 
 - Prime (whimsically): "I mean don't get me wrong"
