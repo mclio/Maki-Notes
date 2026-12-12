@@ -1754,4 +1754,5 @@ The Sou-het village is usually where I get ingredients
 
 - Prime: "I'm going to be honest, I felt like I had too much"
 - Prime: "Too much of the Super Human Energy that's all over the world now"
-- Sinco: "I'm sure i"
+- Sinco: "I'm sure it's a good beverage"
+- Sinco: "I'm sure it's a good beverage"
