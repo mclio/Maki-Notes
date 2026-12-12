@@ -1819,4 +1819,15 @@ The Sou-het village is usually where I get ingredients
 - Vola: "Maybe you just gotta trial and error it"
 - Osin: "So what?"
 - Osin: "Try and figure out what powers I gained through random experimentation?"
-- Vola: "I mean we did that with the Kayos Emeral"
+- Vola: "I mean we did that with the Kayos Emeralds and the Kayos form"
+- Osin: "..."
+- Osin: "Whatever"
+
+- Osin looks up
+
+- Osin: "Where's "
+
+# Part 149
+
+
+- 
