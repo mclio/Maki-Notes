@@ -1788,4 +1788,8 @@ The Sou-het village is usually where I get ingredients
 
 - Osin and Vola look over and see Mexus
 
-- Mexus: "I've honestly felt excluded "
+- Mexus: "I've honestly felt excluded and would like to be able to participate more"
+- Osin: "Fine by me"
+- Mexus: "Vola"
+
+- Mexus tosses
