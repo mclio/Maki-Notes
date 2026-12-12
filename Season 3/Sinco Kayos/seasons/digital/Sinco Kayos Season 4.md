@@ -1868,4 +1868,7 @@ The Sou-het village is usually where I get ingredients
 - Prime speeds behind Sinco, kicking him on the way
 - Sinco kicks Prime in the groin as he floats upward
 - Sinco tackles Prime
-- Sinco spins Prime around several 
+- Sinco spins Prime around several times at increasing speed and tosses him at Earth
+- Sinco quickly follows behind the Prime projectile
+
+- On 
