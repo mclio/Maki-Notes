@@ -1682,3 +1682,8 @@ The Sou-het village is usually where I get ingredients
 - Sinco: "If using my power truly makes this worse"
 - Sinco: "Then so be it"
 - Sinco: "I'll just have to end it quick"
+
+- Ocpi: "..."
+
+- Sinco: "I'll be back soon"
+- 
