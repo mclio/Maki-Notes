@@ -1773,7 +1773,7 @@ The Sou-het village is usually where I get ingredients
 
 - Osin and Vola fly downwards to the ground
 
-- Anger-Fuels body lays on the ground, brutalized but thankfully still there and breathing, 
+- Anger-Fuels body lays on the ground, brutalized but thankfully still there and breathing
 - Osin hates looking at it
 
-
+- Osin finds a no
