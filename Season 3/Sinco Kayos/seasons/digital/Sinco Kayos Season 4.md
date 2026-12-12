@@ -1551,7 +1551,7 @@ The Sou-het village is usually where I get ingredients
 - Prime: "I'm back."
 - Osin: "You've healed well!"
 
-- Primes eyes flash purple for a second
+- Primes eyes flash blue for a second
 
 - Prime: "*Have I?*"
 
