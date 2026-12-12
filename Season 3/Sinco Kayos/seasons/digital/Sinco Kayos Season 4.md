@@ -1933,4 +1933,6 @@ The Sou-het village is usually where I get ingredients
 - Z teleports away
 
 - Mexus: "I think I've seen him before"
-- Osin: "What?"
+- Osin: "What? When?"
+- Mexus: "At our first North Nual fight"
+- Mexus: "He was watching me when I was grabbing Peno and ch"
