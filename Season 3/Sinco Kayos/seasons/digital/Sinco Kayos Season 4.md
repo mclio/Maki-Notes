@@ -1664,4 +1664,5 @@ The Sou-het village is usually where I get ingredients
 - Ocpi: "No!"
 - Ocpi: "You've been doing good these last few days"
 - Ocpi: "Hell you've been getting better!"
-- Ocpi:
+- Ocpi: "You cannot help them"
+- Sinco (frustrated): "Then who can!?"
