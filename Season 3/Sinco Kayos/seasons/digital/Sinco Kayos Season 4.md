@@ -1799,4 +1799,6 @@ The Sou-het village is usually where I get ingredients
 - Mexus: "Encountered some of their forces on the way"
 - Vola: "Thanks"
 
-- A giant green, purple, blue, and 
+- A giant green, purple, blue, and yellow explosion emerges in the sky
+
+- Osin: ""
