@@ -1632,4 +1632,4 @@ The Sou-het village is usually where I get ingredients
 # Part 145
 
 - Vola charges at Prime
-- Vola quickly goes from their 
+- Vola quickly goes from their base form to Kayos Spar
