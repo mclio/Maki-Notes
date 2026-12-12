@@ -1879,4 +1879,5 @@ The Sou-het village is usually where I get ingredients
 - Prime shoves himself into the ground even more causing Sinco to falter
 - Prime tackles Sinco and they fly into the sky
 
- - 
+ - Sinco begins to glow golden
+ - P
