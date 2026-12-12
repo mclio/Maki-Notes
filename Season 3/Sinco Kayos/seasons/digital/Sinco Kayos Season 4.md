@@ -1601,8 +1601,8 @@ The Sou-het village is usually where I get ingredients
 - Primes eyes turn into blue flames
 
 - Prime (nonchalantly): "Is him"
-# Part 146
 
+# Part 145
 
 - Prime lifts a hand
 - Osin looks behind him
@@ -1707,4 +1707,4 @@ The Sou-het village is usually where I get ingredients
 
 - Ocpi (internally): "Please come back conscious"
 
-# Part 146
+# Part 147
