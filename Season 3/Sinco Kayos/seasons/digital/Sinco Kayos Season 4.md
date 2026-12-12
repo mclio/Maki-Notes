@@ -1548,20 +1548,19 @@ The Sou-het village is usually where I get ingredients
 - Vola (whispering): "That is so specific..."
 - Vola (whispering): "Why?"
 
-- Prime lifts his hands
-
 - Prime: "I'm back."
-- Osin: "You've healed well"
+- Osin: "You've healed well!"
 
 - Primes eyes flash purple for a second
 
 - Prime: "*Have I?*"
 
+- Prime lifts his ha
 - The lab begins to shake
 
-- Prime (whimsic): "I'm getting stronger"
-- Prime (whimsical): "I'm getting stronger"
-- Prime (whimsical): "More powerful!"
+- Prime (whimsically): "I mean don't get me wrong"
+- Prime (whimsicaly): "I'm getting stronger"
+- Prime (whimsicaly): "More powerful!"
 
 - Prime begins to glow purple
 - The lab shakes more violently
