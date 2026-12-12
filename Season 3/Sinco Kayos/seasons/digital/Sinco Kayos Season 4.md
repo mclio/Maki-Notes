@@ -1537,4 +1537,4 @@ The Sou-het village is usually where I get ingredients
 
 - Osin: "How're you alive?"
 - Prime: "You failed to actually make sure you killed me"
-- Prime: "A"
+- Prime: "And now "
