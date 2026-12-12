@@ -1639,6 +1639,9 @@ The Sou-het village is usually where I get ingredients
 - Prime: "What useless transformations"
 - Prime (irritated): "You change your appearance and get boosts of power"
 
-- Prime loo
+- Prime turns to look Vola in the eyes
 
 - Prime (seriously): "No change can last forever"
+
+- Prime snaps and Vola is forced out of their Light form and to the ground
+
