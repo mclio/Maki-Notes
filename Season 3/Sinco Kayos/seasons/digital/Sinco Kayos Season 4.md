@@ -1670,4 +1670,8 @@ The Sou-het village is usually where I get ingredients
 - Ocpi freezes
 
 - Sinco: "Sorry, it's just..."
-- Sinco: "I'm the only o"
+- Sinco: "I'm the only one right now who can do this"
+- Sinco: "I'm gonna do it"
+
+- Ocpi: "But-"
+
