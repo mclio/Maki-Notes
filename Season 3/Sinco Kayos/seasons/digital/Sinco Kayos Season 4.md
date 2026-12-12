@@ -1807,4 +1807,11 @@ The Sou-het village is usually where I get ingredients
 - Mexus grabs one of the SHEL barrels and proceeds to chug it
 - Osin proceeds to do the same with the other barrel he grabbed
 
-- Osin and Mexus fin
+- Osin and Mexus finish chugging at around the same time
+
+- Vola: "Anything?"
+- Osin: "...No?"
+
+- Mexus jumps in the air and proceeds to fly
+
+- Mexu
