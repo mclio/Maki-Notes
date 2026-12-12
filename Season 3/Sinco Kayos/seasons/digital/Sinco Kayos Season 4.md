@@ -1741,4 +1741,5 @@ The Sou-het village is usually where I get ingredients
 - Sinco goes from 0 to 1000 in an instant, charging straight into Prime
 
 - Sinco proceeds to perform a barrage of punches and kicks on Prime
-- The purple glow around 
+- The purple glow around Prime grows and gains a small blue tint
+
