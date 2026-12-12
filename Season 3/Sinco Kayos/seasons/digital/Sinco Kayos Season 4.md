@@ -1875,4 +1875,5 @@ The Sou-het village is usually where I get ingredients
 - It parts on impact and afterward slowly starting to fill
 - Sinco lands in the ocean seconds after
 - The ocean parts once more, this time more then before
+- Sinco punches Prime in the face several times
 - 
