@@ -1925,5 +1925,9 @@ The Sou-het village is usually where I get ingredients
 - Osin (tone: "bruh"): "FUCK YOU!!"
 - Z: "Well it's clear we can't move on yet"
 
-- Mexus fires an energy beam at Z 
-- 
+- Mexus fires an energy beam at Z
+- Z teleports behind Mexus
+
+- Z: "We'll see you all soon"
+
+- Z t
