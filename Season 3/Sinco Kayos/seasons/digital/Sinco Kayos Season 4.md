@@ -1882,6 +1882,6 @@ The Sou-het village is usually where I get ingredients
  - Sinco begins to glow golden
  - Prime notices but it's too late
  - An explosion of light emerges from Sinco
-
 - Sinco has entered his golden form
-- 
+
+- Prime (tired + irritated): "Your love of the colour yellow pisses me off"
