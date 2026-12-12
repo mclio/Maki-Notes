@@ -1572,14 +1572,14 @@ The Sou-het village is usually where I get ingredients
 - Osin: "Yep"
 - Osin: "Kayos Spark isn't enough"
 
-- Prime: "Kayos."
-- Prime: "Oh Kayos."
-- Prime: "The biggest thorn in my ass"
-- Prime: "I've had to reestablish the KSF three times"
-- Prime: "And Kayos fills up the reason for two of those"
-- Prime: "And the first one"
-- Prime: "The one who caused it"
-- Prime: "The one I have the biggest grudge for"
+- Prime (bleakly): "Kayos."
+- Prime (bleakly): "Oh Kayos."
+- Prime (bleakly): "The biggest pa in my ass."
+- Prime (bleakly): "I've had to reestablish the KSF three times"
+- Prime (bleakly): "And Kayos fills up the reason for two of those"
+- Prime (bleakly): "And the first one"
+- Prime (bleakly): "The one who caused it"
+- Prime (bleakly): "The one I have the biggest grudge for"
 
 - Anger-Fuel enters the underground lab from the hatch before
 
@@ -1587,7 +1587,7 @@ The Sou-het village is usually where I get ingredients
 
 - Primes eyes turn into purple flames
 
-- Prime (bitter): "Is him"
+- Prime (bitterly): "Is him"
 
 - Prime lifts a hand
 - Osin looks behind him
