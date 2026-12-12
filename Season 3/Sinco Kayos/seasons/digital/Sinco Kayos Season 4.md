@@ -1540,7 +1540,11 @@ The Sou-het village is usually where I get ingredients
 - Prime gets up from his desk
 
 - Prime: "You failed to actually make sure you killed me"
-- Prime: "And now after 41 months plus some change"
+- Prime: "And now after..."
+
+- Prime pulls something o
+
+- Prime: "1252 days"
 
 - Prime lifts his hands
 
