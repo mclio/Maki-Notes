@@ -1713,4 +1713,8 @@ The Sou-het village is usually where I get ingredients
 - Vola and Osin are both charging towards him to attempt a strike
 - Prime swipes his hand and they're knocked back
 
-- Prim
+- After 3 more repetitions of this pattern Prime stops
+- Both Osin and Vola land a kick on Prime
+	- 
+
+- Prime: ""
