@@ -1579,7 +1579,7 @@ The Sou-het village is usually where I get ingredients
 - Prime (bubbly, in a crazy person way): "I've had to reestablish the KSF THREE. TIMES."
 - Prime (seriously): "And Kayos fills up the reason for two of those"
 
-- Prime (bleakly): "And the first one"
+- Prime (pessimistically): "And the first one"
 - Prime (bleakly): "The one who caused it"
 - Prime (bleakly): "The one I have the biggest grudge for"
 
