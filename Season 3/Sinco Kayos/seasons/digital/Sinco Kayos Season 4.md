@@ -1961,5 +1961,6 @@ The Sou-het village is usually where I get ingredients
 - Osin gets Anger-Fuel a bien comule (compression capsule) and helps him drink it
 - Mexus goes to the training room
 - Vola goes to bed
+- Sinco hangs out around Ocpi and Tirok
 
-- Sinco 
+- Ocpi 
