@@ -1555,7 +1555,7 @@ The Sou-het village is usually where I get ingredients
 - The lab begins to shake
 
 - Prime: "I'm getting stronger"
-- Prime: "More powerful!"
+- Prime (whimsically): "More powerful!"
 
 - Prime begins to glow purple
 - The lab shakes more violently
