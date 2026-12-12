@@ -1972,4 +1972,6 @@ The Sou-het village is usually where I get ingredients
 - Ocpi: "Elaborate?"
 - Vola: "Think about it"
 - Vola: "We imprisoned the Bery dude, Peno, and the Lerit fuck face"
-- Vola: ""
+- Vola: "They know where our HQ is"
+- Ocpi: "..."
+- Ocpi: ""
