@@ -1970,3 +1970,4 @@ The Sou-het village is usually where I get ingredients
 - Sinco: "I don't think we're safe here"
 - Ocpi: "Elaborate?"
 - Sinco: "Think about it"
+- Sinco: "We got some prisoners here from KLP a"
