@@ -1587,13 +1587,13 @@ The Sou-het village is usually where I get ingredients
 
 - Prime (pessimistically): "And the first one"
 - Prime (pessimistically): "The one who caused it"
-- Prime (pessimistically): "The one I have the biggest grudge for"
+- Prime (pessimistically): "The one who I have the biggest grudge for"
 
 - Anger-Fuel enters the underground lab from the hatch before
 
 - Anger-Fuel: "The fuck is going on here?"
 
-- Primes eyes turn into purple flames
+- Primes eyes turn into blue flames
 
 - Prime (nonchalantly): "Is him"
 
