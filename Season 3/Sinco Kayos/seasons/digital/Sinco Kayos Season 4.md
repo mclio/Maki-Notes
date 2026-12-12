@@ -1556,14 +1556,15 @@ The Sou-het village is usually where I get ingredients
 - Prime: "*Have I?*"
 
 - Prime lifts his hands up, there's clear struggle as he does so
-- The lab begins to shake, more violently as Primes
+- The lab begins to shake, more violently as Primes hands go more up
 
 - Prime (whimsically): "I mean don't get me wrong"
 - Prime (whimsicaly): "I'm getting stronger"
 - Prime (whimsicaly): "More powerful!"
 
 - Prime begins to glow purple
-- The lab shakes more violently
+- Primes hands shoot upward
+- The lab shakes extremely violently
 
 - Prime (whimsical): "And I'm the leader now!"
 - Prime (whimsical with a bit of crazy): "No more asking for permissions!"
