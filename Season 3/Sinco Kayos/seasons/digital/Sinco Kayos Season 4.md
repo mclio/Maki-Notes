@@ -1675,3 +1675,5 @@ The Sou-het village is usually where I get ingredients
 
 - Ocpi: "But-"
 
+- Sinco: "If using my power truly makes this worse"
+- Sinco: "Then so be it"
