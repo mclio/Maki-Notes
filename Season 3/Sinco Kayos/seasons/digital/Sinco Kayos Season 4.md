@@ -1796,4 +1796,4 @@ The Sou-het village is usually where I get ingredients
 
 - Mexus tosses Vola one of the gunmen guns
 
-- Mexus: "Encountered some of their forces "
+- Mexus: "Encountered some of their forces on the way"
